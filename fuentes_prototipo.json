@@ -1,0 +1,403 @@
+[
+ {
+  "categoria": "Política",
+  "isla": "Tenerife",
+  "localidad": "La Laguna",
+  "nombre": "Ayuntamiento de La Laguna — Noticias",
+  "url": "https://www.aytolalaguna.es/actualidad/noticias/edicion-de-noticias/index.html",
+  "patron_url": "/actualidad/noticias/.{25,}"
+ },
+ {
+  "categoria": "Política",
+  "isla": "Tenerife",
+  "localidad": "La Laguna",
+  "nombre": "Universidad de La Laguna — Noticias",
+  "url": "https://www.ull.es/portal/noticias",
+  "feed_url": "https://www.ull.es/portal/noticias/feed/"
+ },
+ {
+  "categoria": "Política",
+  "isla": "Tenerife",
+  "localidad": "La Laguna",
+  "nombre": "Metrotenerife — Noticias",
+  "url": "https://metrotenerife.com/noticias/",
+  "feed_url": "https://metrotenerife.com/feed/"
+ },
+ {
+  "categoria": "Política",
+  "isla": "Tenerife",
+  "localidad": "Arona",
+  "nombre": "Ayuntamiento de Arona",
+  "url": "https://www.arona.org/",
+  "patron_url": "/Prensa/Noticias/ctl/Ver"
+ },
+ {
+  "categoria": "Política",
+  "isla": "Gran Canaria",
+  "localidad": "Telde",
+  "nombre": "Ayuntamiento de Telde — Hemeroteca de noticias",
+  "url": "https://www.telde.es/ayuntamiento/prensa-y-comunicacion/hemeroteca-de-noticias/",
+  "feed_url": "https://www.telde.es/feed/"
+ },
+ {
+  "categoria": "Sucesos",
+  "isla": "Gran Canaria",
+  "localidad": "Telde",
+  "nombre": "Policía Local de Telde — Noticias del área",
+  "url": "https://www.telde.es/areas/seguridad-ciudadana/policia-local/noticias-del-area/",
+  "usar_rss": false,
+  "patron_url": "^https://www\\.telde\\.es/[^/]{30,}/?$",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Deportes",
+  "isla": "Gran Canaria",
+  "localidad": "Telde",
+  "nombre": "Rocasa Gran Canaria / CB Remudas",
+  "url": "https://balonmanoremudas.es/",
+  "feed_url": "https://balonmanoremudas.es/feed/",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Política",
+  "isla": "Fuerteventura",
+  "localidad": "Puerto del Rosario",
+  "nombre": "Ayuntamiento de Puerto del Rosario — Noticias",
+  "url": "https://www.puertodelrosario.org/noticias/",
+  "feed_url": "https://www.puertodelrosario.org/feed/"
+ },
+ {
+  "categoria": "Sucesos",
+  "isla": "Fuerteventura",
+  "localidad": "Puerto del Rosario",
+  "nombre": "Policía Local de Puerto del Rosario",
+  "url": "https://www.puertodelrosario.org/category/policia-local/",
+  "usar_rss": false,
+  "patron_url": "^https://www\\.puertodelrosario\\.org/[^/]{30,}/?$",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Política",
+  "isla": "Lanzarote",
+  "localidad": "Arrecife",
+  "nombre": "Cabildo de Lanzarote — Noticias",
+  "url": "https://www.cabildodelanzarote.com/noticias"
+ },
+ {
+  "categoria": "Sucesos",
+  "isla": "Lanzarote",
+  "localidad": "Arrecife",
+  "nombre": "Consorcio de Seguridad y Emergencias de Lanzarote",
+  "url": "https://emergenciaslanzarote.com/category/comunicados-de-prensa/",
+  "feed_url": "https://emergenciaslanzarote.com/feed/",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Sucesos",
+  "isla": "La Palma",
+  "localidad": "La Palma",
+  "nombre": "Cabildo de La Palma — Seguridad y Emergencias",
+  "url": "https://cabildodelapalma.es/es/taxonomy/term/26",
+  "feed_url": "https://cabildodelapalma.es/es/taxonomy/term/26/feed",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Política",
+  "isla": "La Palma",
+  "localidad": "La Palma",
+  "nombre": "Ayuntamiento de Los Llanos de Aridane — Noticias",
+  "url": "https://www.aridane.org/city/noticias/",
+  "feed_url": "https://www.aridane.org/city/feed/",
+  "localidad_detalle": "Los Llanos de Aridane"
+ },
+ {
+  "categoria": "Deportes",
+  "isla": "La Palma",
+  "localidad": "La Palma",
+  "nombre": "CD Atlético Paso",
+  "url": "https://atleticopaso.club/",
+  "patron_url": "^https://atleticopaso\\.club/[^/]{25,}/?$",
+  "localidad_detalle": "El Paso",
+  "categoria_fija": true
+ },
+ {
+  "categoria": "Política",
+  "isla": "El Hierro",
+  "localidad": "El Hierro",
+  "nombre": "Cabildo de El Hierro — Noticias",
+  "url": "https://www.elhierro.es/es/noticias",
+  "localidad_detalle": "Toda la isla"
+ },
+ {
+  "categoria": "Política",
+  "isla": "La Gomera",
+  "localidad": "La Gomera",
+  "nombre": "Cabildo de La Gomera — Noticias",
+  "url": "https://www.lagomera.es/noticias/",
+  "patron_url": "/noticia/.{25,}",
+  "localidad_detalle": "Toda la isla"
+ },
+ {
+  "categoria": "Política",
+  "isla": "El Hierro",
+  "localidad": "El Hierro",
+  "nombre": "Gobierno de Canarias — Noticias El Hierro",
+  "url": "https://www3.gobiernodecanarias.org/noticias/tag/el-hierro/",
+  "filtro_titulo": [
+   "hierro"
+  ],
+  "feed_url": "https://www3.gobiernodecanarias.org/noticias/feed/",
+  "localidad_detalle": "Toda la isla"
+ },
+ {
+  "categoria": "Política",
+  "isla": "La Gomera",
+  "localidad": "La Gomera",
+  "nombre": "Gobierno de Canarias — Noticias La Gomera",
+  "url": "https://www3.gobiernodecanarias.org/noticias/tag/la-gomera/",
+  "filtro_titulo": [
+   "gomera"
+  ],
+  "feed_url": "https://www3.gobiernodecanarias.org/noticias/feed/",
+  "localidad_detalle": "Toda la isla"
+ },
+ {
+  "nombre": "CB Canarias (La Laguna Tenerife)",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Deportes",
+  "url": "https://cbcanarias.net/",
+  "patron_url": "^https://cbcanarias\\.net/[^/]{25,}/?$",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Auditorio Infanta Leonor",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Ocio",
+  "url": "https://www.arona.org/auditorio",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Festejos y Ferias de Telde",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Ocio",
+  "url": "https://www.telde.es/areas/ocio-cultura-y-juventud/festejos-y-ferias/noticias-del-area/",
+  "usar_rss": false,
+  "patron_url": "^https://www\\.telde\\.es/[^/]{30,}/?$",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "CD Herbania",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Deportes",
+  "url": "https://herbania.com/",
+  "patron_url": "^https://herbania\\.com/[^/]{20,}/?$",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Discover Puerto del Rosario — Agenda",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Ocio",
+  "url": "https://discoverpuerto.es/agenda/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Ayuntamiento de Arrecife",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://www.arrecife.es/"
+ },
+ {
+  "nombre": "CACT Lanzarote — Eventos",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Ocio",
+  "url": "https://cactlanzarote.com/es/eventos",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Cultura Lanzarote",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Ocio",
+  "url": "https://culturalanzarote.com",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Cabildo de El Hierro — Seguridad y Emergencias",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "url": "https://www.elhierro.es/es/seguridad-y-emergencias",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Ayuntamiento de Valverde — Noticias",
+  "localidad": "El Hierro",
+  "localidad_detalle": "Valverde",
+  "isla": "El Hierro",
+  "categoria": "Política",
+  "url": "https://2024.aytovalverde.org/category/noticias/"
+ },
+ {
+  "nombre": "Ayuntamiento de La Frontera",
+  "localidad": "El Hierro",
+  "localidad_detalle": "La Frontera",
+  "isla": "El Hierro",
+  "categoria": "Política",
+  "url": "http://www.aytofrontera.org/"
+ },
+ {
+  "nombre": "Gobierno de Canarias — Incidente 112 (La Laguna)",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www3.gobiernodecanarias.org/noticias/category/consejerias/seguridad-y-emergencias/incidente-112/",
+  "filtro_titulo": [
+   "laguna",
+   "taco"
+  ]
+ },
+ {
+  "nombre": "Consorcio de Bomberos de Tenerife",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://bomberostenerife.es/ct/todas-las-noticias/",
+  "filtro_titulo": [
+   "laguna",
+   "tenerife"
+  ]
+ },
+ {
+  "nombre": "Ayuntamiento de La Laguna — Cultura",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Ocio",
+  "categoria_fija": true,
+  "url": "https://www.lalaguna.es/actualidad/noticias/?buscadornoticiassfield-1=&buscadornoticiassfield-2=servicios%2Fcultura%2F&buscadornoticiassfield-3_d1=&buscadornoticiassfield-3_d2=&numfield=3&searchaction=search&searchPage=1&submit=Buscar",
+  "patron_url": "/actualidad/noticias/.{20,}"
+ },
+ {
+  "nombre": "Ayuntamiento de Arona — Seguridad",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.Arona.org/Areas-Municipales/Seguridad-y-Movilidad-Urbana",
+  "patron_url": "/Noticias/ctl/Ver"
+ },
+ {
+  "nombre": "Patronato de Deportes de Arona",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Deportes",
+  "categoria_fija": true,
+  "url": "https://www.Arona.org/Areas-Municipales/Deportes",
+  "patron_url": "/Noticias/ctl/Ver|/Agenda/ctl/"
+ },
+ {
+  "nombre": "UD Lanzarote — Noticias",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Deportes",
+  "categoria_fija": true,
+  "url": "https://udlanzarote.com/noticias"
+ },
+ {
+  "nombre": "Teatro Circo de Marte — Agenda",
+  "localidad": "La Palma",
+  "localidad_detalle": "Santa Cruz de La Palma",
+  "isla": "La Palma",
+  "categoria": "Ocio",
+  "categoria_fija": true,
+  "url": "https://www.santacruzdelapalma.es/circodemarte/",
+  "patron_url": "/circodemarte/eventos/.+"
+ },
+ {
+  "nombre": "Canarias Events — La Palma",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Ocio",
+  "categoria_fija": true,
+  "url": "https://canarias.events/es/la-palma/"
+ },
+ {
+  "nombre": "Cabildo de La Palma — Deportes",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Deportes",
+  "categoria_fija": true,
+  "url": "https://www.cabildodelapalma.es/es/taxonomy/term/30"
+ },
+ {
+  "nombre": "Cabildo de El Hierro — Deportes",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Deportes",
+  "categoria_fija": true,
+  "url": "https://deportes.elhierro.es/noticias/"
+ },
+ {
+  "nombre": "Cabildo de El Hierro — Cultura",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Ocio",
+  "categoria_fija": true,
+  "url": "https://www.elhierro.es/es/taxonomy/term/7"
+ },
+ {
+  "nombre": "Cabildo de La Gomera — Emergencias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://lagomera.es/noticias/obras-publicas-carreteras-emergencias-y-seguridad/",
+  "patron_url": "/noticia/.{20,}"
+ },
+ {
+  "nombre": "Cabildo de La Gomera — Deportes",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Deportes",
+  "categoria_fija": true,
+  "url": "https://www.lagomera.es/noticias/deportes-juventud-patrimonio",
+  "patron_url": "/noticia/.{20,}"
+ },
+ {
+  "nombre": "Cabildo de La Gomera — Cultura",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Ocio",
+  "categoria_fija": true,
+  "url": "https://www.lagomera.es/noticias/educacion-cultura",
+  "patron_url": "/noticia/.{20,}"
+ },
+ {
+  "nombre": "Gobierno de Canarias — Noticias Lanzarote",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://www3.gobiernodecanarias.org/noticias/tag/lanzarote/",
+  "feed_url": "https://www3.gobiernodecanarias.org/noticias/feed/",
+  "filtro_titulo": [
+   "lanzarote",
+   "arrecife"
+  ]
+ },
+ {
+  "nombre": "Turismo Lanzarote — Corporativa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://corporativa.turismolanzarote.com/resumen-informativo-actualidad-turistica-diciembre-2026/",
+  "feed_url": "https://corporativa.turismolanzarote.com/feed/"
+ }
+]

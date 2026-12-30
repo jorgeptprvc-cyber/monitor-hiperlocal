@@ -1,0 +1,472 @@
+#!/usr/bin/env python3
+"""Prototipo de monitorización de fuentes hiperlocales (TFG).
+
+Sin dependencias externas: solo biblioteca estándar de Python.
+
+Flujo (el definido por Jorge y su hermano):
+  a) listado de fuentes  -> fuentes_prototipo.json
+  b) histórico de lo ya extraído -> novedades.db (SQLite)
+  1) establecer punto de partida con b)
+  2) buscar novedades usando a)  (RSS si la fuente lo ofrece; si no, enlaces
+     del listado de noticias)
+  3) procesar: deduplicar frente al histórico y categorizar por palabras clave
+  4) servir un listado de novedades -> panel.html + informe de ejecución
+
+Uso:  python3 monitor.py
+La primera ejecución crea la línea base histórica; las siguientes solo
+marcan como nuevas las URLs que no constaban.
+"""
+
+import hashlib
+import html
+import json
+import re
+import sqlite3
+import sys
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
+from html.parser import HTMLParser
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+FUENTES = BASE / "fuentes_prototipo.json"
+DB = BASE / "novedades.db"
+HISTORICO = BASE / "novedades.json"
+PANEL = BASE / "panel.html"
+INDEX = BASE / "index.html"
+INFORME = BASE / "informe-ultima-ejecucion.md"
+
+UA = "Mozilla/5.0 (compatible; PrototipoTFG-Monitorizacion/0.1; uso academico)"
+TIMEOUT = 20
+
+EXCLUIR_TEXTO = {
+    "inicio", "contacto", "aviso legal", "política de privacidad",
+    "politica de privacidad", "cookies", "accesibilidad", "mapa web",
+    "sede electrónica", "sede electronica", "leer más", "leer mas",
+    "ver más", "ver mas", "siguiente", "anterior", "buscar",
+}
+EXCLUIR_RUTA = (
+    "/login", "/wp-admin", "/wp-login", "aviso-legal", "privacidad",
+    "cookies", "accesibilidad", "mapa-web", "/contacto", "/tag/",
+    "/etiqueta/", "/author/", "/autor/",
+)
+EXT_EXCLUIDAS = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".css", ".js",
+                 ".ico", ".mp4", ".zip")
+
+CATEGORIAS = [
+    ("Sucesos", ["policía", "policia", "incendio", "accidente",
+     "emergencia", "detenido", "detenida", "rescate", "alerta", "bomberos",
+     "protección civil", "proteccion civil", "suceso", "herido", "herida",
+     "borrasca", "peinpal", "cecopin", "corte de carretera", "cierra al tráfico"]),
+    ("Deportes", ["deporte", "fútbol", "futbol", "baloncesto", "balonmano",
+     "voleibol", "lucha canaria", "partido", "liga", "campeonato", "gol",
+     "victoria", "derrota", "atleta", "carrera", "crónica j", "triunfo"]),
+    ("Ocio", ["cultura", "fiesta", "carnaval", "concierto", "teatro",
+     "exposición", "exposicion", "festival", "agenda", "museo",
+     "biblioteca", "romería", "romeria", "navidad", "reyes magos",
+     "cine", "música", "musica", "espectáculo", "espectaculo"]),
+    # Todo lo demás (ayuntamiento, cabildo, obras, empleo, servicios
+    # públicos, universidad, transporte...) cae en Política por defecto.
+]
+
+
+def descargar(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+        datos = r.read(2_000_000)
+        tipo = r.headers.get_content_type()
+        charset = r.headers.get_content_charset() or "utf-8"
+    return datos.decode(charset, errors="replace"), tipo, r.geturl()
+
+
+class ExtractorEnlaces(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.enlaces = []          # (href, texto)
+        self.feeds = []            # URLs RSS descubiertas
+        self._href = None
+        self._texto = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a" and a.get("href"):
+            self._href = a["href"]
+            self._texto = [a.get("title", "")]
+        elif tag == "link" and "rss" in (a.get("type") or "") and a.get("href"):
+            self.feeds.append(a["href"])
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._texto.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self._href is not None:
+            texto = re.sub(r"\s+", " ", " ".join(self._texto)).strip()
+            self.enlaces.append((self._href, texto))
+            self._href = None
+            self._texto = []
+
+
+def dominio_base(netloc):
+    partes = netloc.lower().split(".")
+    return ".".join(partes[-2:]) if len(partes) >= 2 else netloc.lower()
+
+
+def normalizar_url(url):
+    p = urllib.parse.urlsplit(url)
+    query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
+             if not k.startswith("utm_") and k not in ("fbclid", "gclid")]
+    ruta = p.path.rstrip("/") or "/"
+    return urllib.parse.urlunsplit(
+        (p.scheme.lower(), p.netloc.lower(), ruta,
+         urllib.parse.urlencode(query), ""))
+
+
+def parece_noticia(url, texto, url_fuente):
+    p = urllib.parse.urlsplit(url)
+    if p.scheme not in ("http", "https"):
+        return False
+    if dominio_base(p.netloc) != dominio_base(
+            urllib.parse.urlsplit(url_fuente).netloc):
+        return False
+    if normalizar_url(url) == normalizar_url(url_fuente):
+        return False
+    ruta = p.path.lower()
+    if any(x in ruta for x in EXCLUIR_RUTA):
+        return False
+    if ruta.endswith(EXT_EXCLUIDAS):
+        return False
+    t = texto.strip()
+    if len(t) < 22 or len(t) > 240 or len(t.split()) < 4:
+        return False
+    if t.lower() in EXCLUIR_TEXTO or t.lower().startswith(
+            ("ir a ", "redirect", "ir a la página")):
+        return False
+    if any(x in ruta for x in ("/servicios/", "/area/", "/areas/")) and \
+            "noticias" not in ruta:
+        return False
+    # Una noticia suele tener slug largo (titular en la URL), fecha en la
+    # ruta o un id numérico en una ruta de noticias. Los menús, no.
+    slug = ruta.rstrip("/").rsplit("/", 1)[-1]
+    if re.search(r"/20\d{2}/", ruta) and len(slug) >= 12:
+        return True
+    if "noticia" in ruta and (len(slug) >= 25 or
+                              re.search(r"[?&]id=\d+", url)):
+        return True
+    if len(slug) >= 32 and len(t) >= 35:
+        return True
+    return False
+
+
+def leer_rss(url_feed):
+    texto, _, _ = descargar(url_feed)
+    raiz = ET.fromstring(texto.encode("utf-8", errors="ignore"))
+    items = []
+    for item in raiz.iter("item"):
+        titulo = (item.findtext("title") or "").strip()
+        enlace = (item.findtext("link") or "").strip()
+        fecha = (item.findtext("pubDate") or "").strip()
+        if titulo and enlace:
+            items.append((enlace, re.sub(r"\s+", " ", titulo), fecha))
+    # Atom
+    if not items:
+        ns = {"a": "http://www.w3.org/2005/Atom"}
+        for entry in raiz.findall(".//a:entry", ns):
+            titulo = (entry.findtext("a:title", namespaces=ns) or "").strip()
+            link = entry.find("a:link", ns)
+            enlace = link.get("href", "") if link is not None else ""
+            fecha = (entry.findtext("a:updated", namespaces=ns) or "").strip()
+            if titulo and enlace:
+                items.append((enlace, titulo, fecha))
+    return items
+
+
+def categorizar(titulo, categoria_fuente):
+    t = titulo.lower()
+    for categoria, palabras in CATEGORIAS:
+        if any(p in t for p in palabras):
+            return categoria
+    return categoria_fuente
+
+
+def procesar_fuente(fuente):
+    """Devuelve (items, metodo, error). items: (url, titulo, fecha_pub)."""
+    # 0) Feed ya conocido y fijado en la configuración: método estable
+    if fuente.get("feed_url"):
+        try:
+            items = leer_rss(fuente["feed_url"])
+            filtro = fuente.get("filtro_titulo")
+            if filtro:
+                items = [i for i in items if any(
+                    f in (i[1] + " " + i[0]).lower() for f in filtro)]
+            if items:
+                return items[:40], f"RSS ({fuente['feed_url']})", ""
+        except Exception as e:
+            return [], "error", f"{type(e).__name__}: {e}"
+    try:
+        texto, _, url_final = descargar(fuente["url"])
+    except Exception as e:  # red, HTTP, timeout...
+        return [], "error", f"{type(e).__name__}: {e}"
+    parser = ExtractorEnlaces()
+    try:
+        parser.feed(texto)
+    except Exception:
+        pass
+    # 1) RSS descubierto en la propia página (salvo que el feed sea el
+    # general del sitio y la fuente sea una sección, p. ej. Policía Local)
+    if fuente.get("usar_rss", True):
+        for feed in parser.feeds[:2]:
+            try:
+                items = leer_rss(urllib.parse.urljoin(url_final, feed))
+                filtro = fuente.get("filtro_titulo")
+                if filtro:
+                    items = [i for i in items if any(
+                        f in (i[1] + " " + i[0]).lower() for f in filtro)]
+                if items:
+                    return items[:40], f"RSS ({feed})", ""
+            except Exception:
+                continue
+    # 2) Enlaces del listado de noticias
+    vistos, items = set(), []
+    patron = fuente.get("patron_url")
+    for href, texto_enlace in parser.enlaces:
+        url = urllib.parse.urljoin(url_final, href)
+        if patron and not re.search(patron, url):
+            continue
+        if not parece_noticia(url, texto_enlace, fuente["url"]):
+            continue
+        clave = normalizar_url(url)
+        if clave in vistos:
+            continue
+        vistos.add(clave)
+        items.append((url, texto_enlace, ""))
+    filtro = fuente.get("filtro_titulo")
+    if filtro:
+        items = [i for i in items if any(
+            f in (i[1] + " " + i[0]).lower() for f in filtro)]
+    return items[:40], "enlaces del listado", ""
+
+
+def importar_historico(con):
+    if con.execute("SELECT COUNT(*) FROM novedades").fetchone()[0]:
+        return
+    if HISTORICO.exists():
+        for fila in json.loads(HISTORICO.read_text(encoding="utf-8")):
+            con.execute("INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
+                        fila)
+        con.commit()
+
+
+def exportar_historico(con):
+    filas = con.execute("SELECT * FROM novedades ORDER BY primera_vez_vista").fetchall()
+    HISTORICO.write_text(json.dumps(filas, ensure_ascii=False), encoding="utf-8")
+
+
+def main():
+    fuentes = json.loads(FUENTES.read_text(encoding="utf-8"))
+    ahora = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
+    con = sqlite3.connect(DB)
+    con.execute("""CREATE TABLE IF NOT EXISTS novedades(
+        url TEXT PRIMARY KEY, titulo TEXT, fuente TEXT, localidad TEXT,
+        isla TEXT, categoria TEXT, fecha_publicacion TEXT,
+        primera_vez_vista TEXT, estado TEXT DEFAULT 'nuevo')""")
+    con.execute("""CREATE TABLE IF NOT EXISTS ejecuciones(
+        fecha TEXT, fuente TEXT, metodo TEXT, encontradas INTEGER,
+        nuevas INTEGER, error TEXT)""")
+    importar_historico(con)
+    conocidas = {r[0] for r in con.execute("SELECT url FROM novedades")}
+    primera_vez = not conocidas
+
+    lineas = [f"# Informe de ejecución — {ahora}", "",
+              ("Primera ejecución: se crea la línea base histórica."
+               if primera_vez else
+               "Ejecución de seguimiento: solo cuentan las URLs no vistas."),
+              ""]
+    total_nuevas = 0
+    for fuente in fuentes:
+        items, metodo, error = procesar_fuente(fuente)
+        nuevas = 0
+        for url, titulo, fecha_pub in items:
+            clave = normalizar_url(url)
+            if clave in conocidas:
+                continue
+            conocidas.add(clave)
+            nuevas += 1
+            con.execute(
+                "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
+                (clave, titulo, fuente["nombre"], fuente["localidad"],
+                 fuente["isla"],
+                 fuente["categoria"] if fuente.get("categoria_fija")
+                 else categorizar(titulo, fuente["categoria"]),
+                 fecha_pub, ahora, "nuevo"))
+        total_nuevas += nuevas
+        con.execute("INSERT INTO ejecuciones VALUES (?,?,?,?,?,?)",
+                    (ahora, fuente["nombre"], metodo, len(items), nuevas,
+                     error))
+        estado = f"ERROR {error}" if error else metodo
+        lineas.append(f"- **{fuente['nombre']}** ({fuente['localidad']}, "
+                      f"{fuente['isla']}): {len(items)} encontradas, "
+                      f"{nuevas} nuevas — {estado}")
+        print(lineas[-1].replace("**", ""))
+    con.commit()
+
+    lineas += ["", f"**Total novedades nuevas en esta ejecución: "
+                   f"{total_nuevas}**",
+               f"Histórico total en base de datos: {len(conocidas)} URLs."]
+    INFORME.write_text("\n".join(lineas) + "\n", encoding="utf-8")
+    generar_panel(con, ahora)
+    exportar_historico(con)
+    con.close()
+    print(f"\nTotal nuevas: {total_nuevas} | Histórico: {len(conocidas)}")
+    print(f"Panel: {PANEL}\nInforme: {INFORME}")
+    return 0
+
+
+def formatear_fecha(valor):
+    """Fecha en formato día-mes-año (30-12-2026)."""
+    if not valor:
+        return ""
+    texto = str(valor).strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S",
+                "%Y-%m-%d", "%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z"):
+        try:
+            return datetime.strptime(texto, fmt).strftime("%d-%m-%Y")
+        except ValueError:
+            continue
+    try:
+        return parsedate_to_datetime(texto).strftime("%d-%m-%Y")
+    except (TypeError, ValueError):
+        return texto[:10]
+
+
+def generar_panel(con, ahora):
+    filas = con.execute(
+        "SELECT localidad, isla, categoria, titulo, url, fuente, "
+        "primera_vez_vista, estado FROM novedades "
+        "ORDER BY primera_vez_vista DESC, localidad, fuente").fetchall()
+    localidades = sorted({f[0] for f in filas})
+    islas = sorted({f[1] for f in filas})
+    categorias = sorted({f[2] for f in filas})
+    colores = {
+        "Política": "#2563eb", "Sucesos": "#dc2626",
+        "Deportes": "#16a34a", "Ocio": "#9333ea",
+    }
+    def opciones(valores):
+        return "".join(f'<option value="{html.escape(v)}">{html.escape(v)}</option>'
+                       for v in valores)
+    tarjetas = []
+    for localidad, isla, categoria, titulo, url, fuente, vista, estado in filas:
+        color = colores.get(categoria, "#475569")
+        fecha = formatear_fecha(vista)
+        tarjetas.append(
+            f'<article class="tarjeta" data-localidad="{html.escape(localidad)}" '
+            f'data-isla="{html.escape(isla)}" data-categoria="{html.escape(categoria)}" '
+            f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
+            f'<div class="fila"><span class="chip" style="background:{color}">'
+            f'{html.escape(categoria)}</span>'
+            f'<span class="lugar">{html.escape(localidad)} · {html.escape(isla)}</span></div>'
+            f'<h2><a href="{html.escape(url)}" target="_blank" rel="noopener">'
+            f'{html.escape(titulo)}</a></h2>'
+            f'<p class="fuente">{html.escape(fuente)}</p>'
+            f'<p class="fecha">Vista por primera vez: {html.escape(fecha)} · '
+            f'{html.escape(estado)}</p></article>')
+    PANEL.write_text(f"""<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monitor de fuentes hiperlocales — prototipo TFG</title>
+<style>
+:root{{--fondo:#f6f4ef;--tarjeta:#fff;--texto:#1e293b;--suave:#64748b;
+--borde:#e2e8f0;--acento:#0f766e}}
+@media (prefers-color-scheme:dark){{:root{{--fondo:#0f172a;--tarjeta:#1e293b;
+--texto:#f1f5f9;--suave:#94a3b8;--borde:#334155;--acento:#2dd4bf}}}}
+*{{box-sizing:border-box}}
+body{{font-family:system-ui,-apple-system,sans-serif;background:var(--fondo);
+color:var(--texto);margin:0;line-height:1.45}}
+header{{background:linear-gradient(135deg,#0f766e,#155e75);color:#fff;
+padding:1.6rem 1rem 1.2rem}}
+header .interior,main{{max-width:1020px;margin:0 auto}}
+header h1{{margin:0 0 .3rem;font-size:1.55rem}}
+header p{{margin:0;opacity:.92}}
+.filtros{{position:sticky;top:0;z-index:5;background:var(--fondo);
+padding:.8rem 1rem;border-bottom:1px solid var(--borde)}}
+.filtros .interior{{max-width:1020px;margin:0 auto;display:grid;
+grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:.6rem}}
+label{{font-size:.78rem;font-weight:600;text-transform:uppercase;
+letter-spacing:.04em;color:var(--suave);display:block;margin-bottom:.25rem}}
+select,input{{width:100%;padding:.6rem;border:1px solid var(--borde);
+border-radius:9px;background:var(--tarjeta);color:var(--texto);font-size:.98rem}}
+main{{padding:1rem}}
+#contador{{color:var(--suave);margin:.2rem 0 1rem}}
+.rejilla{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
+gap:.9rem}}
+.tarjeta{{background:var(--tarjeta);border:1px solid var(--borde);
+border-radius:14px;padding:1rem;box-shadow:0 1px 3px rgba(15,23,42,.06)}}
+.fila{{display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+flex-wrap:wrap}}
+.chip{{color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .55rem;
+border-radius:999px;text-transform:uppercase;letter-spacing:.03em}}
+.lugar{{font-size:.85rem;font-weight:600;color:var(--acento)}}
+h2{{font-size:1.02rem;line-height:1.35;margin:.65rem 0 .45rem}}
+h2 a{{color:var(--texto);text-decoration:none}} h2 a:hover{{color:var(--acento);
+text-decoration:underline}}
+.fuente{{margin:0;font-size:.9rem;color:var(--suave)}}
+.fecha{{margin:.35rem 0 0;font-size:.8rem;color:var(--suave)}}
+#vacio{{display:none;text-align:center;color:var(--suave);padding:2.5rem 1rem}}
+</style></head><body>
+<header><div class="interior">
+<h1>Monitor de fuentes hiperlocales</h1>
+<p>{len(filas)} novedades en el histórico · actualizado {formatear_fecha(ahora)}</p>
+</div></header>
+<section class="filtros"><div class="interior">
+<div><label for="f-localidad">Localidad</label>
+<select id="f-localidad"><option value="">Todas</option>{opciones(localidades)}</select></div>
+<div><label for="f-categoria">Género</label>
+<select id="f-categoria"><option value="">Todos</option>{opciones(categorias)}</select></div>
+<div><label for="f-isla">Isla</label>
+<select id="f-isla"><option value="">Todas</option>{opciones(islas)}</select></div>
+<div><label for="q">Buscar</label>
+<input id="q" type="search" placeholder="Palabra, fuente…"></div>
+</div></section>
+<main>
+<p id="contador"></p>
+<div class="rejilla">{''.join(tarjetas)}</div>
+<p id="vacio">No hay novedades con esos filtros.</p>
+</main>
+<script>
+const loc=document.getElementById('f-localidad'),
+cat=document.getElementById('f-categoria'),
+isla=document.getElementById('f-isla'),q=document.getElementById('q'),
+contador=document.getElementById('contador'),
+vacio=document.getElementById('vacio'),
+tarjetas=[...document.querySelectorAll('.tarjeta')];
+function filtrar(){{
+  let visibles=0;
+  tarjetas.forEach(t=>{{
+    const ok=(!loc.value||t.dataset.localidad===loc.value)
+      &&(!cat.value||t.dataset.categoria===cat.value)
+      &&(!isla.value||t.dataset.isla===isla.value)
+      &&t.dataset.buscar.includes(q.value.toLowerCase());
+    t.style.display=ok?'':'none'; if(ok)visibles++;
+  }});
+  contador.textContent=visibles+' de '+tarjetas.length+' novedades';
+  vacio.style.display=visibles?'none':'block';
+}}
+[loc,cat,isla].forEach(e=>e.addEventListener('change',filtrar));
+q.addEventListener('input',filtrar); filtrar();
+</script></body></html>
+""", encoding="utf-8")
+    INDEX.write_text(PANEL.read_text(encoding="utf-8"), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    if "--solo-panel" in sys.argv:
+        _con = sqlite3.connect(DB)
+        generar_panel(_con, datetime.now(timezone.utc).astimezone()
+                      .isoformat(timespec="seconds"))
+        print(f"Panel regenerado: {PANEL}")
+    else:
+        sys.exit(main())
