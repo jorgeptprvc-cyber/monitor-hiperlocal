@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-31T21:27:05+00:00
+# Informe de ejecución — 2026-12-31T22:26:08+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -185,7 +185,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 0 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 34 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 0 nuevas — RSS (https://lanzarotedeportes.com/feed/)
