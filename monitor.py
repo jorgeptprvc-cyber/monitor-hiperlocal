@@ -399,7 +399,7 @@ def generar_panel(con, ahora):
     PANEL.write_text(f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Monitor de fuentes hiperlocales — prototipo TFG</title>
+<title>PrimizIA — monitor de fuentes hiperlocales</title>
 <style>
 :root{{--fondo:#f6f4ef;--tarjeta:#fff;--texto:#1e293b;--suave:#64748b;
 --borde:#e2e8f0;--acento:#0f766e}}
@@ -448,7 +448,7 @@ border-radius:9px;background:var(--tarjeta);color:var(--acento);
 font-size:.98rem;font-weight:600;cursor:pointer}}
 </style></head><body>
 <header><div class="interior">
-<h1>Monitor de fuentes hiperlocales</h1>
+<h1>PrimizIA</h1>
 <p>{len(filas)} novedades</p>
 <p>Actualizado {formatear_fecha(ahora)}</p>
 </div></header>
