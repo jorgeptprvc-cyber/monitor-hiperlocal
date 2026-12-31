@@ -399,5 +399,94 @@
   "categoria": "Política",
   "url": "https://corporativa.turismolanzarote.com/resumen-informativo-actualidad-turistica-diciembre-2026/",
   "feed_url": "https://corporativa.turismolanzarote.com/feed/"
+ },
+ {
+  "nombre": "Puertos de Tenerife — Puerto de Los Cristianos",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.puertosdetenerife.org/",
+  "feed_url": "https://www.puertosdetenerife.org/feed/",
+  "filtro_titulo": [
+   "cristianos"
+  ]
+ },
+ {
+  "nombre": "Carnaval Internacional de Los Cristianos",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Ocio",
+  "url": "https://www.arona.org/Agenda/ctl/Grupo/mid/429?id=1688"
+ },
+ {
+  "nombre": "CD Marino — Noticias",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Deportes",
+  "url": "https://clubdeportivomarino.es/category/portada/"
+ },
+ {
+  "nombre": "Concejalía de Deportes de Telde",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Deportes",
+  "url": "https://deportes.telde.es"
+ },
+ {
+  "nombre": "Telde Cultura",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Ocio",
+  "url": "https://teldecultura.org/"
+ },
+ {
+  "nombre": "Cabildo de Fuerteventura — Noticias",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "url": "https://www.cabildofuer.es/cabildo/noticias/"
+ },
+ {
+  "nombre": "Protección Civil de Puerto del Rosario",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "url": "https://www.puertodelrosario.org/tag/proteccion-civil/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Cabildo de La Palma — Noticias",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "url": "https://www.cabildodelapalma.es/es/noticias"
+ },
+ {
+  "nombre": "Ayuntamiento de Breña Alta — Noticias",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "url": "https://brenaalta.es/noticias-2/"
+ },
+ {
+  "nombre": "Maratón del Meridiano — Noticias",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Deportes",
+  "url": "https://www.maratondelmeridiano.com/category/noticias/"
+ },
+ {
+  "nombre": "Ayuntamiento de San Sebastián de La Gomera — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://sansebastiangomera.org/noticias/"
+ },
+ {
+  "nombre": "Ayuntamiento de Vallehermoso — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://aytovallehermoso.net/noticias/"
  }
 ]
