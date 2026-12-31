@@ -518,6 +518,11 @@ function filtrar(){{
     t.style.display=ok?'':'none'; if(ok)visibles++;
   }});
   const noVistos=tarjetas.filter(t=>!vistos.has(t.dataset.url)).length;
+  const visiblesTarjetas=tarjetas.filter(t=>t.style.display!=='none');
+  document.getElementById('marcar-visibles').textContent=
+    visiblesTarjetas.length
+    &&visiblesTarjetas.every(t=>vistos.has(t.dataset.url))
+    ?'Marcar visibles como no vistos':'Marcar visibles como vistos';
   contador.textContent=visibles+' de '+tarjetas.length+' novedades · '
     +noVistos+' sin ver';
   vacio.style.display=visibles?'none':'block';
@@ -534,8 +539,13 @@ tarjetas.forEach(t=>{{
   }});
 }});
 document.getElementById('marcar-visibles').addEventListener('click',()=>{{
-  tarjetas.forEach(t=>{{
-    if(t.style.display!=='none'){{ vistos.add(t.dataset.url); pintar(t); }}
+  const visiblesTarjetas=tarjetas.filter(t=>t.style.display!=='none');
+  const todasVistas=visiblesTarjetas.length
+    &&visiblesTarjetas.every(t=>vistos.has(t.dataset.url));
+  visiblesTarjetas.forEach(t=>{{
+    if(todasVistas) vistos.delete(t.dataset.url);
+    else vistos.add(t.dataset.url);
+    pintar(t);
   }});
   guardarVistos(); filtrar();
 }});
