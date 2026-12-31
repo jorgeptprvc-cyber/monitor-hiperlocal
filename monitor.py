@@ -463,16 +463,13 @@ catch(e){{ vistos=new Set(); }}
 const fFecha=document.getElementById('f-fecha');
 (function(){{
   const hoy=new Date(); hoy.setHours(0,0,0,0);
-  const fmt=d=>String(d.getDate()).padStart(2,'0')+'-'
-    +String(d.getMonth()+1).padStart(2,'0')+'-'+d.getFullYear();
   const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')
     +'-'+String(d.getDate()).padStart(2,'0');
   for(let i=0;i<=7;i++){{
     const d=new Date(hoy); d.setDate(hoy.getDate()-i);
     const o=document.createElement('option');
     o.value=iso(d);
-    o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días')
-      +' ('+fmt(d)+')';
+    o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días');
     fFecha.appendChild(o);
   }}
   fFecha.value=fFecha.options[7].value;  // por defecto, última semana
