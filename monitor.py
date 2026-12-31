@@ -363,7 +363,8 @@ def generar_panel(con, ahora):
         color = colores.get(categoria, "#475569")
         fecha = formatear_fecha(vista)
         tarjetas.append(
-            f'<article class="tarjeta" data-localidad="{html.escape(localidad)}" '
+            f'<article class="tarjeta" data-fecha="{html.escape(str(vista)[:10])}" '
+            f'data-localidad="{html.escape(localidad)}" '
             f'data-isla="{html.escape(isla)}" data-categoria="{html.escape(categoria)}" '
             f'data-url="{html.escape(url)}" '
             f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
@@ -438,6 +439,8 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <select id="f-categoria"><option value="">Todos</option>{opciones(categorias)}</select></div>
 <div><label for="f-isla">Isla</label>
 <select id="f-isla"><option value="">Todas</option>{opciones(islas)}</select></div>
+<div><label for="f-fecha">Desde</label>
+<select id="f-fecha"></select></div>
 <div><label for="f-estado">Estado</label>
 <select id="f-estado"><option value="">Todos</option>
 <option value="no-visto">No vistos</option>
@@ -459,6 +462,23 @@ const CLAVE_VISTOS='monitor-hiperlocal-vistos-v1';
 let vistos;
 try{{ vistos=new Set(JSON.parse(localStorage.getItem(CLAVE_VISTOS)||'[]')); }}
 catch(e){{ vistos=new Set(); }}
+const fFecha=document.getElementById('f-fecha');
+(function(){{
+  const hoy=new Date(); hoy.setHours(0,0,0,0);
+  const fmt=d=>String(d.getDate()).padStart(2,'0')+'-'
+    +String(d.getMonth()+1).padStart(2,'0')+'-'+d.getFullYear();
+  const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')
+    +'-'+String(d.getDate()).padStart(2,'0');
+  for(let i=0;i<=7;i++){{
+    const d=new Date(hoy); d.setDate(hoy.getDate()-i);
+    const o=document.createElement('option');
+    o.value=iso(d);
+    o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días')
+      +' ('+fmt(d)+')';
+    fFecha.appendChild(o);
+  }}
+  fFecha.value=fFecha.options[7].value;  // por defecto, última semana
+}})();
 const loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
 isla=document.getElementById('f-isla'),q=document.getElementById('q'),
@@ -479,7 +499,8 @@ function filtrar(){{
   let visibles=0;
   tarjetas.forEach(t=>{{
     const visto=vistos.has(t.dataset.url);
-    const ok=(!loc.value||t.dataset.localidad===loc.value)
+    const ok=(!fFecha.value||t.dataset.fecha>=fFecha.value)
+      &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
       &&(!isla.value||t.dataset.isla===isla.value)
       &&(!estado.value||(estado.value==='visto')===visto)
@@ -508,7 +529,7 @@ document.getElementById('marcar-visibles').addEventListener('click',()=>{{
   }});
   guardarVistos(); filtrar();
 }});
-[loc,cat,isla,estado].forEach(e=>e.addEventListener('change',filtrar));
+[loc,cat,isla,estado,fFecha].forEach(e=>e.addEventListener('change',filtrar));
 q.addEventListener('input',filtrar); filtrar();
 </script></body></html>
 """, encoding="utf-8")
