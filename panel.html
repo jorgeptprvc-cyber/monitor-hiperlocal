@@ -93,7 +93,7 @@ const fFecha=document.getElementById('f-fecha');
     o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días');
     fFecha.appendChild(o);
   }
-  fFecha.value=fFecha.options[7].value;  // por defecto, última semana
+  fFecha.value=fFecha.options[0].value;  // por defecto, hoy
 })();
 const loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
