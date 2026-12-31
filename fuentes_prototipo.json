@@ -1941,14 +1941,6 @@
   "localidad_detalle": "San Fernando de Henares"
  },
  {
-  "nombre": "Ayuntamiento de Fuenlabrada — Noticias",
-  "localidad": "Pinto",
-  "isla": "Madrid",
-  "categoria": "Política",
-  "url": "https://www.ayto-fuenlabrada.es/web/portal/noticias?delta=60",
-  "localidad_detalle": "Fuenlabrada"
- },
- {
   "nombre": "Ayuntamiento de Ciempozuelos — Noticias",
   "localidad": "Pinto",
   "isla": "Madrid",
@@ -1987,14 +1979,6 @@
   "categoria": "Política",
   "url": "https://getafe.es/",
   "localidad_detalle": "Getafe"
- },
- {
-  "nombre": "Ayuntamiento de Majadahonda — Noticias",
-  "localidad": "Boadilla del Monte",
-  "isla": "Madrid",
-  "categoria": "Política",
-  "url": "https://www.majadahonda.org/home",
-  "localidad_detalle": "Majadahonda"
  },
  {
   "nombre": "Ayuntamiento de Pozuelo de Alarcón — Noticias",
@@ -2363,26 +2347,6 @@
   "url": "http://santamariadelaalameda.es/",
   "feed_url": "http://santamariadelaalameda.com/feed/",
   "localidad_detalle": "Santa María de la Alameda"
- },
- {
-  "nombre": "C.F. Rayo Majadahonda — Noticias",
-  "localidad": "Boadilla del Monte",
-  "isla": "Madrid",
-  "categoria": "Deportes",
-  "url": "https://www.rayomajadahonda.es/datos-generales/actualidad/noticias",
-  "categoria_fija": true,
-  "patron_url": "/noticia/.{15,}",
-  "localidad_detalle": "Majadahonda"
- },
- {
-  "nombre": "Baloncesto Fuenlabrada — Noticias",
-  "localidad": "Pinto",
-  "isla": "Madrid",
-  "categoria": "Deportes",
-  "url": "https://baloncestofuenlabrada.com/",
-  "categoria_fija": true,
-  "feed_url": "https://baloncestofuenlabrada.com/feed/",
-  "localidad_detalle": "Fuenlabrada"
  },
  {
   "nombre": "Getafe C.F. — Noticias",
