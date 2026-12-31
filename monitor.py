@@ -252,8 +252,8 @@ def procesar_fuente(fuente):
 
 
 def importar_historico(con):
-    if con.execute("SELECT COUNT(*) FROM novedades").fetchone()[0]:
-        return
+    # Fusiona siempre el histórico JSON: es la copia que viaja en el
+    # repositorio y puede traer novedades que la BD local no conoce.
     if HISTORICO.exists():
         for fila in json.loads(HISTORICO.read_text(encoding="utf-8")):
             con.execute("INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
