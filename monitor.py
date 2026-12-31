@@ -437,8 +437,6 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <select id="f-localidad"><option value="">Todas</option>{opciones(localidades)}</select></div>
 <div><label for="f-categoria">Género</label>
 <select id="f-categoria"><option value="">Todos</option>{opciones(categorias)}</select></div>
-<div><label for="f-isla">Isla</label>
-<select id="f-isla"><option value="">Todas</option>{opciones(islas)}</select></div>
 <div><label for="f-fecha">Desde</label>
 <select id="f-fecha"></select></div>
 <div><label for="f-estado">Estado</label>
@@ -481,7 +479,7 @@ const fFecha=document.getElementById('f-fecha');
 }})();
 const loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
-isla=document.getElementById('f-isla'),q=document.getElementById('q'),
+q=document.getElementById('q'),
 estado=document.getElementById('f-estado'),
 contador=document.getElementById('contador'),
 vacio=document.getElementById('vacio'),
@@ -502,7 +500,6 @@ function filtrar(){{
     const ok=(!fFecha.value||t.dataset.fecha>=fFecha.value)
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
-      &&(!isla.value||t.dataset.isla===isla.value)
       &&(!estado.value||(estado.value==='visto')===visto)
       &&t.dataset.buscar.includes(q.value.toLowerCase());
     t.style.display=ok?'':'none'; if(ok)visibles++;
@@ -529,7 +526,7 @@ document.getElementById('marcar-visibles').addEventListener('click',()=>{{
   }});
   guardarVistos(); filtrar();
 }});
-[loc,cat,isla,estado,fFecha].forEach(e=>e.addEventListener('change',filtrar));
+[loc,cat,estado,fFecha].forEach(e=>e.addEventListener('change',filtrar));
 q.addEventListener('input',filtrar); filtrar();
 </script></body></html>
 """, encoding="utf-8")
