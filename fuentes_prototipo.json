@@ -2360,5 +2360,30 @@
    "egido pinto"
   ],
   "usar_rss": false
+ },
+ {
+  "nombre": "Diario de Madrid — Carabanchel (Deportes)",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://diario.madrid.es/carabanchel/",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "deporte",
+   "deportivo",
+   "deportiva",
+   "fútbol",
+   "futbol",
+   "baloncesto",
+   "atletismo",
+   "duatlón",
+   "duatlon",
+   "carrera",
+   "torneo",
+   "polideportivo",
+   "piscina",
+   "liga",
+   "club"
+  ]
  }
 ]
