@@ -367,7 +367,12 @@ def generar_panel(con, ahora):
     def novedad(fila):
         return momento(fila[8]) or momento(fila[6]) or datetime.min
     filas.sort(key=novedad, reverse=True)
+    def territorio(isla):
+        return isla if isla in ("Castellón", "Madrid") else "Canarias"
     localidades = sorted({f[0] for f in filas})
+    localidades_por_territorio = {
+        t: sorted({f[0] for f in filas if territorio(f[1]) == t})
+        for t in ("Canarias", "Castellón", "Madrid")}
     islas = sorted({f[1] for f in filas})
     categorias = sorted({f[2] for f in filas})
     colores = {
@@ -384,7 +389,9 @@ def generar_panel(con, ahora):
         tarjetas.append(
             f'<article class="tarjeta" data-fecha="{html.escape(str(vista)[:10])}" '
             f'data-localidad="{html.escape(localidad)}" '
-            f'data-isla="{html.escape(isla)}" data-categoria="{html.escape(categoria)}" '
+            f'data-isla="{html.escape(isla)}" '
+            f'data-territorio="{html.escape(territorio(isla))}" '
+            f'data-categoria="{html.escape(categoria)}" '
             f'data-url="{html.escape(url)}" '
             f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
             f'<div class="fila"><span class="chip" style="background:{color}">'
@@ -454,6 +461,11 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <p>Actualizado {formatear_fecha(ahora)}</p>
 </div></header>
 <section class="filtros"><div class="interior">
+<div><label for="f-territorio">Territorio</label>
+<select id="f-territorio"><option value="">Todos</option>
+<option value="Canarias">Canarias</option>
+<option value="Castellón">Castellón</option>
+<option value="Madrid">Madrid</option></select></div>
 <div><label for="f-localidad">Localidad</label>
 <select id="f-localidad"><option value="">Todas</option>{opciones(localidades)}</select></div>
 <div><label for="f-categoria">Género</label>
@@ -493,7 +505,8 @@ const fFecha=document.getElementById('f-fecha');
   }}
   fFecha.value=fFecha.options[0].value;  // por defecto, hoy
 }})();
-const loc=document.getElementById('f-localidad'),
+const ter=document.getElementById('f-territorio'),
+loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
 estado=document.getElementById('f-estado'),
 contador=document.getElementById('contador'),
@@ -513,6 +526,7 @@ function filtrar(){{
   tarjetas.forEach(t=>{{
     const visto=vistos.has(t.dataset.url);
     const ok=(!fFecha.value||t.dataset.fecha>=fFecha.value)
+      &&(!ter.value||t.dataset.territorio===ter.value)
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
       &&(!estado.value||(estado.value==='visto')===visto);
@@ -528,6 +542,16 @@ function filtrar(){{
     +noVistos+' sin ver';
   vacio.style.display=visibles?'none':'block';
 }}
+const LOCALIDADES={json.dumps(localidades_por_territorio, ensure_ascii=False)};
+function rehacerLocalidades(){{
+  const elegida=loc.value;
+  const lista=ter.value?LOCALIDADES[ter.value]
+    :[...new Set(Object.values(LOCALIDADES).flat())].sort();
+  loc.innerHTML='<option value="">Todas</option>'
+    +lista.map(l=>'<option value="'+l+'">'+l+'</option>').join('');
+  loc.value=lista.includes(elegida)?elegida:'';
+}}
+ter.addEventListener('change',()=>{{ rehacerLocalidades(); filtrar(); }});
 tarjetas.forEach(t=>{{
   pintar(t);
   t.querySelector('.estado-btn').addEventListener('click',()=>{{
