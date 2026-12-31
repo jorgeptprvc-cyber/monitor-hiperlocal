@@ -619,5 +619,180 @@
   "isla": "Madrid",
   "categoria": "Política",
   "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Carabanchel/Noticias-de-Carabanchel?vgnextchannel=a48aca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=7d45b054ad23e510VgnVCM2000001f4a900aRCRD"
+ },
+ {
+  "nombre": "PortCastelló — Notas de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.portcastello.com/comunicacion/notas-de-prensa/",
+  "patron_url": "/notas-de-prensa/.{10,}"
+ },
+ {
+  "nombre": "Benicàssim Turismo — Eventos",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Ocio",
+  "url": "https://turismo.benicassim.es/evento/"
+ },
+ {
+  "nombre": "SME Burriana — Deportes municipal",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://sme.burriana.es/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Turismo de Vinaròs — Agenda",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Ocio",
+  "url": "https://turisme.vinaros.es/es/actualidad/agenda/agenda_page",
+  "patron_url": "/agenda/.{15,}"
+ },
+ {
+  "nombre": "SME Vinaròs — Deportes municipal",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://esports.vinaros.es/es",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Ajuntament de Peníscola — Notícies",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://va.peniscola.org/ver/3/Not%C3%ADcies.html",
+  "patron_url": "/ver/\\d+/.{15,}"
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "castell"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "benic"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "burriana"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "oropesa"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "vinar"
+  ]
+ },
+ {
+  "nombre": "Diputación de Castellón — Actualidad",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.dipcas.es/es/posts/public/index?list=1",
+  "patron_url": "/es/actualidad/.{15,}",
+  "filtro_titulo": [
+   "peníscola",
+   "peniscola"
+  ]
+ },
+ {
+  "nombre": "C.D. Galapagar — Noticias",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://cdgalapagar.com/noticias",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Red de Teatros CAM — Programación",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.madrid.org/clas_artes/red/torrejon.html",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Red de Teatros CAM — Programación",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.madrid.org/clas_artes/red/valdemoro.html",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Red de Teatros CAM — Programación",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.madrid.org/clas_artes/red/galapagar.html",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Red de Teatros CAM — Programación",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.madrid.org/clas_artes/red/boadilla.html",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Inter Movistar — Noticias",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.intermovistar.com/noticias-empresas/",
+  "feed_url": "https://www.intermovistar.com/feed/",
+  "categoria_fija": true
  }
 ]
