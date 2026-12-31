@@ -367,6 +367,11 @@ def main():
             nuevas += 1
             if not fecha_pub:
                 fecha_pub = extraer_fecha_articulo(url)
+            if not fecha_pub and not primera_vez:
+                # Fuente ya consultada antes: si la URL no constaba en
+                # la revisión anterior, se publicó entre esa revisión y
+                # esta. La fecha de descubrimiento la ubica sin inventar.
+                fecha_pub = ahora[:10]
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
                 (clave, titulo, fuente["nombre"], fuente["localidad"],
