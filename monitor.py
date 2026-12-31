@@ -140,7 +140,7 @@ def normalizar_texto(texto):
     t = unicodedata.normalize("NFKD", str(texto or "").lower())
     return "".join(c for c in t if not unicodedata.combining(c))
 
-# Las 23 localidades de Jorge, para la auditoría semanal (92 combinaciones)
+# Las 23 localidades de Jorge, para la auditoría semanal (115 combinaciones)
 LOCALIDADES_TODAS = [
     "La Laguna", "Arona", "Telde", "Puerto del Rosario", "Arrecife",
     "La Palma", "El Hierro", "La Gomera",
@@ -149,10 +149,19 @@ LOCALIDADES_TODAS = [
     "Torrejón de Ardoz", "El Escorial", "Pinto", "Valdemoro", "Aranjuez",
     "Galapagar", "Carabanchel", "Boadilla del Monte",
 ]
-GENEROS = ["Sucesos", "Deportes", "Política", "Ocio"]
+GENEROS = ["Sucesos", "Deportes", "Política", "Ocio", "Actualidad"]
+
+
+_CACHE_DESCARGAS = {}
 
 
 def descargar(url):
+    # Caché por ejecución: las fuentes nacionales se duplican por
+    # localidad (Guardia Civil, Policía, Interior…) y sin esto la
+    # misma nota se descargaría una vez por duplicado. Con caché se
+    # baja una vez y se reparte entre localidades.
+    if url in _CACHE_DESCARGAS:
+        return _CACHE_DESCARGAS[url]
     # Deadline total además del timeout de socket: hay webs que gotean
     # bytes sin cerrar y colgarían la ejecución horaria entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -171,7 +180,9 @@ def descargar(url):
         tipo = r.headers.get_content_type()
         charset = r.headers.get_content_charset() or "utf-8"
         url_final = r.geturl()
-    return datos.decode(charset, errors="replace"), tipo, url_final
+    resultado = (datos.decode(charset, errors="replace"), tipo, url_final)
+    _CACHE_DESCARGAS[url] = resultado
+    return resultado
 
 
 class ExtractorEnlaces(HTMLParser):
@@ -328,6 +339,36 @@ def leer_api_wp(url_api):
     return items
 
 
+def leer_api_aem(url_api):
+    """QueryBuilder público de AEM (sala de prensa de Renfe): el
+    listado HTML es una carcasa JS sin enlaces. La URL lleva {ano};
+    se piden el año en curso y el anterior (la descarga va cacheada,
+    así que duplicar por localidad no repite la petición)."""
+    items = []
+    for ano in (date.today().year, date.today().year - 1):
+        texto, _, _ = descargar(url_api.replace("{ano}", str(ano)))
+        datos = json.loads(texto)
+        for hit in datos.get("hits", []):
+            ruta = hit.get("path", "")
+            partes = ruta.strip("/").split("/")
+            # .../noticias/AAAA/MM/slug: fuera carpetas de año/mes
+            if len(partes) < 3 or not re.fullmatch(r"20\d{2}", partes[-3]) \
+                    or not re.fullmatch(r"\d{1,2}", partes[-2]):
+                continue
+            titulo = html.unescape(str(hit.get("title") or "")).strip()
+            if not titulo or titulo == partes[-1]:
+                titulo = partes[-1].replace("-", " ").capitalize()
+            url = "https://grupo.renfe.com" + ruta.replace(
+                "/content/grupo-renfe", "", 1)
+            items.append((url, titulo, "", ""))
+    # Más recientes primero por año/mes de la ruta
+    def clave(item):
+        p = item[0].rstrip("/").split("/")
+        return (p[-3], p[-2].zfill(2))
+    items.sort(key=clave, reverse=True)
+    return items[:60]
+
+
 def pasa_filtro(item, filtro):
     """filtro_titulo mira titular, URL y descripción, sin acentos."""
     if not filtro:
@@ -365,7 +406,41 @@ def subcategoria_sucesos(titulo):
         return "afecciones"
     return ""
 
+
+# Política en sentido estricto (Jorge, 2026-12-31): gobierno, partidos,
+# plenos, presupuestos, ordenanzas, elecciones, cargos y decisiones
+# institucionales. Lo institucional-social (educación, sanidad, empleo,
+# vivienda, servicios, obras, transporte, comercio) NO es Política:
+# cae en el quinto género, Actualidad, cajón por defecto.
+LEXICON_POLITICA = [
+    r"pleno", r"plenos", r"ple municipal", r"presupuesto", r"presupuestos",
+    r"pressupost", r"pressupostos", r"ordenanza", r"ordenanzas",
+    r"ordenanca", r"ordenances", r"elecciones", r"eleccions",
+    r"electoral", r"mocion", r"mocio", r"junta de gobierno",
+    r"junta de govern", r"gobierno municipal", r"govern municipal",
+    r"decreto", r"decret", r"bando municipal", r"ban municipal",
+    r"nombramiento", r"nomenament", r"dimision", r"dimissio",
+    r"cese de", r"toma de posesion", r"investidura", r"concejales",
+    r"regidors", r"oposicion municipal", r"grupo municipal",
+    r"grup municipal", r"partido popular", r"partit popular",
+    r"partido socialista", r"partit socialista", r"vox", r"sumar",
+    r"podemos", r"compromis", r"coalicion canaria", r"nueva canarias",
+    r"impuestos municipales", r"tasas municipales", r"ibi",
+    r"plusvalia", r"ordenanzas fiscales", r"sesion plenaria",
+    r"sessio plenaria", r"aprobacion definitiva", r"aprovacio definitiva",
+    r"consejo de gobierno", r"consell de govern", r"parlamento",
+    r"parlament", r"congreso de los diputados", r"senado",
+    r"delegado del gobierno", r"delegada del gobierno",
+    r"subdelegado del gobierno", r"subdelegada del gobierno",
+]
+RE_POLITICA = _compilar(LEXICON_POLITICA)
+
 def categorizar(titulo, categoria_fuente):
+    """Géneros estrictos (Jorge, 2026-12-31): Sucesos, Deportes,
+    Política y Ocio solo si el título casa con claridad; el resto es
+    Actualidad. La categoría de la fuente solo rescata si es de un
+    género temático (club→Deportes, agenda→Ocio); una fuente
+    «Política» genérica (ayuntamiento) ya no tiñe todo de Política."""
     t = normalizar_texto(titulo)
     if RE_SUCESOS_FUERTE.search(t):
         return "Sucesos"
@@ -373,9 +448,98 @@ def categorizar(titulo, categoria_fuente):
         return "Deportes"
     if RE_SUCESOS_GENERICO.search(t):
         return "Sucesos"
+    if RE_POLITICA.search(t):
+        return "Política"
     if RE_OCIO.search(t):
         return "Ocio"
-    return categoria_fuente
+    if categoria_fuente in ("Deportes", "Sucesos", "Ocio"):
+        return categoria_fuente
+    return "Actualidad"
+
+
+class _SinBoilerplate(HTMLParser):
+    """Texto visible sin menús, pie ni bloques de relacionadas: el
+    megamenú de las delegaciones nombra todas las islas/provincias y
+    Renfe enlaza la nota de El Escorial desde cualquier otra."""
+    SALTAR = ("script", "style", "nav", "header", "footer", "aside",
+              "form")
+    CLASES = ("menu", "nav", "footer", "header", "sidebar", "related",
+              "relacionad", "breadcrumb", "megamenu")
+
+    VACIAS = ("area", "base", "br", "col", "embed", "hr", "img",
+              "input", "link", "meta", "source", "track", "wbr")
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.partes = []
+        self._pila = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag in self.VACIAS:
+            return
+        a = dict(attrs)
+        clase = (a.get("class", "") + " " + a.get("id", "")).lower()
+        if self._pila:
+            self._pila.append(tag)
+        elif tag in self.SALTAR or "card" in tag or \
+                any(c in clase for c in self.CLASES):
+            self._pila.append(tag)
+
+    def handle_endtag(self, tag):
+        if self._pila and tag in self._pila:
+            while self._pila:
+                if self._pila.pop() == tag:
+                    break
+
+    def handle_data(self, data):
+        if not self._pila:
+            self.partes.append(data)
+
+
+def texto_sin_boilerplate(html_texto):
+    parser = _SinBoilerplate()
+    try:
+        parser.feed(html_texto)
+    except Exception:
+        return re.sub(r"<[^>]+>", " ", html_texto)
+    return " ".join(parser.partes)
+
+
+def aplicar_filtros(items, fuente):
+    """Recall primero (Jorge, 2026-12-31): una nota entra si casa el
+    filtro de título/descripción O el de cuerpo. El cuerpo se abre
+    solo para las que no casan por título (máx. 40) y la descarga va
+    cacheada por ejecución, así que duplicar la fuente por localidad
+    no multiplica descargas: cada nota se baja una vez."""
+    filtro = fuente.get("filtro_titulo")
+    filtro_cuerpo = fuente.get("filtro_cuerpo")
+    if not filtro_cuerpo:
+        return [i for i in items if pasa_filtro(i, filtro)][:40]
+    confirmados, pendientes = [], []
+    for item in items:
+        if filtro and pasa_filtro(item, filtro):
+            confirmados.append(item)
+        else:
+            pendientes.append(item)
+    claves = [normalizar_texto(t) for t in filtro_cuerpo]
+    for url, titulo, fecha_pub, descripcion in pendientes[:40]:
+        try:
+            cuerpo, _, _ = descargar(url)
+        except Exception:
+            continue
+        # Fuera menús/pie: el megamenú de las delegaciones nombra
+        # todas las islas/provincias y casaría con cualquier filtro.
+        limpio = re.sub(
+            r"<(script|style|nav|header|footer|aside|form)\b.*?</\1>",
+            " ", cuerpo, flags=re.I | re.S)
+        limpio = texto_sin_boilerplate(limpio)
+        texto_cuerpo = normalizar_texto(re.sub(r"<[^>]+>", " ", limpio))
+        if any(re.search(r"\b" + re.escape(c) + r"\b", texto_cuerpo)
+               for c in claves):
+            if not fecha_pub:
+                fecha_pub = extraer_fecha_articulo(url)
+            confirmados.append((url, titulo, fecha_pub, descripcion))
+    return confirmados[:40]
 
 
 def procesar_fuente(fuente):
@@ -385,12 +549,22 @@ def procesar_fuente(fuente):
     que un día cortan y al siguiente responden por otra puerta."""
     filtro = fuente.get("filtro_titulo")
     avisos = []
+    # 0a-bis) API AEM fijada (Renfe)
+    if fuente.get("aem_url"):
+        try:
+            items = leer_api_aem(fuente["aem_url"])
+            if items:
+                return (aplicar_filtros(items, fuente),
+                        "API AEM (QueryBuilder)", "")
+            avisos.append("API AEM sin items")
+        except Exception as e:
+            avisos.append(f"API AEM {type(e).__name__}: {e}")
     # 0a) API WordPress fijada en la configuración
     if fuente.get("api_url"):
         try:
             items = leer_api_wp(fuente["api_url"])
             if items:
-                return ([i for i in items if pasa_filtro(i, filtro)][:40],
+                return (aplicar_filtros(items, fuente),
                         f"API WordPress ({fuente['api_url']})", "")
             avisos.append("API sin items")
         except Exception as e:
@@ -400,7 +574,7 @@ def procesar_fuente(fuente):
         try:
             items = leer_rss(fuente["feed_url"])
             if items:
-                return ([i for i in items if pasa_filtro(i, filtro)][:40],
+                return (aplicar_filtros(items, fuente),
                         f"RSS ({fuente['feed_url']})", "")
             avisos.append("feed fijado sin items")
         except Exception as e:
@@ -422,8 +596,7 @@ def procesar_fuente(fuente):
             try:
                 items = leer_rss(urllib.parse.urljoin(url_final, feed))
                 if items:
-                    return ([i for i in items
-                             if pasa_filtro(i, filtro)][:40],
+                    return (aplicar_filtros(items, fuente),
                             f"RSS ({feed})", "")
             except Exception:
                 continue
@@ -458,6 +631,29 @@ def procesar_fuente(fuente):
                 if 1 <= int(d) <= 31 and 1 <= int(m) <= 12:
                     fecha_tarjeta = "%04d-%02d-%02d" % (int(a), int(m),
                                                         int(d))
+            if not fecha_tarjeta:
+                # También «20 dic 2026» / «20 de diciembre de 2026» en
+                # la tarjeta (p. ej. CDC Moscardó).
+                meses = {"ene": 1, "feb": 2, "mar": 3, "abr": 4,
+                         "may": 5, "jun": 6, "jul": 7, "ago": 8,
+                         "sep": 9, "sept": 9, "oct": 10, "nov": 11,
+                         "dic": 12, "enero": 1, "febrero": 2,
+                         "marzo": 3, "abril": 4, "mayo": 5,
+                         "junio": 6, "julio": 7, "agosto": 8,
+                         "septiembre": 9, "setiembre": 9,
+                         "octubre": 10, "noviembre": 11,
+                         "diciembre": 12}
+                mtxt = re.search(
+                    r"\b(\d{1,2})\s+(?:de\s+)?(ene|feb|mar|abr|may|jun|"
+                    r"jul|ago|sept?|oct|nov|dic|enero|febrero|marzo|"
+                    r"abril|mayo|junio|julio|agosto|septiembre|"
+                    r"setiembre|octubre|noviembre|diciembre)\.?\s+"
+                    r"(?:de\s+)?(20\d{2})\b", titulo, flags=re.I)
+                if mtxt and 1 <= int(mtxt.group(1)) <= 31:
+                    fecha_tarjeta = "%04d-%02d-%02d" % (
+                        int(mtxt.group(3)),
+                        meses[mtxt.group(2).lower()],
+                        int(mtxt.group(1)))
             titulo = re.sub(r"\s*\d{1,2}[/.]\d{1,2}[/.]20\d{2}\s*"
                             r"(leer m[aá]s)?\s*$", "", titulo,
                             flags=re.I).strip()
@@ -470,27 +666,7 @@ def procesar_fuente(fuente):
             if len(titulo) > 180:
                 titulo = titulo[:180].rsplit(" ", 1)[0].strip() + "…"
         items.append((url, titulo, fecha_tarjeta, ""))
-    items = [i for i in items if pasa_filtro(i, filtro)]
-    # 3) filtro_cuerpo: la localidad/equipo solo aparece en el cuerpo
-    # del artículo, no en el titular del listado (p. ej. crónicas de
-    # jornada de la RFEVB, donde Pinto va dentro del texto). Se abre
-    # cada candidata (máx. 20) y de paso se extrae su fecha real.
-    filtro_cuerpo = fuente.get("filtro_cuerpo")
-    if filtro_cuerpo:
-        confirmados = []
-        for url, titulo, fecha_pub, descripcion in items[:20]:
-            try:
-                cuerpo, _, _ = descargar(url)
-            except Exception:
-                continue
-            texto_cuerpo = normalizar_texto(
-                re.sub(r"<[^>]+>", " ", cuerpo))
-            if any(normalizar_texto(t) in texto_cuerpo
-                   for t in filtro_cuerpo):
-                if not fecha_pub:
-                    fecha_pub = extraer_fecha_articulo(url)
-                confirmados.append((url, titulo, fecha_pub, descripcion))
-        items = confirmados
+    items = aplicar_filtros(items, fuente)
     metodo = "enlaces del listado"
     if avisos:
         metodo += " (tras fallar " + "; ".join(avisos) + ")"
@@ -564,7 +740,7 @@ def fecha_como_date(valor):
 
 def auditoria_semanal(con, hoy=None):
     """Huecos localidad×género sin contenido con fecha de publicación
-    en los últimos 7 días (92 combinaciones). Regla de Jorge: todas
+    en los últimos 7 días (115 combinaciones). Regla de Jorge: todas
     las semanas, todo de todos los sitios."""
     hoy = hoy or date.today()
     desde = hoy - timedelta(days=6)
@@ -622,16 +798,25 @@ def extraer_fecha_articulo(url):
                 return valor[:10]
     limpio = re.sub(r"<[^>]+>", " ", texto)
     limpio = re.sub(r"\s+", " ", limpio)
-    m = re.search(r"\b(\d{1,2})\s+de\s+(" + "|".join(MESES) +
-                  r")\s+de\s+(20\d{2})\b", limpio, re.I)
-    if m:
-        return "%04d-%02d-%02d" % (int(m.group(3)),
-                                   MESES[m.group(2).lower()],
-                                   int(m.group(1)))
-    m = re.search(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b", limpio)
-    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
-        return "%04d-%02d-%02d" % (int(m.group(3)), int(m.group(2)),
-                                   int(m.group(1)))
+    # Candidatas escritas y numéricas: se elige la más reciente no
+    # futura. La primera del HTML puede ser del megamenú (delegaciones
+    # del Gobierno: la DANA de 2024 antes que la fecha real de 2026).
+    candidatas = []
+    for m in re.finditer(r"\b(\d{1,2})\s+(?:de\s+)?(" +
+                         "|".join(MESES) +
+                         r")\s+(?:de\s+)?(20\d{2})\b", limpio, re.I):
+        candidatas.append("%04d-%02d-%02d" % (
+            int(m.group(3)), MESES[m.group(2).lower()],
+            int(m.group(1))))
+    for m in re.finditer(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b",
+                         limpio):
+        if 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
+            candidatas.append("%04d-%02d-%02d" % (
+                int(m.group(3)), int(m.group(2)), int(m.group(1))))
+    hoy = date.today().isoformat()
+    validas = [c for c in candidatas if c <= hoy]
+    if validas:
+        return max(validas)
     # Fecha en la propia URL: /2026/12/31/ o /2026-12-31-
     m = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
     if m:
@@ -784,10 +969,11 @@ def generar_panel(con, ahora):
                   | {f[0] for f in filas if territorio(f[1]) == t})
         for t in ("Canarias", "Castellón", "Madrid")}
     islas = sorted({f[1] for f in filas})
-    categorias = sorted({f[2] for f in filas})
+    categorias = [g for g in GENEROS if g in {f[2] for f in filas}]
     colores = {
         "Política": "#3b82f6", "Sucesos": "#e11d48",
         "Deportes": "#16a34a", "Ocio": "#9333ea",
+        "Actualidad": "#d97706",
     }
     def opciones(valores):
         return "".join(f'<option value="{html.escape(v)}">{html.escape(v)}</option>'

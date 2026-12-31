@@ -1175,9 +1175,10 @@
   "isla": "Madrid",
   "categoria": "Política",
   "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
-  "filtro_titulo": [
-   "gómez ulla",
-   "gomez ulla"
+  "filtro_cuerpo": [
+   "gomez ulla",
+   "carabanchel",
+   "hospital central de la defensa"
   ]
  },
  {
@@ -2386,5 +2387,2557 @@
    "club"
   ],
   "feed_url": "https://diario.madrid.es/carabanchel/feed/"
+ },
+ {
+  "nombre": "CDC Moscardó — Noticias",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://cdcmoscardo.es/noticias",
+  "categoria_fija": true,
+  "localidad_detalle": "Usera",
+  "fecha_en_tarjeta": true,
+  "patron_url": "/noticia-.{10,}"
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario",
+   "tenerife",
+   "santa cruz de tenerife"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario",
+   "tenerife",
+   "santa cruz de tenerife"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "tenerife",
+   "santa cruz de tenerife",
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ],
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora",
+   "tenerife"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora",
+   "tenerife"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "tenerife",
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ],
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana",
+   "gran canaria",
+   "las palmas de gran canaria"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana",
+   "gran canaria",
+   "las palmas de gran canaria"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "gran canaria",
+   "las palmas de gran canaria",
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ],
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje",
+   "fuerteventura"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje",
+   "fuerteventura"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "fuerteventura",
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ],
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria",
+   "lanzarote"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria",
+   "lanzarote"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "lanzarote",
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ],
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana",
+   "la palma"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana",
+   "la palma"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "la palma",
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ],
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa",
+   "el hierro"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa",
+   "el hierro"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "el hierro",
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ],
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago",
+   "la gomera"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago",
+   "la gomera"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "la gomera",
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ],
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta",
+   "castellon",
+   "castello",
+   "provincia de castellon"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta",
+   "castellon",
+   "castello",
+   "provincia de castellon"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "castellon",
+   "castello",
+   "plana alta",
+   "provincia de castellon",
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc"
+  ],
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "benicassim",
+   "benicasim",
+   "plana alta",
+   "castellon",
+   "castello",
+   "borriol",
+   "desert de les palmes"
+  ],
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ],
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "vila real",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ],
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "castellon",
+   "castello",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ],
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "vinaros",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ],
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "peniscola",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ],
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos"
+  ],
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama"
+  ],
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco"
+  ],
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega"
+  ],
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola"
+  ],
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba"
+  ],
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche"
+  ],
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ]
+ },
+ {
+  "nombre": "Protección Civil nacional — Notas de prensa",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.proteccioncivil.es/es/sala-de-prensa/notas-prensa",
+  "patron_url": "^https://www\\.proteccioncivil\\.es/es/-/",
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ]
+ },
+ {
+  "nombre": "Ministerio del Interior — Sala de prensa",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.interior.gob.es/opencms/es/prensa/noticias",
+  "patron_url": "/opencms/es/detalle/articulo/",
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ]
+ },
+ {
+  "nombre": "Agencia Tributaria — Notas de prensa",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.html",
+  "feed_url": "https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml",
+  "filtro_titulo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna"
+  ],
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ]
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "tenerife",
+   "santa cruz de tenerife",
+   "la laguna"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "tenerife",
+   "arona"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "gran canaria",
+   "las palmas de gran canaria",
+   "telde"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "fuerteventura",
+   "puerto del rosario"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "lanzarote",
+   "arrecife"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "la palma",
+   "santa cruz de la palma"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "el hierro",
+   "valverde"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Canarias — Actualidad",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "la gomera",
+   "san sebastian de la gomera"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
+  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "castellon",
+   "castello",
+   "plana alta",
+   "provincia de castellon"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "benicassim",
+   "benicasim",
+   "plana alta",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "vinaros",
+   "baix maestrat",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "filtro_titulo": [
+   "peniscola",
+   "baix maestrat",
+   "castellon",
+   "castello"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
+  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Delegación del Gobierno en Madrid — Actualidad",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ],
+  "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
+  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_cuerpo": [
+   "torrejon",
+   "base aerea de torrejon",
+   "caoc"
+  ]
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_cuerpo": [
+   "brican",
+   "brigada canarias",
+   "general aleman ramirez",
+   "las palmas de gran canaria",
+   "gran canaria",
+   "telde"
+  ]
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_cuerpo": [
+   "fuerteventura",
+   "pajara",
+   "puerto del rosario",
+   "brigada canarias"
+  ]
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_cuerpo": [
+   "tenerife",
+   "la laguna",
+   "brigada canarias"
+  ]
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_cuerpo": [
+   "tenerife",
+   "arona",
+   "brigada canarias"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-tfn-",
+   "tenerife-norte",
+   "ciudad-de-la-laguna",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-tfs-",
+   "tenerife-sur",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-lpa-",
+   "gran-canaria",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-fue-",
+   "fuerteventura",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-ace-",
+   "lanzarote",
+   "cesar-manrique",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-spc-",
+   "la-palma",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-vde-",
+   "el-hierro",
+   "hierro",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Aena — Notas de prensa",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://www.aena.es/es/corporativa/prensa/notas-de-prensa-y-fotonoticias.html",
+  "usar_rss": false,
+  "patron_url": "/doc/detalleprensa/.*\\.pdf",
+  "filtro_titulo": [
+   "-gmz-",
+   "la-gomera",
+   "gomera",
+   "-can-"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta",
+   "castellon",
+   "castello",
+   "provincia de castellon"
+  ],
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta",
+   "castellon",
+   "castello",
+   "provincia de castellon"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries",
+   "castellon",
+   "castello"
+  ],
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora",
+   "castellon",
+   "castello"
+  ],
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona",
+   "castellon",
+   "castello"
+  ],
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona",
+   "castellon",
+   "castello"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos"
+  ],
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama"
+  ],
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco"
+  ],
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega"
+  ],
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola"
+  ],
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Renfe — Sala de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://grupo.renfe.com/es/es/sala-de-prensa",
+  "aem_url": "https://grupo.renfe.com/bin/querybuilder.json?path=/content/grupo-renfe/es/es/sala-de-prensa/noticias/{ano}&type=cq:Page&p.limit=-1",
+  "filtro_titulo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba"
+  ],
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
  }
 ]
