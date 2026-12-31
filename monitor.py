@@ -365,6 +365,7 @@ def generar_panel(con, ahora):
         tarjetas.append(
             f'<article class="tarjeta" data-localidad="{html.escape(localidad)}" '
             f'data-isla="{html.escape(isla)}" data-categoria="{html.escape(categoria)}" '
+            f'data-url="{html.escape(url)}" '
             f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
             f'<div class="fila"><span class="chip" style="background:{color}">'
             f'{html.escape(categoria)}</span>'
@@ -372,8 +373,9 @@ def generar_panel(con, ahora):
             f'<h2><a href="{html.escape(url)}" target="_blank" rel="noopener">'
             f'{html.escape(titulo)}</a></h2>'
             f'<p class="fuente">{html.escape(fuente)}</p>'
-            f'<p class="fecha">Vista por primera vez: {html.escape(fecha)} · '
-            f'{html.escape(estado)}</p></article>')
+            f'<p class="fecha">Vista por primera vez: {html.escape(fecha)}</p>'
+            f'<button type="button" class="estado-btn">Marcar visto</button>'
+            f'</article>')
     PANEL.write_text(f"""<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -416,6 +418,14 @@ text-decoration:underline}}
 .fuente{{margin:0;font-size:.9rem;color:var(--suave)}}
 .fecha{{margin:.35rem 0 0;font-size:.8rem;color:var(--suave)}}
 #vacio{{display:none;text-align:center;color:var(--suave);padding:2.5rem 1rem}}
+.tarjeta.vista{{opacity:.55}}
+.estado-btn{{margin-top:.7rem;padding:.45rem .8rem;border:1px solid var(--borde);
+border-radius:999px;background:var(--tarjeta);color:var(--acento);
+font-size:.85rem;font-weight:600;cursor:pointer}}
+.estado-btn:hover{{border-color:var(--acento)}}
+#marcar-visibles{{width:100%;padding:.6rem;border:1px solid var(--borde);
+border-radius:9px;background:var(--tarjeta);color:var(--acento);
+font-size:.98rem;font-weight:600;cursor:pointer}}
 </style></head><body>
 <header><div class="interior">
 <h1>Monitor de fuentes hiperlocales</h1>
@@ -428,8 +438,14 @@ text-decoration:underline}}
 <select id="f-categoria"><option value="">Todos</option>{opciones(categorias)}</select></div>
 <div><label for="f-isla">Isla</label>
 <select id="f-isla"><option value="">Todas</option>{opciones(islas)}</select></div>
+<div><label for="f-estado">Estado</label>
+<select id="f-estado"><option value="">Todos</option>
+<option value="no-visto">No vistos</option>
+<option value="visto">Vistos</option></select></div>
 <div><label for="q">Buscar</label>
 <input id="q" type="search" placeholder="Palabra, fuente…"></div>
+<div><label>&nbsp;</label>
+<button type="button" id="marcar-visibles">Marcar visibles como vistos</button></div>
 </div></section>
 <main>
 <p id="contador"></p>
@@ -437,25 +453,62 @@ text-decoration:underline}}
 <p id="vacio">No hay novedades con esos filtros.</p>
 </main>
 <script>
+// Estado visto/no visto: se guarda en este navegador (localStorage),
+// por URL de cada novedad. No viaja al repositorio ni se comparte.
+const CLAVE_VISTOS='monitor-hiperlocal-vistos-v1';
+let vistos;
+try{{ vistos=new Set(JSON.parse(localStorage.getItem(CLAVE_VISTOS)||'[]')); }}
+catch(e){{ vistos=new Set(); }}
 const loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
 isla=document.getElementById('f-isla'),q=document.getElementById('q'),
+estado=document.getElementById('f-estado'),
 contador=document.getElementById('contador'),
 vacio=document.getElementById('vacio'),
 tarjetas=[...document.querySelectorAll('.tarjeta')];
+function guardarVistos(){{
+  try{{ localStorage.setItem(CLAVE_VISTOS,JSON.stringify([...vistos])); }}catch(e){{}}
+}}
+function pintar(t){{
+  const visto=vistos.has(t.dataset.url);
+  t.classList.toggle('vista',visto);
+  t.querySelector('.estado-btn').textContent=
+    visto?'Visto · marcar no visto':'Marcar visto';
+}}
 function filtrar(){{
   let visibles=0;
   tarjetas.forEach(t=>{{
+    const visto=vistos.has(t.dataset.url);
     const ok=(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
       &&(!isla.value||t.dataset.isla===isla.value)
+      &&(!estado.value||(estado.value==='visto')===visto)
       &&t.dataset.buscar.includes(q.value.toLowerCase());
     t.style.display=ok?'':'none'; if(ok)visibles++;
   }});
-  contador.textContent=visibles+' de '+tarjetas.length+' novedades';
+  const noVistos=tarjetas.filter(t=>!vistos.has(t.dataset.url)).length;
+  contador.textContent=visibles+' de '+tarjetas.length+' novedades · '
+    +noVistos+' sin ver';
   vacio.style.display=visibles?'none':'block';
 }}
-[loc,cat,isla].forEach(e=>e.addEventListener('change',filtrar));
+tarjetas.forEach(t=>{{
+  pintar(t);
+  t.querySelector('.estado-btn').addEventListener('click',()=>{{
+    if(vistos.has(t.dataset.url)) vistos.delete(t.dataset.url);
+    else vistos.add(t.dataset.url);
+    guardarVistos(); pintar(t); filtrar();
+  }});
+  t.querySelector('h2 a').addEventListener('click',()=>{{
+    vistos.add(t.dataset.url); guardarVistos(); pintar(t); filtrar();
+  }});
+}});
+document.getElementById('marcar-visibles').addEventListener('click',()=>{{
+  tarjetas.forEach(t=>{{
+    if(t.style.display!=='none'){{ vistos.add(t.dataset.url); pintar(t); }}
+  }});
+  guardarVistos(); filtrar();
+}});
+[loc,cat,isla,estado].forEach(e=>e.addEventListener('change',filtrar));
 q.addEventListener('input',filtrar); filtrar();
 </script></body></html>
 """, encoding="utf-8")
