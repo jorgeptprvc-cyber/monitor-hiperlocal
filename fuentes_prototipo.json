@@ -488,5 +488,115 @@
   "isla": "La Gomera",
   "categoria": "Política",
   "url": "https://aytovallehermoso.net/noticias/"
+ },
+ {
+  "nombre": "CD Castellón — Actualidad",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://www.cdcastellon.com/actualidad/"
+ },
+ {
+  "nombre": "Castellón Turismo — Calendario",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Ocio",
+  "url": "https://castellonturismo.org/calendario/"
+ },
+ {
+  "nombre": "Ajuntament de Benicàssim — Noticias",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://ayto.benicassim.es/noticias/",
+  "patron_url": "/noticia/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ajuntament de Burriana — Noticias",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://burriana.es/noticias/"
+ },
+ {
+  "nombre": "Villarreal CF — Actualidad",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://villarrealcf.es/es/actualidad/",
+  "patron_url": "villarrealcf\\.es/[a-z0-9-]{20,}/?$",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Oropesa del Mar — Noticias",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.oropesadelmar.es/es/noticias-0"
+ },
+ {
+  "nombre": "Ayuntamiento de Vinaròs — Noticias",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.vinaros.es/es/noticias"
+ },
+ {
+  "nombre": "Servigroup Peñíscola FS — Actualidad",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://peniscolafs.com/category/actualidad/"
+ },
+ {
+  "nombre": "Ayuntamiento de Torrejón de Ardoz — Noticias",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ayto-torrejon.es/",
+  "patron_url": "/noticia/",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Valdemoro — Noticias",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.valdemoro.es/"
+ },
+ {
+  "nombre": "Ayuntamiento de Aranjuez — Actualidad",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.aranjuez.es/categoria/actualidad/"
+ },
+ {
+  "nombre": "Ayuntamiento de Galapagar — Noticias",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://galapagar.es/",
+  "patron_url": "galapagar\\.es/[a-z0-9-]{25,}/?$",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Boadilla del Monte — Noticias",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://ayuntamientoboadilladelmonte.org/boadilla-actualidad/noticias",
+  "patron_url": "/boadilla-actualidad/noticias/.{15,}",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Boadilla del Monte — Agenda",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.ayuntamientoboadilladelmonte.org/boadilla-actualidad/agenda",
+  "patron_url": "/boadilla-actualidad/agenda/.{10,}",
+  "usar_rss": false
  }
 ]
