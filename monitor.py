@@ -61,7 +61,12 @@ CATEGORIAS = [
     ("Sucesos", ["policía", "policia", "incendio", "accidente",
      "emergencia", "detenido", "detenida", "rescate", "alerta", "bomberos",
      "protección civil", "proteccion civil", "suceso", "herido", "herida",
-     "borrasca", "peinpal", "cecopin", "corte de carretera", "cierra al tráfico"]),
+     "borrasca", "peinpal", "cecopin", "corte de carretera", "cierra al tráfico",
+     # catalán/valenciano
+     "bombers", "incendi", "emergència", "detingut", "detinguda", "rescat",
+     "ferit", "ferida", "protecció civil", "seguretat ciutadana",
+     "seguridad ciudadana", "112", "temporal", "inundaci", "desallotj",
+     "desalojo", "atropell", "colisión", "col·lisió", "vuelco", "caída de"]),
     ("Deportes", ["deporte", "fútbol", "futbol", "baloncesto", "balonmano",
      "voleibol", "lucha canaria", "partido", "liga", "campeonato", "gol",
      "victoria", "derrota", "atleta", "carrera", "crónica j", "triunfo"]),
@@ -126,7 +131,7 @@ def normalizar_url(url):
          urllib.parse.urlencode(query), ""))
 
 
-def parece_noticia(url, texto, url_fuente):
+def parece_noticia(url, texto, url_fuente, patron=None):
     p = urllib.parse.urlsplit(url)
     if p.scheme not in ("http", "https"):
         return False
@@ -149,6 +154,10 @@ def parece_noticia(url, texto, url_fuente):
     if any(x in ruta for x in ("/servicios/", "/area/", "/areas/")) and \
             "noticias" not in ruta:
         return False
+    # Si la fuente define patrón de URL de noticia, ese patrón manda:
+    # hay portales (JSP, Liferay) cuyos artículos no tienen slug.
+    if patron and re.search(patron, url):
+        return True
     # Una noticia suele tener slug largo (titular en la URL), fecha en la
     # ruta o un id numérico en una ruta de noticias. Los menús, no.
     slug = ruta.rstrip("/").rsplit("/", 1)[-1]
@@ -237,7 +246,7 @@ def procesar_fuente(fuente):
         url = urllib.parse.urljoin(url_final, href)
         if patron and not re.search(patron, url):
             continue
-        if not parece_noticia(url, texto_enlace, fuente["url"]):
+        if not parece_noticia(url, texto_enlace, fuente["url"], patron):
             continue
         clave = normalizar_url(url)
         if clave in vistos:

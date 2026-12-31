@@ -794,5 +794,605 @@
   "url": "https://www.intermovistar.com/noticias-empresas/",
   "feed_url": "https://www.intermovistar.com/feed/",
   "categoria_fija": true
+ },
+ {
+  "nombre": "Aserpinto — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://aserpinto.es/noticias/"
+ },
+ {
+  "nombre": "Club de Atletismo Las Ardillas — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://atletismoardillas.es/noticias/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Ministerio de Defensa — Notas de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.defensa.gob.es/gabinete/notasPrensa/",
+  "filtro_titulo": [
+   "gómez ulla",
+   "gomez ulla"
+  ]
+ },
+ {
+  "nombre": "Portal del Lector CAM — Actividades",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.comunidad.madrid/portal-lector/comunicacion/actividades",
+  "filtro_titulo": [
+   "luis rosales",
+   "carabanchel"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Club Náutico Oropesa del Mar",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://www.cnoropesa.com/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Club Basket Aranjuez — Crónicas",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://basketaranjuez.com/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "C.D. Nuevo Boadilla",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.nuevoboadilla.es/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "C.B. Burriana — Crónicas",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://basketburriana.com/",
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Ajuntament de Vila-real — Sala de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.vila-real.es/portal/p_20_contenedor1.jsp?seccion=s_lnot_d10_v3.jsp&codbusqueda=489&codResi=1&codMenuPN=600&codMenuSN=756&codMenu=863",
+  "patron_url": "contenido=\\d+"
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "castellón",
+   "castelló"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "benicàssim",
+   "benicasim"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "burriana"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "oropesa"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "vinaròs",
+   "vinaros"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "peñíscola",
+   "peníscola"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "torrejón"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "escorial"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "pinto"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "valdemoro"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "aranjuez"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "galapagar"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "carabanchel"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "filtro_titulo": [
+   "boadilla"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "castellón",
+   "castelló"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "castellón",
+   "castelló"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "benicàssim",
+   "benicasim"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "benicàssim",
+   "benicasim"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "burriana"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "burriana"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "oropesa"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "oropesa"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "vinaròs",
+   "vinaros"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "vinaròs",
+   "vinaros"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "Consorcio Provincial de Bomberos de Castellón",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://bombersdipcas.es/todas-las-noticias/",
+  "filtro_titulo": [
+   "peñíscola",
+   "peníscola"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "GVA — Emergencias e Interior",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://comunica.gva.es/es/emergencies-i-interior",
+  "filtro_titulo": [
+   "peñíscola",
+   "peníscola"
+  ],
+  "categoria_fija": true,
+  "patron_url": "/detalle\\?id=\\d+"
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral norte"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml",
+  "filtro_titulo": [
+   "litoral norte"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "henares",
+   "metropolitana"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "metropolitana"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "sur"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "vegas"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "oeste"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "sierra"
+  ],
+  "categoria_fija": true
+ },
+ {
+  "nombre": "AEMET — Avisos meteorológicos",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "feed_url": "https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml",
+  "filtro_titulo": [
+   "sierra"
+  ],
+  "categoria_fija": true
  }
 ]
