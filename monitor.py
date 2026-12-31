@@ -346,8 +346,27 @@ def formatear_fecha(valor):
 def generar_panel(con, ahora):
     filas = con.execute(
         "SELECT localidad, isla, categoria, titulo, url, fuente, "
-        "primera_vez_vista, estado FROM novedades "
-        "ORDER BY primera_vez_vista DESC, localidad, fuente").fetchall()
+        "primera_vez_vista, estado, fecha_publicacion FROM novedades"
+        ).fetchall()
+    def momento(valor):
+        if not valor:
+            return None
+        texto = str(valor).strip()
+        for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S",
+                    "%Y-%m-%d %H:%M:%S", "%Y-%m-%d",
+                    "%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z"):
+            try:
+                d = datetime.strptime(texto, fmt)
+                return d.replace(tzinfo=None)
+            except ValueError:
+                continue
+        try:
+            return parsedate_to_datetime(texto).replace(tzinfo=None)
+        except (TypeError, ValueError):
+            return None
+    def novedad(fila):
+        return momento(fila[8]) or momento(fila[6]) or datetime.min
+    filas.sort(key=novedad, reverse=True)
     localidades = sorted({f[0] for f in filas})
     islas = sorted({f[1] for f in filas})
     categorias = sorted({f[2] for f in filas})
@@ -359,7 +378,7 @@ def generar_panel(con, ahora):
         return "".join(f'<option value="{html.escape(v)}">{html.escape(v)}</option>'
                        for v in valores)
     tarjetas = []
-    for localidad, isla, categoria, titulo, url, fuente, vista, estado in filas:
+    for localidad, isla, categoria, titulo, url, fuente, vista, estado, _pub in filas:
         color = colores.get(categoria, "#475569")
         fecha = formatear_fecha(vista)
         tarjetas.append(
@@ -430,7 +449,8 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 </style></head><body>
 <header><div class="interior">
 <h1>Monitor de fuentes hiperlocales</h1>
-<p>{len(filas)} novedades en el histórico · actualizado {formatear_fecha(ahora)}</p>
+<p>{len(filas)} novedades</p>
+<p>Actualizado {formatear_fecha(ahora)}</p>
 </div></header>
 <section class="filtros"><div class="interior">
 <div><label for="f-localidad">Localidad</label>
@@ -443,8 +463,6 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <select id="f-estado"><option value="">Todos</option>
 <option value="no-visto">No vistos</option>
 <option value="visto">Vistos</option></select></div>
-<div><label for="q">Buscar</label>
-<input id="q" type="search" placeholder="Palabra, fuente…"></div>
 <div><label>&nbsp;</label>
 <button type="button" id="marcar-visibles">Marcar visibles como vistos</button></div>
 </div></section>
@@ -476,7 +494,6 @@ const fFecha=document.getElementById('f-fecha');
 }})();
 const loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
-q=document.getElementById('q'),
 estado=document.getElementById('f-estado'),
 contador=document.getElementById('contador'),
 vacio=document.getElementById('vacio'),
@@ -497,8 +514,7 @@ function filtrar(){{
     const ok=(!fFecha.value||t.dataset.fecha>=fFecha.value)
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
-      &&(!estado.value||(estado.value==='visto')===visto)
-      &&t.dataset.buscar.includes(q.value.toLowerCase());
+      &&(!estado.value||(estado.value==='visto')===visto);
     t.style.display=ok?'':'none'; if(ok)visibles++;
   }});
   const noVistos=tarjetas.filter(t=>!vistos.has(t.dataset.url)).length;
@@ -524,7 +540,7 @@ document.getElementById('marcar-visibles').addEventListener('click',()=>{{
   guardarVistos(); filtrar();
 }});
 [loc,cat,estado,fFecha].forEach(e=>e.addEventListener('change',filtrar));
-q.addEventListener('input',filtrar); filtrar();
+filtrar();
 </script></body></html>
 """, encoding="utf-8")
     INDEX.write_text(PANEL.read_text(encoding="utf-8"), encoding="utf-8")
