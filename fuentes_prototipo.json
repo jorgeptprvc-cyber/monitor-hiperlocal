@@ -1610,5 +1610,14 @@
   "categoria": "Política",
   "url": "https://www.borriol.es/es/category/noticias-2/",
   "localidad_detalle": "Borriol"
+ },
+ {
+  "nombre": "Ayuntamiento de Torrelodones — Noticias",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://torrelodones.es/category/noticias/",
+  "feed_url": "https://torrelodones.es/feed/",
+  "localidad_detalle": "Torrelodones"
  }
 ]
