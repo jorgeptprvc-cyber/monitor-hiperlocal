@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-31T22:26:08+00:00
+# Informe de ejecución — 2026-12-31T23:23:37+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -168,7 +168,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.borriol.es/es/feed/)
-- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 0 nuevas — RSS (https://vilafames.org/feed/)
+- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://nules.es/es/feed/)
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 0 nuevas — RSS (https://nueva.betxi.es/feed/)
@@ -196,7 +196,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Cabanes — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Torreblanca — Noticias** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
-- **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
+- **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 1 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
 - **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 0 nuevas — RSS (https://ulldecona.cat/feed/)
 - **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.moralzarzal.es/feed/)
@@ -341,8 +341,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 0**
-Histórico total en base de datos: 1833 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1**
+Histórico total en base de datos: 1834 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-25 a 2026-12-31)
 
