@@ -1379,7 +1379,6 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "valdemoro",
-   "getafe",
    "torrejón de velasco"
   ],
   "categoria_fija": true
@@ -1419,8 +1418,7 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "carabanchel",
-   "getafe"
+   "carabanchel"
   ],
   "categoria_fija": true
  },
@@ -1432,7 +1430,6 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "boadilla",
-   "pozuelo",
    "villaviciosa de odón"
   ],
   "categoria_fija": true
@@ -1972,22 +1969,6 @@
   "localidad_detalle": "Chinchón"
  },
  {
-  "nombre": "Ayuntamiento de Getafe — Noticias",
-  "localidad": "Carabanchel",
-  "isla": "Madrid",
-  "categoria": "Política",
-  "url": "https://getafe.es/",
-  "localidad_detalle": "Getafe"
- },
- {
-  "nombre": "Ayuntamiento de Pozuelo de Alarcón — Noticias",
-  "localidad": "Boadilla del Monte",
-  "isla": "Madrid",
-  "categoria": "Política",
-  "url": "https://www.pozuelodealarcon.org/oficina-de-prensa/noticias",
-  "localidad_detalle": "Pozuelo de Alarcón"
- },
- {
   "nombre": "Ayuntamiento de Villaviciosa de Odón — Noticias",
   "localidad": "Boadilla del Monte",
   "isla": "Madrid",
@@ -2346,24 +2327,5 @@
   "url": "http://santamariadelaalameda.es/",
   "feed_url": "http://santamariadelaalameda.com/feed/",
   "localidad_detalle": "Santa María de la Alameda"
- },
- {
-  "nombre": "Getafe C.F. — Noticias",
-  "localidad": "Carabanchel",
-  "isla": "Madrid",
-  "categoria": "Deportes",
-  "url": "https://www.getafecf.com/noticias",
-  "categoria_fija": true,
-  "patron_url": "/noticias/.{15,}",
-  "localidad_detalle": "Getafe"
- },
- {
-  "nombre": "Ayuntamiento de Getafe — Noticias",
-  "localidad": "Valdemoro",
-  "isla": "Madrid",
-  "categoria": "Política",
-  "url": "https://getafe.es/",
-  "feed_url": "https://getafe.es/feed/",
-  "localidad_detalle": "Getafe"
  }
 ]
