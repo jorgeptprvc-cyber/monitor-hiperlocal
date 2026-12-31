@@ -1,8 +1,8 @@
-# Informe de ejecución — 2026-12-31T15:37:34+00:00
+# Informe de ejecución — 2026-12-31T17:34:32+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
-- **Ayuntamiento de La Laguna — Noticias** (La Laguna, Tenerife): 30 encontradas, 20 nuevas — enlaces del listado
+- **Ayuntamiento de La Laguna — Noticias** (La Laguna, Tenerife): 30 encontradas, 0 nuevas — enlaces del listado
 - **Universidad de La Laguna — Noticias** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://www.ull.es/portal/noticias/feed/)
 - **Metrotenerife — Noticias** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://metrotenerife.com/feed/)
 - **Ayuntamiento de Arona** (Arona, Tenerife): 6 encontradas, 0 nuevas — enlaces del listado
@@ -10,7 +10,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Policía Local de Telde — Noticias del área** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — enlaces del listado
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.puertodelrosario.org/feed/)
-- **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 7 encontradas, 1 nuevas — enlaces del listado
+- **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 7 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
@@ -31,7 +31,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de El Hierro — Seguridad y Emergencias** (El Hierro, El Hierro): 4 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Valverde — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://2024.aytovalverde.org/feed/)
 - **Ayuntamiento de La Frontera** (El Hierro, El Hierro): 7 encontradas, 0 nuevas — enlaces del listado
-- **Gobierno de Canarias — Incidente 112 (La Laguna)** (La Laguna, Tenerife): 2 encontradas, 2 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Incidente 112 (La Laguna)** (La Laguna, Tenerife): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Consorcio de Bomberos de Tenerife** (La Laguna, Tenerife): 11 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de La Laguna — Cultura** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Arona — Seguridad** (Arona, Tenerife): 3 encontradas, 0 nuevas — enlaces del listado
@@ -45,7 +45,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de La Gomera — Emergencias** (La Gomera, La Gomera): 8 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de La Gomera — Deportes** (La Gomera, La Gomera): 8 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de La Gomera — Cultura** (La Gomera, La Gomera): 8 encontradas, 0 nuevas — enlaces del listado
-- **Gobierno de Canarias — Noticias Lanzarote** (Arrecife, Lanzarote): 4 encontradas, 2 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Noticias Lanzarote** (Arrecife, Lanzarote): 4 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Turismo Lanzarote — Corporativa** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://corporativa.turismolanzarote.com/feed/)
 - **Puertos de Tenerife — Puerto de Los Cristianos** (Arona, Tenerife): 0 encontradas, 0 nuevas — RSS (https://www.puertosdetenerife.org/feed/)
 - **Carnaval Internacional de Los Cristianos** (Arona, Tenerife): 1 encontradas, 0 nuevas — enlaces del listado
@@ -54,44 +54,44 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Telde Cultura** (Telde, Gran Canaria): 6 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de Fuerteventura — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.cabildofuer.es/cabildo/feed/)
 - **Protección Civil de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 2 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 2 nuevas — enlaces del listado
+- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Breña Alta — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://brenaalta.es/feed/)
 - **Maratón del Meridiano — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://www.maratondelmeridiano.com/feed/)
 - **Ayuntamiento de San Sebastián de La Gomera — Noticias** (La Gomera, La Gomera): 10 encontradas, 0 nuevas — RSS (https://sansebastiangomera.org/feed/)
 - **Ayuntamiento de Vallehermoso — Noticias** (La Gomera, La Gomera): 13 encontradas, 0 nuevas — enlaces del listado
 - **CD Castellón — Actualidad** (Castellón, Castellón): 20 encontradas, 0 nuevas — RSS (/feed/)
-- **Castellón Turismo — Calendario** (Castellón, Castellón): 17 encontradas, 13 nuevas — enlaces del listado
+- **Castellón Turismo — Calendario** (Castellón, Castellón): 17 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament de Benicàssim — Noticias** (Benicàssim, Castellón): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament de Burriana — Deportes** (Burriana, Castellón): 2 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
-- **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 6 nuevas — enlaces del listado
+- **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 8 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 0 nuevas — RSS (https://peniscolafs.com/feed/)
-- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 3 encontradas, 1 nuevas — enlaces del listado
-- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 40 encontradas, 28 nuevas — enlaces del listado
-- **Ayuntamiento de Valdemoro — Seguridad** (Valdemoro, Madrid): 22 encontradas, 5 nuevas — RSS (https://www.valdemoro.es/rss.xml)
-- **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 21 encontradas, 2 nuevas — RSS (https://www.valdemoro.es/rss.xml)
+- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 3 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 40 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Valdemoro — Seguridad** (Valdemoro, Madrid): 22 encontradas, 0 nuevas — RSS (https://www.valdemoro.es/rss.xml)
+- **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 21 encontradas, 0 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Valdemoro — Noticias** (Valdemoro, Madrid): 40 encontradas, 0 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Aranjuez — Seguridad y tráfico** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — RSS (https://www.aranjuez.es/feed/)
 - **Ayuntamiento de Aranjuez — Actualidad** (Aranjuez, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.aranjuez.es/feed/)
 - **Ayuntamiento de Galapagar — Seguridad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 410: Gone)
-- **Ayuntamiento de Galapagar — Agenda** (Galapagar, Madrid): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 410: Gone)
-- **Ayuntamiento de Galapagar — Noticias** (Galapagar, Madrid): 8 encontradas, 4 nuevas — enlaces del listado
+- **Ayuntamiento de Galapagar — Agenda** (Galapagar, Madrid): 1 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 410: Gone)
+- **Ayuntamiento de Galapagar — Noticias** (Galapagar, Madrid): 8 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Boadilla del Monte — Seguridad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Boadilla del Monte — Deportes** (Boadilla del Monte, Madrid): 10 encontradas, 10 nuevas — enlaces del listado
+- **Ayuntamiento de Boadilla del Monte — Deportes** (Boadilla del Monte, Madrid): 10 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Boadilla del Monte — Noticias** (Boadilla del Monte, Madrid): 10 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Boadilla del Monte — Agenda** (Boadilla del Monte, Madrid): 10 encontradas, 3 nuevas — enlaces del listado
+- **Ayuntamiento de Boadilla del Monte — Agenda** (Boadilla del Monte, Madrid): 10 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Pinto — Seguridad** (Pinto, Madrid): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de Pinto — Noticias** (Pinto, Madrid): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de El Escorial — Noticias** (El Escorial, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Ayuntamiento de Madrid — Noticias de Carabanchel** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **PortCastelló — Notas de prensa** (Castellón, Castellón): 40 encontradas, 40 nuevas — enlaces del listado
+- **PortCastelló — Notas de prensa** (Castellón, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
 - **Benicàssim Turismo — Eventos** (Benicàssim, Castellón): 10 encontradas, 0 nuevas — RSS (https://turismo.benicassim.es/evento/feed/)
 - **SME Burriana — Deportes municipal** (Burriana, Castellón): 2 encontradas, 0 nuevas — RSS (/?format=feed&type=rss)
-- **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 3 nuevas — enlaces del listado
-- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 4 nuevas — enlaces del listado
-- **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 23 nuevas — enlaces del listado
+- **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
+- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 0 nuevas — enlaces del listado
+- **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -103,16 +103,16 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Red de Teatros CAM — Programación** (Torrejón de Ardoz, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Red de Teatros CAM — Programación** (Valdemoro, Madrid): 2 encontradas, 0 nuevas — enlaces del listado
 - **Red de Teatros CAM — Programación** (Galapagar, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
-- **Red de Teatros CAM — Programación** (Boadilla del Monte, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Red de Teatros CAM — Programación** (Boadilla del Monte, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
-- **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
+- **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://aserpinto.es/feed/)
 - **Club de Atletismo Las Ardillas — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (https://atletismoardillas.es/feed/)
 - **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 0 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 0 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.D. Nuevo Boadilla** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
+- **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 0 nuevas — RSS (https://basketburriana.com/feed/)
 - **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Guardia Civil — Notas de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Guardia Civil — Notas de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -137,19 +137,19 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **GVA — Emergencias e Interior** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **GVA — Emergencias e Interior** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **GVA — Emergencias e Interior** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **GVA — Emergencias e Interior** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **GVA — Emergencias e Interior** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **AEMET — Avisos meteorológicos** (Castellón, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Burriana, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Vila-real, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Benicàssim, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Burriana, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Vila-real, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Vinaròs, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Peñíscola, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Peñíscola, Castellón): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Pinto, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
@@ -157,64 +157,195 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **AEMET — Avisos meteorológicos** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (El Escorial, Madrid): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 1 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Tacoronte — Noticias** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://www.tacoronte.es/feed/)
 - **Ayuntamiento de Adeje — Noticias** (Arona, Tenerife): 3 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 30 nuevas — RSS (https://ingenio.es/feed/)
-- **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — RSS (https://www.santaluciagc.com/feed/)
+- **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 0 nuevas — RSS (https://ingenio.es/feed/)
+- **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://www.santaluciagc.com/feed/)
 - **Ayuntamiento de Antigua — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://ayto-antigua.es/feed/)
 - **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://teguise.es/feed/)
-- **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://villademazo.com/feed/)
+- **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 0 nuevas — RSS (https://vilafames.org/feed/)
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://nules.es/es/feed/)
-- **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 10 nuevas — RSS (https://moncofa.com/es/feed/)
+- **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 0 nuevas — RSS (https://nueva.betxi.es/feed/)
-- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.artana.es/feed/)
+- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.artana.es/feed/)
 - **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 10 nuevas — RSS (https://www.ayto-sanfernando.com/feed/)
-- **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://ayto-ciempozuelos.org/index.php/feed/)
+- **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.ayto-sanfernando.com/feed/)
+- **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-ciempozuelos.org/index.php/feed/)
 - **Ayuntamiento de San Martín de la Vega — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-smv.es/feed/)
 - **Ayuntamiento de Torrejón de Velasco — Noticias** (Valdemoro, Madrid): 8 encontradas, 0 nuevas — RSS (/home/noticias?format=feed&type=rss)
 - **Ayuntamiento de Chinchón — Noticias** (Aranjuez, Madrid): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Villaviciosa de Odón — Noticias** (Boadilla del Monte, Madrid): 12 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
-- **Ayuntamiento de Torrelodones — Deportes** (Galapagar, Madrid): 3 encontradas, 3 nuevas — RSS (http://torrelodones.es/feed/)
-- **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 7 nuevas — RSS (http://torrelodones.es/feed/)
-- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 25 nuevas — RSS (https://www.hermigua.com/feed/)
-- **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 7 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
+- **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.borriol.es/es/feed/)
+- **Ayuntamiento de Torrelodones — Deportes** (Galapagar, Madrid): 3 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
+- **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
+- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 0 nuevas — RSS (https://www.hermigua.com/feed/)
+- **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
-- **Canarias Events — La Gomera** (La Gomera, La Gomera): 34 encontradas, 34 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
-- **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 15 nuevas — RSS (https://lanzarotedeportes.com/feed/)
+- **Canarias Events — La Gomera** (La Gomera, La Gomera): 34 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
+- **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 0 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Gobierno de Canarias — Incidente 112 (Telde)** (Telde, Gran Canaria): 2 encontradas, 2 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 4 encontradas, 4 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Incidente 112 (Telde)** (Telde, Gran Canaria): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 4 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Guardia Civil — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
 - **Guardia Civil — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Cabanes — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
-- **Ayuntamiento de Torreblanca — Noticias** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
-- **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
-- **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 3 nuevas — enlaces del listado
-- **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 10 nuevas — RSS (https://ulldecona.cat/feed/)
-- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://www.moralzarzal.es/feed/)
-- **Ayuntamiento de San Lorenzo de El Escorial — Deportes** (El Escorial, Madrid): 1 encontradas, 1 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
-- **Ayuntamiento de San Lorenzo de El Escorial — Cultura** (El Escorial, Madrid): 4 encontradas, 4 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
-- **Ayuntamiento de San Lorenzo de El Escorial — Noticias** (El Escorial, Madrid): 10 encontradas, 5 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
+- **Ayuntamiento de Cabanes — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Torreblanca — Noticias** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
+- **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
+- **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 0 nuevas — enlaces del listado
+- **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 0 nuevas — RSS (https://ulldecona.cat/feed/)
+- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.moralzarzal.es/feed/)
+- **Ayuntamiento de San Lorenzo de El Escorial — Deportes** (El Escorial, Madrid): 1 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
+- **Ayuntamiento de San Lorenzo de El Escorial — Cultura** (El Escorial, Madrid): 4 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
+- **Ayuntamiento de San Lorenzo de El Escorial — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de Valdemorillo — Noticias** (El Escorial, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar API JSONDecodeError: Expecting value: line 1 column 1 (char 0))
-- **Ayuntamiento de Zarzalejo — Noticias** (El Escorial, Madrid): 20 encontradas, 20 nuevas — API WordPress (https://zarzalejo.es/wp-json/wp/v2/posts?per_page=20)
-- **Ayuntamiento de Santa María de la Alameda — Noticias** (El Escorial, Madrid): 10 encontradas, 10 nuevas — RSS (http://santamariadelaalameda.com/feed/)
-- **Futsal Pinto — Noticias** (Pinto, Madrid): 8 encontradas, 8 nuevas — enlaces del listado
-- **RFEVB — Superliga 2 (Pinto)** (Pinto, Madrid): 10 encontradas, 10 nuevas — enlaces del listado
+- **Ayuntamiento de Zarzalejo — Noticias** (El Escorial, Madrid): 20 encontradas, 0 nuevas — API WordPress (https://zarzalejo.es/wp-json/wp/v2/posts?per_page=20)
+- **Ayuntamiento de Santa María de la Alameda — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (http://santamariadelaalameda.com/feed/)
+- **Futsal Pinto — Noticias** (Pinto, Madrid): 8 encontradas, 0 nuevas — enlaces del listado
+- **RFEVB — Superliga 2 (Pinto)** (Pinto, Madrid): 16 encontradas, 6 nuevas — enlaces del listado
 - **Diario de Madrid — Carabanchel (Deportes)** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 403: Forbidden; listado HTTPError: HTTP Error 403: Forbidden
+- **CDC Moscardó — Noticias** (Carabanchel, Madrid): 40 encontradas, 40 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Arona, Tenerife): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (La Palma, La Palma): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Castellón, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Burriana, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Burriana, Castellón): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Vila-real, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Peñíscola, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (El Escorial, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (El Escorial, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio del Interior — Sala de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Agencia Tributaria — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (El Escorial, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Pinto, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Madrid — Actualidad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Arrecife, Lanzarote): 1 encontradas, 1 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
+- **Renfe — Sala de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Burriana, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 511**
-Histórico total en base de datos: 1766 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 67**
+Histórico total en base de datos: 1833 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-25 a 2026-12-31)
 
-Combinaciones con contenido: 63/92. Huecos: 29.
+Combinaciones con contenido: 69/115. Huecos: 46.
 
-Sin contenido esta semana: Puerto del Rosario·Deportes, Arrecife·Deportes, La Palma·Sucesos, El Hierro·Deportes, El Hierro·Ocio, La Gomera·Sucesos, Vila-real·Política, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Oropesa del Mar·Ocio, Vinaròs·Política, Peñíscola·Ocio, Torrejón de Ardoz·Sucesos, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Valdemoro·Sucesos, Valdemoro·Deportes, Valdemoro·Política, Aranjuez·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Ocio, Boadilla del Monte·Sucesos, Boadilla del Monte·Deportes.
+Sin contenido esta semana: La Laguna·Política, Arona·Ocio, Puerto del Rosario·Deportes, Arrecife·Deportes, Arrecife·Política, La Palma·Sucesos, El Hierro·Deportes, El Hierro·Política, El Hierro·Ocio, La Gomera·Sucesos, Castellón·Política, Benicàssim·Actualidad, Vila-real·Política, Vila-real·Actualidad, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Oropesa del Mar·Ocio, Oropesa del Mar·Actualidad, Vinaròs·Política, Vinaròs·Actualidad, Peñíscola·Política, Peñíscola·Ocio, Torrejón de Ardoz·Sucesos, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, El Escorial·Actualidad, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Pinto·Actualidad, Valdemoro·Sucesos, Valdemoro·Deportes, Valdemoro·Política, Valdemoro·Actualidad, Aranjuez·Política, Aranjuez·Actualidad, Galapagar·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Ocio, Carabanchel·Actualidad, Boadilla del Monte·Sucesos, Boadilla del Monte·Deportes, Boadilla del Monte·Política.
