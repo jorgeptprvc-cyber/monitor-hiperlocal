@@ -598,5 +598,26 @@
   "url": "https://www.ayuntamientoboadilladelmonte.org/boadilla-actualidad/agenda",
   "patron_url": "/boadilla-actualidad/agenda/.{10,}",
   "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Pinto — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ayto-pinto.es/noticias"
+ },
+ {
+  "nombre": "Ayuntamiento de El Escorial — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://elescorial.es/"
+ },
+ {
+  "nombre": "Ayuntamiento de Madrid — Noticias de Carabanchel",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/El-Ayuntamiento/Carabanchel/Noticias-de-Carabanchel?vgnextchannel=a48aca5d5fb96010VgnVCM100000dc0ca8c0RCRD&vgnextfmt=default&vgnextoid=7d45b054ad23e510VgnVCM2000001f4a900aRCRD"
  }
 ]

@@ -370,8 +370,18 @@ def generar_panel(con, ahora):
     def territorio(isla):
         return isla if isla in ("Castellón", "Madrid") else "Canarias"
     localidades = sorted({f[0] for f in filas})
+    fijas = {
+        "Canarias": ["La Laguna", "Arona", "Telde", "Puerto del Rosario",
+                     "Arrecife", "La Palma", "El Hierro", "La Gomera"],
+        "Castellón": ["Castellón", "Benicàssim", "Burriana", "Vila-real",
+                      "Oropesa del Mar", "Vinaròs", "Peñíscola"],
+        "Madrid": ["Torrejón de Ardoz", "El Escorial", "Pinto", "Valdemoro",
+                   "Aranjuez", "Galapagar", "Carabanchel",
+                   "Boadilla del Monte"],
+    }
     localidades_por_territorio = {
-        t: sorted({f[0] for f in filas if territorio(f[1]) == t})
+        t: sorted(set(fijas[t])
+                  | {f[0] for f in filas if territorio(f[1]) == t})
         for t in ("Canarias", "Castellón", "Madrid")}
     islas = sorted({f[1] for f in filas})
     categorias = sorted({f[2] for f in filas})
