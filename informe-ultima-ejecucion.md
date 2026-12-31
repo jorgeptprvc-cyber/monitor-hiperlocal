@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-31T17:34:32+00:00
+# Informe de ejecución — 2026-12-31T18:30:12+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,7 +11,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 7 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://www.aridane.org/city/feed/)
@@ -185,7 +185,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 0 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 34 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 0 nuevas — RSS (https://lanzarotedeportes.com/feed/)
@@ -207,15 +207,15 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Zarzalejo — Noticias** (El Escorial, Madrid): 20 encontradas, 0 nuevas — API WordPress (https://zarzalejo.es/wp-json/wp/v2/posts?per_page=20)
 - **Ayuntamiento de Santa María de la Alameda — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (http://santamariadelaalameda.com/feed/)
 - **Futsal Pinto — Noticias** (Pinto, Madrid): 8 encontradas, 0 nuevas — enlaces del listado
-- **RFEVB — Superliga 2 (Pinto)** (Pinto, Madrid): 16 encontradas, 6 nuevas — enlaces del listado
+- **RFEVB — Superliga 2 (Pinto)** (Pinto, Madrid): 16 encontradas, 0 nuevas — enlaces del listado
 - **Diario de Madrid — Carabanchel (Deportes)** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 403: Forbidden; listado HTTPError: HTTP Error 403: Forbidden
-- **CDC Moscardó — Noticias** (Carabanchel, Madrid): 40 encontradas, 40 nuevas — enlaces del listado
+- **CDC Moscardó — Noticias** (Carabanchel, Madrid): 40 encontradas, 0 nuevas — enlaces del listado
 - **Protección Civil nacional — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Agencia Tributaria — Notas de prensa** (Arona, Tenerife): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Agencia Tributaria — Notas de prensa** (Arona, Tenerife): 1 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
@@ -230,35 +230,35 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (La Palma, La Palma): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Agencia Tributaria — Notas de prensa** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Agencia Tributaria — Notas de prensa** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Castellón, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Castellón, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Benicàssim, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Burriana, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Burriana, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Agencia Tributaria — Notas de prensa** (Burriana, Castellón): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Vila-real, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Agencia Tributaria — Notas de prensa** (Burriana, Castellón): 1 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Protección Civil nacional — Notas de prensa** (Vila-real, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Vinaròs, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (Peñíscola, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (Peñíscola, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Protección Civil nacional — Notas de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Protección Civil nacional — Notas de prensa** (El Escorial, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (El Escorial, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (El Escorial, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
@@ -269,7 +269,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Agencia Tributaria — Notas de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
+- **Agencia Tributaria — Notas de prensa** (Aranjuez, Madrid): 1 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio del Interior — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Agencia Tributaria — Notas de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
@@ -292,7 +292,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -317,17 +317,17 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Delegación del Gobierno en Madrid — Actualidad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Madrid — Actualidad** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Delegación del Gobierno en Madrid — Actualidad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
-- **Aena — Notas de prensa** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Arona, Tenerife): 1 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
-- **Aena — Notas de prensa** (Arrecife, Lanzarote): 1 encontradas, 1 nuevas — enlaces del listado
-- **Aena — Notas de prensa** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (Arrecife, Lanzarote): 1 encontradas, 0 nuevas — enlaces del listado
+- **Aena — Notas de prensa** (La Palma, La Palma): 1 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Renfe — Sala de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
@@ -335,13 +335,13 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Burriana, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 67**
+**Total novedades nuevas en esta ejecución: 0**
 Histórico total en base de datos: 1833 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-25 a 2026-12-31)
