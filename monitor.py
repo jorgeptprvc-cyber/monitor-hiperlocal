@@ -275,6 +275,66 @@ def exportar_historico(con):
     HISTORICO.write_text(json.dumps(filas, ensure_ascii=False), encoding="utf-8")
 
 
+MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
+         "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
+         "setiembre": 9, "octubre": 10, "noviembre": 11, "diciembre": 12,
+         "gener": 1, "febrer": 2, "març": 3, "abril": 4, "maig": 5,
+         "juny": 6, "juliol": 7, "agost": 8, "setembre": 9,
+         "octubre": 10, "novembre": 11, "desembre": 12}
+
+
+def extraer_fecha_articulo(url):
+    """Busca la fecha de publicación dentro de la página del artículo:
+    metadatos (article:published_time, datePublished), <time datetime>
+    o fecha escrita en español/valenciano. Devuelve ISO o ''."""
+    try:
+        texto, _, _ = descargar(url)
+    except Exception:
+        return ""
+    for patron in (
+            r'property=["\']article:published_time["\'][^>]*content=["\']([^"\']+)',
+            r'content=["\']([^"\']+)["\'][^>]*property=["\']article:published_time',
+            r'"datePublished"\s*:\s*"([^"]+)"',
+            r'name=["\'](?:date|pubdate|DC\.date)["\'][^>]*content=["\']([^"\']+)',
+            r'<time[^>]*datetime=["\']([^"\']+)'):
+        m = re.search(patron, texto, re.I)
+        if m:
+            valor = m.group(1).strip()
+            if re.match(r"\d{4}-\d{2}-\d{2}", valor):
+                return valor[:10]
+    limpio = re.sub(r"<[^>]+>", " ", texto)
+    limpio = re.sub(r"\s+", " ", limpio)
+    m = re.search(r"\b(\d{1,2})\s+de\s+(" + "|".join(MESES) +
+                  r")\s+de\s+(20\d{2})\b", limpio, re.I)
+    if m:
+        return "%04d-%02d-%02d" % (int(m.group(3)),
+                                   MESES[m.group(2).lower()],
+                                   int(m.group(1)))
+    m = re.search(r"\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b", limpio)
+    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
+        return "%04d-%02d-%02d" % (int(m.group(3)), int(m.group(2)),
+                                   int(m.group(1)))
+    # Fecha en la propia URL: /2026/12/31/ o /2026-12-31-
+    m = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
+    if m:
+        return "%04d-%02d-%02d" % (int(m.group(1)), int(m.group(2)),
+                                   int(m.group(3)))
+    # WordPress: la API REST sabe la fecha por el slug del artículo
+    partes = urllib.parse.urlsplit(url)
+    slug = partes.path.rstrip("/").rsplit("/", 1)[-1]
+    if len(slug) >= 15 and "-" in slug:
+        api = (f"{partes.scheme}://{partes.netloc}/wp-json/wp/v2/posts"
+               f"?slug={urllib.parse.quote(slug)}&_fields=date")
+        try:
+            datos, _, _ = descargar(api)
+            m = re.search(r'"date"\s*:\s*"(\d{4}-\d{2}-\d{2})', datos)
+            if m:
+                return m.group(1)
+        except Exception:
+            pass
+    return ""
+
+
 def main():
     fuentes = json.loads(FUENTES.read_text(encoding="utf-8"))
     ahora = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
@@ -305,6 +365,8 @@ def main():
                 continue
             conocidas.add(clave)
             nuevas += 1
+            if not fecha_pub:
+                fecha_pub = extraer_fecha_articulo(url)
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
                 (clave, titulo, fuente["nombre"], fuente["localidad"],
