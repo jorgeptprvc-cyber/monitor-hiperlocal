@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-31T19:32:51+00:00
+# Informe de ejecución — 2026-12-31T20:27:08+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -112,7 +112,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 0 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 0 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.D. Nuevo Boadilla** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 0 nuevas — RSS (https://basketburriana.com/feed/)
+- **C.B. Burriana — Crónicas** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Guardia Civil — Notas de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Guardia Civil — Notas de prensa** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -172,7 +172,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://nules.es/es/feed/)
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 0 nuevas — RSS (https://nueva.betxi.es/feed/)
-- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.artana.es/feed/)
+- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.ayto-sanfernando.com/feed/)
 - **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-ciempozuelos.org/index.php/feed/)
