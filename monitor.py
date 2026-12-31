@@ -23,11 +23,13 @@ import json
 import re
 import sqlite3
 import sys
+import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta, date
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
@@ -57,35 +59,119 @@ EXCLUIR_RUTA = (
 EXT_EXCLUIDAS = (".jpg", ".jpeg", ".png", ".gif", ".svg", ".css", ".js",
                  ".ico", ".mp4", ".zip")
 
-CATEGORIAS = [
-    ("Sucesos", ["policía", "policia", "incendio", "accidente",
-     "emergencia", "detenido", "detenida", "rescate", "alerta", "bomberos",
-     "protección civil", "proteccion civil", "suceso", "herido", "herida",
-     "borrasca", "peinpal", "cecopin", "corte de carretera", "cierra al tráfico",
-     # catalán/valenciano
-     "bombers", "incendi", "emergència", "detingut", "detinguda", "rescat",
-     "ferit", "ferida", "protecció civil", "seguretat ciutadana",
-     "seguridad ciudadana", "112", "temporal", "inundaci", "desallotj",
-     "desalojo", "atropell", "colisión", "col·lisió", "vuelco", "caída de"]),
-    ("Deportes", ["deporte", "fútbol", "futbol", "baloncesto", "balonmano",
-     "voleibol", "lucha canaria", "partido", "liga", "campeonato", "gol",
-     "victoria", "derrota", "atleta", "carrera", "crónica j", "triunfo"]),
-    ("Ocio", ["cultura", "fiesta", "carnaval", "concierto", "teatro",
-     "exposición", "exposicion", "festival", "agenda", "museo",
-     "biblioteca", "romería", "romeria", "navidad", "reyes magos",
-     "cine", "música", "musica", "espectáculo", "espectaculo"]),
-    # Todo lo demás (ayuntamiento, cabildo, obras, empleo, servicios
-    # públicos, universidad, transporte...) cae en Política por defecto.
+# Clasificador por lexicones (ES/CA). Se normalizan acentos y se usan
+# límites de palabra: «velas» (soplar las velas), «velará» o «Marea» no
+# deben caer en Deportes. Prioridad: Sucesos fuerte > Deportes >
+# Sucesos genérico > Ocio > categoría de la fuente. Así, un incendio en
+# un polideportivo es Sucesos y unas jornadas multideportivas de Navidad
+# son Deportes, no Ocio.
+LEXICON_SUCESOS_FUERTE = [
+    r"incendio", r"incendi", r"accidente", r"accident", r"detenido",
+    r"detenida", r"detingut", r"detinguda", r"rescate", r"rescat",
+    r"bomberos", r"bombers", r"herido", r"herida", r"ferit", r"ferida",
+    r"fallecid\w*", r"atropell\w*", r"colision", r"colisio",
+    r"vuelco", r"desalojo", r"desallotj\w*", r"evacuad\w*",
+    r"inundaci\w*", r"borrasca", r"emergencia", r"emergencies",
+    r"alerta", r"prealerta", r"112", r"policia", r"guardia civil",
+    r"proteccion civil", r"proteccio civil", r"suceso", r"succes",
+    r"robo", r"robatori", r"hurto", r"furt", r"estafa", r"agresion",
+    r"agressio", r"violencia", r"violencia de genero", r"desaparecid\w*",
+    r"derrumbe", r"esfondrament", r"explosion", r"explosio",
+    r"encallad\w*", r"naufragio", r"peinpal", r"cecopin", r"delito",
+    r"delitos", r"delicte", r"delictes", r"robos", r"incendios",
+    r"incendis", r"accidentes", r"accidents",
+    r"seguridad ciudadana", r"seguretat ciutadana",
 ]
+LEXICON_DEPORTES = [
+    r"deporte", r"deportes", r"deportiv\w*", r"esport", r"esports",
+    r"esportiv\w*", r"multideport\w*", r"multiesport\w*",
+    r"san silvestre", r"sant silvestre", r"corredor\w*", r"ciclismo",
+    r"ciclisme", r"ciclista", r"triatlon", r"triatlo", r"duatlon",
+    r"regata", r"padel", r"cross", r"campo a traves", r"camp a traves",
+    r"cursa", r"carrera", r"basquet", r"baloncesto", r"futbol",
+    r"balonmano", r"handbol", r"voleibol", r"volei", r"lucha canaria",
+    r"bola canaria", r"natacion", r"natacio", r"travesia a nado",
+    r"tenis", r"judo", r"karate", r"taekwondo", r"boxeo", r"boxa",
+    r"piraguismo", r"surf", r"vela ligera", r"remo", r"gimnasia",
+    r"gimnastica", r"patinaje", r"escalada", r"trail", r"maraton",
+    r"marato", r"atletismo", r"atletisme", r"atleta", r"torneo",
+    r"torneig", r"trofeo", r"trofeu", r"campeonato", r"campionat",
+    r"competicion", r"competicio", r"liga", r"lliga", r"partido",
+    r"partit", r"gol", r"golf", r"victoria", r"derrota", r"triunfo",
+    r"polideportivo", r"poliesportiu", r"escuelas deportivas",
+    r"escoles esportives", r"jornada deportiva", r"jornadas deportivas",
+    r"cronica j\w*", r"mountain bike", r"btt", r"petanca",
+    r"swimvestre", r"pista de hielo", r"partidos", r"carreras",
+    r"curses", r"torneos", r"campeonatos", r"ligas", r"lligues",
+]
+LEXICON_SUCESOS_GENERICO = [
+    r"seguridad", r"seguretat", r"criminalidad", r"criminalitat",
+    r"afecciones", r"afeccions", r"trafico", r"transit",
+    r"corte de trafico", r"cortes de trafico", r"corte de carretera",
+    r"cortes de carretera", r"cierra al trafico", r"inclemencias",
+    r"helada", r"gelada", r"nevada", r"vientos", r"vents",
+    r"temporal", r"oleaje", r"calima", r"aviso meteorologico",
+    r"avisos meteorologicos", r"salvamento", r"operativo",
+    r"vigilancia en playas", r"caida de",
+]
+LEXICON_OCIO = [
+    r"cultura", r"cultural", r"fiesta", r"fiestas", r"festa", r"festes",
+    r"carnaval", r"concierto", r"concert", r"teatro", r"teatre",
+    r"exposicion", r"exposicio", r"festival", r"agenda", r"museo",
+    r"museu", r"biblioteca", r"romeria", r"navidad", r"nadal",
+    r"reyes magos", r"reis mags", r"cine", r"cinema", r"musica",
+    r"espectaculo", r"espectacle", r"mercat", r"mercado navideno",
+    r"campus", r"ocio", r"oci", r"tardevieja", r"cabalgata",
+    r"cavalcada", r"taller", r"talleres", r"tallers", r"ludoteca",
+    r"feria", r"fira", r"cuentacuentos", r"contacontes", r"musical",
+    r"actividades culturales", r"programa de actividades",
+    r"excursion", r"juegos", r"jocs", r"belen", r"betlem",
+    r"diversion", r"diversio", r"conciertos", r"concerts",
+]
+def _compilar(lexicon):
+    return re.compile(r"\b(?:" + "|".join(lexicon) + r")\b")
+RE_SUCESOS_FUERTE = _compilar(LEXICON_SUCESOS_FUERTE)
+RE_DEPORTES = _compilar(LEXICON_DEPORTES)
+RE_SUCESOS_GENERICO = _compilar(LEXICON_SUCESOS_GENERICO)
+RE_OCIO = _compilar(LEXICON_OCIO)
+
+def normalizar_texto(texto):
+    """Minúsculas sin acentos, para clasificar y filtrar sin trampas."""
+    t = unicodedata.normalize("NFKD", str(texto or "").lower())
+    return "".join(c for c in t if not unicodedata.combining(c))
+
+# Las 23 localidades de Jorge, para la auditoría semanal (92 combinaciones)
+LOCALIDADES_TODAS = [
+    "La Laguna", "Arona", "Telde", "Puerto del Rosario", "Arrecife",
+    "La Palma", "El Hierro", "La Gomera",
+    "Castellón", "Benicàssim", "Burriana", "Vila-real", "Oropesa del Mar",
+    "Vinaròs", "Peñíscola",
+    "Torrejón de Ardoz", "El Escorial", "Pinto", "Valdemoro", "Aranjuez",
+    "Galapagar", "Carabanchel", "Boadilla del Monte",
+]
+GENEROS = ["Sucesos", "Deportes", "Política", "Ocio"]
 
 
 def descargar(url):
+    # Deadline total además del timeout de socket: hay webs que gotean
+    # bytes sin cerrar y colgarían la ejecución horaria entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
+    limite = time.monotonic() + 30
     with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-        datos = r.read(2_000_000)
+        trozos, total = [], 0
+        while total < 2_000_000:
+            if time.monotonic() > limite:
+                raise TimeoutError(f"descarga demasiado lenta: {url}")
+            trozo = r.read(65536)
+            if not trozo:
+                break
+            trozos.append(trozo)
+            total += len(trozo)
+        datos = b"".join(trozos)
         tipo = r.headers.get_content_type()
         charset = r.headers.get_content_charset() or "utf-8"
-    return datos.decode(charset, errors="replace"), tipo, r.geturl()
+        url_final = r.geturl()
+    return datos.decode(charset, errors="replace"), tipo, url_final
 
 
 class ExtractorEnlaces(HTMLParser):
@@ -172,6 +258,9 @@ def parece_noticia(url, texto, url_fuente, patron=None):
 
 
 def leer_rss(url_feed):
+    """Items (url, titulo, fecha_pub, descripcion). La descripción se
+    conserva porque hay filtros que solo casan en ella (p. ej. el
+    Incidente 112, donde la localidad va en el cuerpo, no en el titular)."""
     texto, _, _ = descargar(url_feed)
     raiz = ET.fromstring(texto.encode("utf-8", errors="ignore"))
     items = []
@@ -179,8 +268,11 @@ def leer_rss(url_feed):
         titulo = (item.findtext("title") or "").strip()
         enlace = (item.findtext("link") or "").strip()
         fecha = (item.findtext("pubDate") or "").strip()
+        descripcion = re.sub(r"<[^>]+>", " ",
+                             item.findtext("description") or "")
         if titulo and enlace:
-            items.append((enlace, re.sub(r"\s+", " ", titulo), fecha))
+            items.append((enlace, re.sub(r"\s+", " ", titulo), fecha,
+                          re.sub(r"\s+", " ", descripcion).strip()))
     # Atom
     if not items:
         ns = {"a": "http://www.w3.org/2005/Atom"}
@@ -189,37 +281,125 @@ def leer_rss(url_feed):
             link = entry.find("a:link", ns)
             enlace = link.get("href", "") if link is not None else ""
             fecha = (entry.findtext("a:updated", namespaces=ns) or "").strip()
+            descripcion = re.sub(
+                r"<[^>]+>", " ",
+                entry.findtext("a:summary", namespaces=ns) or "")
             if titulo and enlace:
-                items.append((enlace, titulo, fecha))
+                items.append((enlace, titulo, fecha,
+                              re.sub(r"\s+", " ", descripcion).strip()))
     return items
 
 
+def leer_api_wp(url_api):
+    """API REST pública de WordPress: lista JSON con date/link/title.
+    Para ayuntamientos cuyo RSS/listado no responde pero la API sí."""
+    texto, _, _ = descargar(url_api)
+    datos = json.loads(texto)
+    items = []
+    if isinstance(datos, list):
+        for entrada in datos:
+            if not isinstance(entrada, dict):
+                continue
+            titulo = entrada.get("title") or {}
+            if isinstance(titulo, dict):
+                titulo = titulo.get("rendered") or ""
+            titulo = html.unescape(re.sub(r"<[^>]+>", " ", str(titulo)))
+            enlace = entrada.get("link") or ""
+            fecha = (entrada.get("date") or "")[:10]
+            extracto = entrada.get("excerpt") or {}
+            if isinstance(extracto, dict):
+                extracto = extracto.get("rendered") or ""
+            descripcion = html.unescape(
+                re.sub(r"<[^>]+>", " ", str(extracto)))
+            if titulo.strip() and enlace:
+                items.append((enlace, re.sub(r"\s+", " ", titulo).strip(),
+                              fecha,
+                              re.sub(r"\s+", " ", descripcion).strip()))
+    return items
+
+
+def pasa_filtro(item, filtro):
+    """filtro_titulo mira titular, URL y descripción, sin acentos."""
+    if not filtro:
+        return True
+    texto = normalizar_texto(item[1] + " " + item[0] + " " +
+                             (item[3] if len(item) > 3 else ""))
+    return any(normalizar_texto(f) in texto for f in filtro)
+
+
+# Sucesos en sentido amplio (decisión de Jorge, 2026-12-31): hechos +
+# seguridad + emergencias + afecciones (tráfico, avisos), también de
+# comarca/pueblos cercanos con el origen visible en la fuente.
+# Jerarquía interna: hechos > emergencias > afecciones. El género
+# publicado sigue siendo Sucesos; la subcategoría solo ordena el
+# criterio del clasificador (fuerte antes que genérico).
+LEXICON_SUCESOS_HECHOS = [
+    r"detenido", r"detenida", r"detingut", r"detinguda", r"robo",
+    r"robos", r"robatori", r"hurto", r"furt", r"estafa", r"agresion",
+    r"agressio", r"violencia", r"delito", r"delitos", r"delicte",
+    r"delictes", r"accidente", r"accidentes", r"accident",
+    r"accidents", r"atropell\w*", r"colision", r"colisio", r"vuelco",
+    r"herido", r"herida", r"ferit", r"ferida", r"fallecid\w*",
+    r"desaparecid\w*", r"encallad\w*", r"naufragio",
+]
+RE_SUCESOS_HECHOS = _compilar(LEXICON_SUCESOS_HECHOS)
+
+def subcategoria_sucesos(titulo):
+    """'hechos', 'emergencias', 'afecciones' o '' según la jerarquía."""
+    t = normalizar_texto(titulo)
+    if RE_SUCESOS_HECHOS.search(t):
+        return "hechos"
+    if RE_SUCESOS_FUERTE.search(t):
+        return "emergencias"
+    if RE_SUCESOS_GENERICO.search(t):
+        return "afecciones"
+    return ""
+
 def categorizar(titulo, categoria_fuente):
-    t = titulo.lower()
-    for categoria, palabras in CATEGORIAS:
-        if any(p in t for p in palabras):
-            return categoria
+    t = normalizar_texto(titulo)
+    if RE_SUCESOS_FUERTE.search(t):
+        return "Sucesos"
+    if RE_DEPORTES.search(t):
+        return "Deportes"
+    if RE_SUCESOS_GENERICO.search(t):
+        return "Sucesos"
+    if RE_OCIO.search(t):
+        return "Ocio"
     return categoria_fuente
 
 
 def procesar_fuente(fuente):
-    """Devuelve (items, metodo, error). items: (url, titulo, fecha_pub)."""
-    # 0) Feed ya conocido y fijado en la configuración: método estable
+    """Devuelve (items, metodo, error). items: (url, titulo, fecha_pub,
+    descripcion). Si el feed o la API fijados fallan o dan cero, se cae
+    al listado en vez de devolver error seco: hay fuentes intermitentes
+    que un día cortan y al siguiente responden por otra puerta."""
+    filtro = fuente.get("filtro_titulo")
+    avisos = []
+    # 0a) API WordPress fijada en la configuración
+    if fuente.get("api_url"):
+        try:
+            items = leer_api_wp(fuente["api_url"])
+            if items:
+                return ([i for i in items if pasa_filtro(i, filtro)][:40],
+                        f"API WordPress ({fuente['api_url']})", "")
+            avisos.append("API sin items")
+        except Exception as e:
+            avisos.append(f"API {type(e).__name__}: {e}")
+    # 0b) Feed ya conocido y fijado en la configuración: método estable
     if fuente.get("feed_url"):
         try:
             items = leer_rss(fuente["feed_url"])
-            filtro = fuente.get("filtro_titulo")
-            if filtro:
-                items = [i for i in items if any(
-                    f in (i[1] + " " + i[0]).lower() for f in filtro)]
             if items:
-                return items[:40], f"RSS ({fuente['feed_url']})", ""
+                return ([i for i in items if pasa_filtro(i, filtro)][:40],
+                        f"RSS ({fuente['feed_url']})", "")
+            avisos.append("feed fijado sin items")
         except Exception as e:
-            return [], "error", f"{type(e).__name__}: {e}"
+            avisos.append(f"feed fijado {type(e).__name__}: {e}")
     try:
         texto, _, url_final = descargar(fuente["url"])
     except Exception as e:  # red, HTTP, timeout...
-        return [], "error", f"{type(e).__name__}: {e}"
+        detalle = "; ".join(avisos + [f"listado {type(e).__name__}: {e}"])
+        return [], "error", detalle
     parser = ExtractorEnlaces()
     try:
         parser.feed(texto)
@@ -231,12 +411,10 @@ def procesar_fuente(fuente):
         for feed in parser.feeds[:2]:
             try:
                 items = leer_rss(urllib.parse.urljoin(url_final, feed))
-                filtro = fuente.get("filtro_titulo")
-                if filtro:
-                    items = [i for i in items if any(
-                        f in (i[1] + " " + i[0]).lower() for f in filtro)]
                 if items:
-                    return items[:40], f"RSS ({feed})", ""
+                    return ([i for i in items
+                             if pasa_filtro(i, filtro)][:40],
+                            f"RSS ({feed})", "")
             except Exception:
                 continue
     # 2) Enlaces del listado de noticias
@@ -252,12 +430,43 @@ def procesar_fuente(fuente):
         if clave in vistos:
             continue
         vistos.add(clave)
-        items.append((url, texto_enlace, ""))
-    filtro = fuente.get("filtro_titulo")
-    if filtro:
-        items = [i for i in items if any(
-            f in (i[1] + " " + i[0]).lower() for f in filtro)]
-    return items[:40], "enlaces del listado", ""
+        items.append((url, texto_enlace, "", ""))
+    items = [i for i in items if pasa_filtro(i, filtro)]
+    metodo = "enlaces del listado"
+    if avisos:
+        metodo += " (tras fallar " + "; ".join(avisos) + ")"
+    return items[:40], metodo, ""
+
+
+def preparar_bd(con):
+    """Tabla novedades con clave (url, localidad): la misma URL puede
+    contar para varias localidades (AEMET, Diputación, Guardia Civil)
+    sin que la primera se la robe a las demás. Migra la tabla antigua
+    (url como única clave) conservando los datos."""
+    con.execute("""CREATE TABLE IF NOT EXISTS ejecuciones(
+        fecha TEXT, fuente TEXT, metodo TEXT, encontradas INTEGER,
+        nuevas INTEGER, error TEXT)""")
+    fila = con.execute(
+        "SELECT sql FROM sqlite_master WHERE type='table' "
+        "AND name='novedades'").fetchone()
+    if fila and "PRIMARY KEY(url, localidad)" not in fila[0] \
+            and "PRIMARY KEY (url, localidad)" not in fila[0]:
+        con.execute("""CREATE TABLE novedades_nueva(
+            url TEXT, titulo TEXT, fuente TEXT, localidad TEXT,
+            isla TEXT, categoria TEXT, fecha_publicacion TEXT,
+            primera_vez_vista TEXT, estado TEXT DEFAULT 'nuevo',
+            PRIMARY KEY(url, localidad))""")
+        con.execute("INSERT OR IGNORE INTO novedades_nueva "
+                    "SELECT * FROM novedades")
+        con.execute("DROP TABLE novedades")
+        con.execute("ALTER TABLE novedades_nueva RENAME TO novedades")
+    elif not fila:
+        con.execute("""CREATE TABLE novedades(
+            url TEXT, titulo TEXT, fuente TEXT, localidad TEXT,
+            isla TEXT, categoria TEXT, fecha_publicacion TEXT,
+            primera_vez_vista TEXT, estado TEXT DEFAULT 'nuevo',
+            PRIMARY KEY(url, localidad))""")
+    con.commit()
 
 
 def importar_historico(con):
@@ -273,6 +482,54 @@ def importar_historico(con):
 def exportar_historico(con):
     filas = con.execute("SELECT * FROM novedades ORDER BY primera_vez_vista").fetchall()
     HISTORICO.write_text(json.dumps(filas, ensure_ascii=False), encoding="utf-8")
+
+
+def fecha_como_date(valor):
+    """Fecha de publicación como date, o None. Nunca se inventa: si el
+    valor no se puede leer, no cuenta para la auditoría semanal."""
+    if not valor:
+        return None
+    texto = str(valor).strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%S",
+                "%Y-%m-%d %H:%M:%S", "%Y-%m-%d",
+                "%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z"):
+        try:
+            return datetime.strptime(texto, fmt).date()
+        except ValueError:
+            continue
+    try:
+        return parsedate_to_datetime(texto).date()
+    except (TypeError, ValueError):
+        return None
+
+
+def auditoria_semanal(con, hoy=None):
+    """Huecos localidad×género sin contenido con fecha de publicación
+    en los últimos 7 días (92 combinaciones). Regla de Jorge: todas
+    las semanas, todo de todos los sitios."""
+    hoy = hoy or date.today()
+    desde = hoy - timedelta(days=6)
+    conteo = {(loc, gen): 0 for loc in LOCALIDADES_TODAS
+              for gen in GENEROS}
+    for localidad, categoria, fecha_pub in con.execute(
+            "SELECT localidad, categoria, fecha_publicacion "
+            "FROM novedades"):
+        clave = (localidad, categoria)
+        if clave not in conteo:
+            continue
+        dia = fecha_como_date(fecha_pub)
+        if dia and desde <= dia <= hoy:
+            conteo[clave] += 1
+    huecos = [f"{loc}·{gen}" for (loc, gen), n in conteo.items() if n == 0]
+    lineas = ["", f"## Auditoría semanal ({desde.isoformat()} a "
+                  f"{hoy.isoformat()})", "",
+              f"Combinaciones con contenido: "
+              f"{len(conteo) - len(huecos)}/{len(conteo)}. "
+              f"Huecos: {len(huecos)}."]
+    if huecos:
+        lineas += ["", "Sin contenido esta semana: " +
+                   ", ".join(huecos) + "."]
+    return lineas, huecos
 
 
 MESES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
@@ -295,6 +552,8 @@ def extraer_fecha_articulo(url):
             r'property=["\']article:published_time["\'][^>]*content=["\']([^"\']+)',
             r'content=["\']([^"\']+)["\'][^>]*property=["\']article:published_time',
             r'"datePublished"\s*:\s*"([^"]+)"',
+            r'"publishedAt"\s*:\s*"([^"]+)"',
+            r'"published_at"\s*:\s*"([^"]+)"',
             r'name=["\'](?:date|pubdate|DC\.date)["\'][^>]*content=["\']([^"\']+)',
             r'<time[^>]*datetime=["\']([^"\']+)'):
         m = re.search(patron, texto, re.I)
@@ -339,15 +598,12 @@ def main():
     fuentes = json.loads(FUENTES.read_text(encoding="utf-8"))
     ahora = datetime.now(timezone.utc).astimezone().isoformat(timespec="seconds")
     con = sqlite3.connect(DB)
-    con.execute("""CREATE TABLE IF NOT EXISTS novedades(
-        url TEXT PRIMARY KEY, titulo TEXT, fuente TEXT, localidad TEXT,
-        isla TEXT, categoria TEXT, fecha_publicacion TEXT,
-        primera_vez_vista TEXT, estado TEXT DEFAULT 'nuevo')""")
-    con.execute("""CREATE TABLE IF NOT EXISTS ejecuciones(
-        fecha TEXT, fuente TEXT, metodo TEXT, encontradas INTEGER,
-        nuevas INTEGER, error TEXT)""")
+    preparar_bd(con)
     importar_historico(con)
-    conocidas = {r[0] for r in con.execute("SELECT url FROM novedades")}
+    conocidas = {(r[0], r[1]) for r in
+                 con.execute("SELECT url, localidad FROM novedades")}
+    fuentes_conocidas = {(r[0], r[1]) for r in con.execute(
+        "SELECT DISTINCT fuente, localidad FROM novedades")}
     primera_vez = not conocidas
 
     lineas = [f"# Informe de ejecución — {ahora}", "",
@@ -359,22 +615,28 @@ def main():
     for fuente in fuentes:
         items, metodo, error = procesar_fuente(fuente)
         nuevas = 0
-        for url, titulo, fecha_pub in items:
-            clave = normalizar_url(url)
+        for url, titulo, fecha_pub, _descripcion in items:
+            clave_url = normalizar_url(url)
+            clave = (clave_url, fuente["localidad"])
             if clave in conocidas:
                 continue
             conocidas.add(clave)
             nuevas += 1
             if not fecha_pub:
                 fecha_pub = extraer_fecha_articulo(url)
-            if not fecha_pub and not primera_vez:
+            if not fecha_pub and not primera_vez and \
+                    (fuente["nombre"], fuente["localidad"]) \
+                    in fuentes_conocidas:
                 # Fuente ya consultada antes: si la URL no constaba en
                 # la revisión anterior, se publicó entre esa revisión y
                 # esta. La fecha de descubrimiento la ubica sin inventar.
+                # En fuentes nuevas NO: su histórico inicial entra sin
+                # fecha (línea base), para no inundar «Hoy» con material
+                # viejo como si fuera de hoy.
                 fecha_pub = ahora[:10]
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
-                (clave, titulo, fuente["nombre"], fuente["localidad"],
+                (clave_url, titulo, fuente["nombre"], fuente["localidad"],
                  fuente["isla"],
                  fuente["categoria"] if fuente.get("categoria_fija")
                  else categorizar(titulo, fuente["categoria"]),
@@ -392,7 +654,10 @@ def main():
 
     lineas += ["", f"**Total novedades nuevas en esta ejecución: "
                    f"{total_nuevas}**",
-               f"Histórico total en base de datos: {len(conocidas)} URLs."]
+               f"Histórico total en base de datos: {len(conocidas)} "
+               f"novedades (url+localidad)."]
+    lineas_auditoria, _huecos = auditoria_semanal(con)
+    lineas += lineas_auditoria
     INFORME.write_text("\n".join(lineas) + "\n", encoding="utf-8")
     generar_panel(con, ahora)
     exportar_historico(con)
@@ -484,7 +749,7 @@ def generar_panel(con, ahora):
             f'data-isla="{html.escape(isla)}" '
             f'data-territorio="{html.escape(territorio(isla))}" '
             f'data-categoria="{html.escape(categoria)}" '
-            f'data-url="{html.escape(url)}" '
+            f'data-url="{html.escape(url + '|' + localidad)}" '
             f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
             f'<div class="fila"><span class="chip" style="background:{color}">'
             f'{html.escape(categoria)}</span>'
@@ -678,7 +943,11 @@ filtrar();
 
 if __name__ == "__main__":
     if "--solo-panel" in sys.argv:
-        _con = sqlite3.connect(DB)
+        # Regenera el panel desde novedades.json, sin red y sin tocar
+        # la BD: así refleja también reclasificaciones del histórico.
+        _con = sqlite3.connect(":memory:")
+        preparar_bd(_con)
+        importar_historico(_con)
         generar_panel(_con, datetime.now(timezone.utc).astimezone()
                       .isoformat(timespec="seconds"))
         print(f"Panel regenerado: {PANEL}")

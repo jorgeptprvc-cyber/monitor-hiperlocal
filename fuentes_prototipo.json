@@ -351,7 +351,8 @@
   "isla": "El Hierro",
   "categoria": "Ocio",
   "categoria_fija": true,
-  "url": "https://www.elhierro.es/es/taxonomy/term/7"
+  "url": "https://www.elhierro.es/es/taxonomy/term/7",
+  "feed_url": "https://www.elhierro.es/es/taxonomy/term/7/feed"
  },
  {
   "nombre": "Cabildo de La Gomera — Emergencias",
@@ -501,7 +502,9 @@
   "localidad": "Castellón",
   "isla": "Castellón",
   "categoria": "Ocio",
-  "url": "https://castellonturismo.org/calendario/"
+  "url": "https://castellonturismo.org/calendario/",
+  "patron_url": "/agenda/",
+  "categoria_fija": true
  },
  {
   "nombre": "Ajuntament de Benicàssim — Noticias",
@@ -513,11 +516,57 @@
   "usar_rss": false
  },
  {
+  "nombre": "Ajuntament de Burriana — Deportes",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Deportes",
+  "url": "https://burriana.es/noticias/",
+  "categoria_fija": true,
+  "feed_url": "https://burriana.es/feed/",
+  "filtro_titulo": [
+   "deporte",
+   "deportes",
+   "deportiv",
+   "esport",
+   "san silvestre",
+   "corredores",
+   "ciclismo",
+   "ciclisme",
+   "triatl",
+   "regata",
+   "pádel",
+   "padel",
+   "cross",
+   "campo a través",
+   "cursa",
+   "carrera",
+   "bàsquet",
+   "basquet",
+   "baloncesto",
+   "fútbol",
+   "futbol",
+   "multideport",
+   "polideportivo",
+   "torneo",
+   "torneig",
+   "campeonato",
+   "campionat",
+   "liga",
+   "lliga",
+   "atletismo",
+   "atletisme",
+   "natación",
+   "natacio",
+   "tenis"
+  ]
+ },
+ {
   "nombre": "Ajuntament de Burriana — Noticias",
   "localidad": "Burriana",
   "isla": "Castellón",
   "categoria": "Política",
-  "url": "https://burriana.es/noticias/"
+  "url": "https://burriana.es/noticias/",
+  "feed_url": "https://burriana.es/feed/"
  },
  {
   "nombre": "Villarreal CF — Actualidad",
@@ -550,6 +599,42 @@
   "url": "https://peniscolafs.com/category/actualidad/"
  },
  {
+  "nombre": "Ayuntamiento de Torrejón de Ardoz — Seguridad",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.ayto-torrejon.es/",
+  "categoria_fija": true,
+  "patron_url": "/noticia/",
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ],
+  "usar_rss": false
+ },
+ {
   "nombre": "Ayuntamiento de Torrejón de Ardoz — Noticias",
   "localidad": "Torrejón de Ardoz",
   "isla": "Madrid",
@@ -559,11 +644,127 @@
   "usar_rss": false
  },
  {
+  "nombre": "Ayuntamiento de Valdemoro — Seguridad",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.valdemoro.es/",
+  "categoria_fija": true,
+  "feed_url": "https://www.valdemoro.es/rss.xml",
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ]
+ },
+ {
+  "nombre": "Ayuntamiento de Valdemoro — Deportes",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.valdemoro.es/",
+  "categoria_fija": true,
+  "feed_url": "https://www.valdemoro.es/rss.xml",
+  "filtro_titulo": [
+   "deporte",
+   "deportes",
+   "deportiv",
+   "esport",
+   "san silvestre",
+   "corredores",
+   "ciclismo",
+   "ciclisme",
+   "triatl",
+   "regata",
+   "pádel",
+   "padel",
+   "cross",
+   "campo a través",
+   "cursa",
+   "carrera",
+   "bàsquet",
+   "basquet",
+   "baloncesto",
+   "fútbol",
+   "futbol",
+   "multideport",
+   "polideportivo",
+   "torneo",
+   "torneig",
+   "campeonato",
+   "campionat",
+   "liga",
+   "lliga",
+   "atletismo",
+   "atletisme",
+   "natación",
+   "natacio",
+   "tenis"
+  ]
+ },
+ {
   "nombre": "Ayuntamiento de Valdemoro — Noticias",
   "localidad": "Valdemoro",
   "isla": "Madrid",
   "categoria": "Política",
-  "url": "https://www.valdemoro.es/"
+  "url": "https://www.valdemoro.es/",
+  "feed_url": "https://www.valdemoro.es/rss.xml"
+ },
+ {
+  "nombre": "Ayuntamiento de Aranjuez — Seguridad y tráfico",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.aranjuez.es/categoria/actualidad/",
+  "categoria_fija": true,
+  "feed_url": "https://www.aranjuez.es/feed/",
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ]
  },
  {
   "nombre": "Ayuntamiento de Aranjuez — Actualidad",
@@ -573,12 +774,125 @@
   "url": "https://www.aranjuez.es/categoria/actualidad/"
  },
  {
+  "nombre": "Ayuntamiento de Galapagar — Seguridad",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://galapagar.es/",
+  "categoria_fija": true,
+  "feed_url": "https://galapagar.es/feed/",
+  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ],
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Galapagar — Agenda",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://galapagar.es/",
+  "categoria_fija": true,
+  "feed_url": "https://galapagar.es/feed/",
+  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
+  "filtro_titulo": [
+   "cultura",
+   "cultural",
+   "teatro",
+   "teatre",
+   "concierto",
+   "concert",
+   "exposición",
+   "exposicio",
+   "festival",
+   "museo",
+   "museu",
+   "biblioteca",
+   "fiesta",
+   "festa",
+   "festes",
+   "navidad",
+   "nadal",
+   "mercat",
+   "campus",
+   "tardevieja",
+   "cabalgata",
+   "taller",
+   "tallers",
+   "ludoteca",
+   "feria",
+   "fira",
+   "agenda"
+  ],
+  "usar_rss": false
+ },
+ {
   "nombre": "Ayuntamiento de Galapagar — Noticias",
   "localidad": "Galapagar",
   "isla": "Madrid",
   "categoria": "Política",
   "url": "https://galapagar.es/",
-  "patron_url": "galapagar\\.es/[a-z0-9-]{25,}/?$",
+  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
+  "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Boadilla del Monte — Seguridad",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://ayuntamientoboadilladelmonte.org/boadilla-actualidad/noticias",
+  "categoria_fija": true,
+  "patron_url": "/boadilla-actualidad/noticias/.{15,}",
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ],
   "usar_rss": false
  },
  {
@@ -598,6 +912,40 @@
   "url": "https://www.ayuntamientoboadilladelmonte.org/boadilla-actualidad/agenda",
   "patron_url": "/boadilla-actualidad/agenda/.{10,}",
   "usar_rss": false
+ },
+ {
+  "nombre": "Ayuntamiento de Pinto — Seguridad",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "url": "https://www.ayto-pinto.es/noticias",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "seguridad",
+   "seguretat",
+   "policía",
+   "policia",
+   "tráfico",
+   "trafico",
+   "trànsit",
+   "transit",
+   "afecciones",
+   "afeccions",
+   "corte",
+   "cortes",
+   "criminalidad",
+   "inclemencias",
+   "alerta",
+   "emergencia",
+   "bomberos",
+   "protección civil",
+   "proteccio civil",
+   "robo",
+   "estafa",
+   "detenido",
+   "accidente",
+   "incendio"
+  ]
  },
  {
   "nombre": "Ayuntamiento de Pinto — Noticias",
@@ -657,7 +1005,8 @@
   "isla": "Castellón",
   "categoria": "Deportes",
   "url": "https://esports.vinaros.es/es",
-  "categoria_fija": true
+  "categoria_fija": true,
+  "patron_url": "/agenda/"
  },
  {
   "nombre": "Ajuntament de Peníscola — Notícies",
@@ -863,7 +1212,8 @@
   "isla": "Castellón",
   "categoria": "Deportes",
   "url": "https://basketburriana.com/",
-  "categoria_fija": true
+  "categoria_fija": true,
+  "feed_url": "https://basketburriana.com/feed/"
  },
  {
   "nombre": "Ajuntament de Vila-real — Sala de prensa",
@@ -881,7 +1231,12 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "castellón",
-   "castelló"
+   "castelló",
+   "plana alta",
+   "almassora",
+   "borriol",
+   "vilafamés",
+   "vilafames"
   ],
   "categoria_fija": true
  },
@@ -893,7 +1248,9 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "benicàssim",
-   "benicasim"
+   "benicasim",
+   "plana alta",
+   "borriol"
   ],
   "categoria_fija": true
  },
@@ -904,7 +1261,10 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "burriana"
+   "burriana",
+   "plana baixa",
+   "nules",
+   "moncofa"
   ],
   "categoria_fija": true
  },
@@ -916,7 +1276,11 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "vila-real",
-   "villarreal"
+   "villarreal",
+   "plana baixa",
+   "betxí",
+   "betxi",
+   "artana"
   ],
   "categoria_fija": true
  },
@@ -927,7 +1291,10 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "oropesa"
+   "oropesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca"
   ],
   "categoria_fija": true
  },
@@ -939,7 +1306,12 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "vinaròs",
-   "vinaros"
+   "vinaros",
+   "baix maestrat",
+   "benicarló",
+   "benicarlo",
+   "sant jordi",
+   "ulldecona"
   ],
   "categoria_fija": true
  },
@@ -951,7 +1323,9 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "peñíscola",
-   "peníscola"
+   "peníscola",
+   "baix maestrat",
+   "santa magdalena"
   ],
   "categoria_fija": true
  },
@@ -962,7 +1336,9 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "torrejón"
+   "torrejón",
+   "san fernando de henares",
+   "corredor del henares"
   ],
   "categoria_fija": true
  },
@@ -973,7 +1349,11 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "escorial"
+   "escorial",
+   "san lorenzo",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maría de la alameda"
   ],
   "categoria_fija": true
  },
@@ -984,7 +1364,10 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "pinto"
+   "pinto",
+   "fuenlabrada",
+   "ciempozuelos",
+   "san martín de la vega"
   ],
   "categoria_fija": true
  },
@@ -995,7 +1378,9 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "valdemoro"
+   "valdemoro",
+   "getafe",
+   "torrejón de velasco"
   ],
   "categoria_fija": true
  },
@@ -1006,7 +1391,9 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "aranjuez"
+   "aranjuez",
+   "chinchón",
+   "chinchon"
   ],
   "categoria_fija": true
  },
@@ -1017,7 +1404,11 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "galapagar"
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares"
   ],
   "categoria_fija": true
  },
@@ -1028,7 +1419,8 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "carabanchel"
+   "carabanchel",
+   "getafe"
   ],
   "categoria_fija": true
  },
@@ -1039,7 +1431,10 @@
   "categoria": "Sucesos",
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
-   "boadilla"
+   "boadilla",
+   "majadahonda",
+   "pozuelo",
+   "villaviciosa de odón"
   ],
   "categoria_fija": true
  },
@@ -1051,7 +1446,8 @@
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
    "castellón",
-   "castelló"
+   "castelló",
+   "plana alta"
   ],
   "categoria_fija": true
  },
@@ -1063,7 +1459,8 @@
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
    "castellón",
-   "castelló"
+   "castelló",
+   "plana alta"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1076,7 +1473,8 @@
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
    "benicàssim",
-   "benicasim"
+   "benicasim",
+   "plana alta"
   ],
   "categoria_fija": true
  },
@@ -1088,7 +1486,8 @@
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
    "benicàssim",
-   "benicasim"
+   "benicasim",
+   "plana alta"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1100,7 +1499,8 @@
   "categoria": "Sucesos",
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
-   "burriana"
+   "burriana",
+   "plana baixa"
   ],
   "categoria_fija": true
  },
@@ -1111,7 +1511,8 @@
   "categoria": "Sucesos",
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
-   "burriana"
+   "burriana",
+   "plana baixa"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1124,7 +1525,8 @@
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
    "vila-real",
-   "villarreal"
+   "villarreal",
+   "plana baixa"
   ],
   "categoria_fija": true
  },
@@ -1136,7 +1538,8 @@
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
    "vila-real",
-   "villarreal"
+   "villarreal",
+   "plana baixa"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1148,7 +1551,8 @@
   "categoria": "Sucesos",
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
-   "oropesa"
+   "oropesa",
+   "plana alta"
   ],
   "categoria_fija": true
  },
@@ -1159,7 +1563,8 @@
   "categoria": "Sucesos",
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
-   "oropesa"
+   "oropesa",
+   "plana alta"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1172,7 +1577,8 @@
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
    "vinaròs",
-   "vinaros"
+   "vinaros",
+   "baix maestrat"
   ],
   "categoria_fija": true
  },
@@ -1184,7 +1590,8 @@
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
    "vinaròs",
-   "vinaros"
+   "vinaros",
+   "baix maestrat"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1197,7 +1604,8 @@
   "url": "https://bombersdipcas.es/todas-las-noticias/",
   "filtro_titulo": [
    "peñíscola",
-   "peníscola"
+   "peníscola",
+   "baix maestrat"
   ],
   "categoria_fija": true
  },
@@ -1209,7 +1617,8 @@
   "url": "https://comunica.gva.es/es/emergencies-i-interior",
   "filtro_titulo": [
    "peñíscola",
-   "peníscola"
+   "peníscola",
+   "baix maestrat"
   ],
   "categoria_fija": true,
   "patron_url": "/detalle\\?id=\\d+"
@@ -1612,12 +2021,386 @@
   "localidad_detalle": "Borriol"
  },
  {
+  "nombre": "Ayuntamiento de Torrelodones — Deportes",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "http://torrelodones.es/category/noticias/",
+  "categoria_fija": true,
+  "feed_url": "http://torrelodones.es/feed/",
+  "filtro_titulo": [
+   "deporte",
+   "deportes",
+   "deportiv",
+   "esport",
+   "san silvestre",
+   "corredores",
+   "ciclismo",
+   "ciclisme",
+   "triatl",
+   "regata",
+   "pádel",
+   "padel",
+   "cross",
+   "campo a través",
+   "cursa",
+   "carrera",
+   "bàsquet",
+   "basquet",
+   "baloncesto",
+   "fútbol",
+   "futbol",
+   "multideport",
+   "polideportivo",
+   "torneo",
+   "torneig",
+   "campeonato",
+   "campionat",
+   "liga",
+   "lliga",
+   "atletismo",
+   "atletisme",
+   "natación",
+   "natacio",
+   "tenis"
+  ],
+  "localidad_detalle": "Torrelodones"
+ },
+ {
   "nombre": "Ayuntamiento de Torrelodones — Noticias",
   "localidad": "Galapagar",
   "isla": "Madrid",
   "categoria": "Política",
-  "url": "https://torrelodones.es/category/noticias/",
-  "feed_url": "https://torrelodones.es/feed/",
+  "url": "http://torrelodones.es/category/noticias/",
+  "feed_url": "http://torrelodones.es/feed/",
   "localidad_detalle": "Torrelodones"
+ },
+ {
+  "nombre": "Ayuntamiento de Hermigua — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://www.hermigua.com/",
+  "feed_url": "https://www.hermigua.com/feed/",
+  "localidad_detalle": "Hermigua"
+ },
+ {
+  "nombre": "Ayuntamiento de Alajeró — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://www.ayuntamientoalajero.es/",
+  "feed_url": "https://www.ayuntamientoalajero.es/feed/",
+  "localidad_detalle": "Alajeró"
+ },
+ {
+  "nombre": "Ayuntamiento de Agulo — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://www.agulo.org/",
+  "feed_url": "https://www.agulo.org/feed/",
+  "localidad_detalle": "Agulo"
+ },
+ {
+  "nombre": "Ayuntamiento de Valle Gran Rey — Noticias",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Política",
+  "url": "https://vallegranrey.es/actualidad/",
+  "feed_url": "https://vallegranrey.es/feed/",
+  "localidad_detalle": "Valle Gran Rey"
+ },
+ {
+  "nombre": "Canarias Events — La Gomera",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Ocio",
+  "url": "https://canarias.events/es/la-gomera/",
+  "categoria_fija": true,
+  "feed_url": "https://canarias.events/es/la-gomera/feed.xml"
+ },
+ {
+  "nombre": "Lanzarote Deportes",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Deportes",
+  "url": "https://lanzarotedeportes.com/",
+  "categoria_fija": true,
+  "feed_url": "https://lanzarotedeportes.com/feed/"
+ },
+ {
+  "nombre": "Ayuntamiento de San Bartolomé — Noticias",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://www.sanbartolome.es/noticias/",
+  "localidad_detalle": "San Bartolomé"
+ },
+ {
+  "nombre": "Gobierno de Canarias — Incidente 112 (Telde)",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "url": "https://www3.gobiernodecanarias.org/noticias/category/consejerias/seguridad-y-emergencias/incidente-112/",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "telde",
+   "jinámar",
+   "jinamar"
+  ]
+ },
+ {
+  "nombre": "Gobierno de Canarias — Incidente 112 (Puerto del Rosario)",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "url": "https://www3.gobiernodecanarias.org/noticias/category/consejerias/seguridad-y-emergencias/incidente-112/",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "puerto del rosario",
+   "fuerteventura"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "telde",
+   "ingenio",
+   "santa lucía",
+   "santa lucia"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "categoria_fija": true,
+  "filtro_titulo": [
+   "puerto del rosario",
+   "fuerteventura",
+   "antigua"
+  ]
+ },
+ {
+  "nombre": "Ayuntamiento de Cabanes — Noticias",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.cabanes.es/es/noticias",
+  "patron_url": "/noticias/.{15,}",
+  "localidad_detalle": "Cabanes"
+ },
+ {
+  "nombre": "Ayuntamiento de Torreblanca — Noticias",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.torreblanca.es/es/noticias",
+  "patron_url": "/noticias/.{15,}",
+  "localidad_detalle": "Torreblanca"
+ },
+ {
+  "nombre": "Ajuntament de Benicarló — Tauler d'anuncis",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://benicarlo.sedipualba.es/tablondeanuncios/",
+  "feed_url": "https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx",
+  "localidad_detalle": "Benicarló"
+ },
+ {
+  "nombre": "Ayuntamiento de Sant Jordi — Eventos",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Ocio",
+  "url": "https://www.santjordi.es/es/eventos",
+  "categoria_fija": true,
+  "localidad_detalle": "Sant Jordi"
+ },
+ {
+  "nombre": "Ajuntament d'Ulldecona — Notícies",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://ulldecona.cat/",
+  "feed_url": "https://ulldecona.cat/feed/",
+  "localidad_detalle": "Ulldecona"
+ },
+ {
+  "nombre": "Ayuntamiento de Moralzarzal — Noticias",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.moralzarzal.es/",
+  "feed_url": "https://www.moralzarzal.es/feed/",
+  "localidad_detalle": "Moralzarzal"
+ },
+ {
+  "nombre": "Ayuntamiento de San Lorenzo de El Escorial — Deportes",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.aytosanlorenzo.es/",
+  "categoria_fija": true,
+  "feed_url": "https://www.aytosanlorenzo.es/feed/",
+  "filtro_titulo": [
+   "deporte",
+   "deportes",
+   "deportiv",
+   "esport",
+   "san silvestre",
+   "corredores",
+   "ciclismo",
+   "ciclisme",
+   "triatl",
+   "regata",
+   "pádel",
+   "padel",
+   "cross",
+   "campo a través",
+   "cursa",
+   "carrera",
+   "bàsquet",
+   "basquet",
+   "baloncesto",
+   "fútbol",
+   "futbol",
+   "multideport",
+   "polideportivo",
+   "torneo",
+   "torneig",
+   "campeonato",
+   "campionat",
+   "liga",
+   "lliga",
+   "atletismo",
+   "atletisme",
+   "natación",
+   "natacio",
+   "tenis"
+  ],
+  "localidad_detalle": "San Lorenzo de El Escorial"
+ },
+ {
+  "nombre": "Ayuntamiento de San Lorenzo de El Escorial — Cultura",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Ocio",
+  "url": "https://www.aytosanlorenzo.es/",
+  "categoria_fija": true,
+  "feed_url": "https://www.aytosanlorenzo.es/feed/",
+  "filtro_titulo": [
+   "cultura",
+   "cultural",
+   "teatro",
+   "teatre",
+   "concierto",
+   "concert",
+   "exposición",
+   "exposicio",
+   "festival",
+   "museo",
+   "museu",
+   "biblioteca",
+   "fiesta",
+   "festa",
+   "festes",
+   "navidad",
+   "nadal",
+   "mercat",
+   "campus",
+   "tardevieja",
+   "cabalgata",
+   "taller",
+   "tallers",
+   "ludoteca",
+   "feria",
+   "fira",
+   "agenda"
+  ],
+  "localidad_detalle": "San Lorenzo de El Escorial"
+ },
+ {
+  "nombre": "Ayuntamiento de San Lorenzo de El Escorial — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.aytosanlorenzo.es/",
+  "feed_url": "https://www.aytosanlorenzo.es/feed/",
+  "localidad_detalle": "San Lorenzo de El Escorial"
+ },
+ {
+  "nombre": "Ayuntamiento de Valdemorillo — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://aytovaldemorillo.org/",
+  "api_url": "https://aytovaldemorillo.org/wp-json/wp/v2/posts?per_page=20",
+  "localidad_detalle": "Valdemorillo"
+ },
+ {
+  "nombre": "Ayuntamiento de Zarzalejo — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://zarzalejo.es/",
+  "api_url": "https://zarzalejo.es/wp-json/wp/v2/posts?per_page=20",
+  "localidad_detalle": "Zarzalejo"
+ },
+ {
+  "nombre": "Ayuntamiento de Santa María de la Alameda — Noticias",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "http://santamariadelaalameda.es/",
+  "feed_url": "http://santamariadelaalameda.com/feed/",
+  "localidad_detalle": "Santa María de la Alameda"
+ },
+ {
+  "nombre": "C.F. Rayo Majadahonda — Noticias",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.rayomajadahonda.es/datos-generales/actualidad/noticias",
+  "categoria_fija": true,
+  "patron_url": "/noticia/.{15,}",
+  "localidad_detalle": "Majadahonda"
+ },
+ {
+  "nombre": "Baloncesto Fuenlabrada — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://baloncestofuenlabrada.com/",
+  "categoria_fija": true,
+  "feed_url": "https://baloncestofuenlabrada.com/feed/",
+  "localidad_detalle": "Fuenlabrada"
+ },
+ {
+  "nombre": "Getafe C.F. — Noticias",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.getafecf.com/noticias",
+  "categoria_fija": true,
+  "patron_url": "/noticias/.{15,}",
+  "localidad_detalle": "Getafe"
+ },
+ {
+  "nombre": "Ayuntamiento de Getafe — Noticias",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://getafe.es/",
+  "feed_url": "https://getafe.es/feed/",
+  "localidad_detalle": "Getafe"
  }
 ]
