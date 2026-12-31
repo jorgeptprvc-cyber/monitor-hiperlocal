@@ -1394,5 +1394,221 @@
    "sierra"
   ],
   "categoria_fija": true
+ },
+ {
+  "nombre": "Ayuntamiento de Santa Cruz de Tenerife — Noticias",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.santacruzdetenerife.es/web/distritos-de-la-ciudad/noticias",
+  "localidad_detalle": "Santa Cruz de Tenerife"
+ },
+ {
+  "nombre": "Ayuntamiento de Tacoronte — Noticias",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.tacoronte.es/category/noticias/",
+  "localidad_detalle": "Tacoronte"
+ },
+ {
+  "nombre": "Ayuntamiento de Adeje — Noticias",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Política",
+  "url": "https://www.adeje.es/blog",
+  "localidad_detalle": "Adeje"
+ },
+ {
+  "nombre": "Ayuntamiento de Ingenio — Noticias",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "url": "https://ingenio.es/category/noticias/",
+  "localidad_detalle": "Ingenio"
+ },
+ {
+  "nombre": "Ayuntamiento de Santa Lucía de Tirajana — Noticias",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Política",
+  "url": "https://www.santaluciagc.com/noticias/",
+  "localidad_detalle": "Santa Lucía de Tirajana"
+ },
+ {
+  "nombre": "Ayuntamiento de Antigua — Noticias",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Política",
+  "url": "https://ayto-antigua.es/",
+  "localidad_detalle": "Antigua"
+ },
+ {
+  "nombre": "Ayuntamiento de Teguise — Noticias",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Política",
+  "url": "https://teguise.es/category/noticias/",
+  "localidad_detalle": "Teguise"
+ },
+ {
+  "nombre": "Ayuntamiento de Villa de Mazo — Noticias",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Política",
+  "url": "https://villademazo.com/",
+  "localidad_detalle": "Villa de Mazo"
+ },
+ {
+  "nombre": "Ayuntamiento de Almassora — Noticias",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.almassora.es/es/noticias",
+  "localidad_detalle": "Almassora"
+ },
+ {
+  "nombre": "Ayuntamiento de Borriol — Noticias",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.borriol.es/es/category/noticias-2/",
+  "localidad_detalle": "Borriol"
+ },
+ {
+  "nombre": "Ayuntamiento de Vilafamés — Noticias",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://vilafames.org/noticies/",
+  "localidad_detalle": "Vilafamés"
+ },
+ {
+  "nombre": "Ayuntamiento de Nules — Noticias",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://nules.es/es/noticias/",
+  "localidad_detalle": "Nules"
+ },
+ {
+  "nombre": "Ayuntamiento de Moncofa — Noticias",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://moncofa.com/es/actualidad/",
+  "localidad_detalle": "Moncofa"
+ },
+ {
+  "nombre": "Ayuntamiento de Betxí — Noticias",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://nueva.betxi.es/category/noticies/",
+  "localidad_detalle": "Betxí"
+ },
+ {
+  "nombre": "Ayuntamiento de Artana — Noticias",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.artana.es/noticias/",
+  "localidad_detalle": "Artana"
+ },
+ {
+  "nombre": "Ayuntamiento de Santa Magdalena de Pulpis — Noticias",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.santamagdalena.es/es/noticias/",
+  "localidad_detalle": "Santa Magdalena de Pulpis"
+ },
+ {
+  "nombre": "Ayuntamiento de San Fernando de Henares — Noticias",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ayto-sanfernando.com/categoria/noticias/",
+  "localidad_detalle": "San Fernando de Henares"
+ },
+ {
+  "nombre": "Ayuntamiento de Fuenlabrada — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ayto-fuenlabrada.es/web/portal/noticias?delta=60",
+  "localidad_detalle": "Fuenlabrada"
+ },
+ {
+  "nombre": "Ayuntamiento de Ciempozuelos — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://ayto-ciempozuelos.org/index.php/download-category/noticias/",
+  "localidad_detalle": "Ciempozuelos"
+ },
+ {
+  "nombre": "Ayuntamiento de San Martín de la Vega — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://ayto-smv.es/noticias/",
+  "localidad_detalle": "San Martín de la Vega"
+ },
+ {
+  "nombre": "Ayuntamiento de Torrejón de Velasco — Noticias",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ayto-torrejondevelasco.es/home/noticias",
+  "localidad_detalle": "Torrejón de Velasco"
+ },
+ {
+  "nombre": "Ayuntamiento de Chinchón — Noticias",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.ciudad-chinchon.com/ayuntamiento/noticias-portada/noticias.php",
+  "localidad_detalle": "Chinchón"
+ },
+ {
+  "nombre": "Ayuntamiento de Getafe — Noticias",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://getafe.es/",
+  "localidad_detalle": "Getafe"
+ },
+ {
+  "nombre": "Ayuntamiento de Majadahonda — Noticias",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.majadahonda.org/home",
+  "localidad_detalle": "Majadahonda"
+ },
+ {
+  "nombre": "Ayuntamiento de Pozuelo de Alarcón — Noticias",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.pozuelodealarcon.org/oficina-de-prensa/noticias",
+  "localidad_detalle": "Pozuelo de Alarcón"
+ },
+ {
+  "nombre": "Ayuntamiento de Villaviciosa de Odón — Noticias",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Política",
+  "url": "https://www.aytovillaviciosadeodon.es/es/noticias",
+  "localidad_detalle": "Villaviciosa de Odón"
+ },
+ {
+  "nombre": "Ayuntamiento de Borriol — Noticias",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Política",
+  "url": "https://www.borriol.es/es/category/noticias-2/",
+  "localidad_detalle": "Borriol"
  }
 ]
