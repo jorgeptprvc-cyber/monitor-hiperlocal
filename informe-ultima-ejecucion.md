@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-31T06:47:54+00:00
+# Informe de ejecución — 2026-12-31T09:41:34+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,23 +11,23 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 6 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR HTTPError: HTTP Error 403: Forbidden
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://www.aridane.org/city/feed/)
 - **CD Atlético Paso** (La Palma, La Palma): 4 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de El Hierro — Noticias** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
-- **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado
+- **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 1 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://cbcanarias.net/feed/)
+- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
 - **Auditorio Infanta Leonor** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://herbania.com/feed/)
 - **Discover Puerto del Rosario — Agenda** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Arrecife** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 - **CACT Lanzarote — Eventos** (Arrecife, Lanzarote): 1 encontradas, 0 nuevas — enlaces del listado
-- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://culturalanzarote.com/feed/)
+- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 1 nuevas — RSS (https://culturalanzarote.com/feed/)
 - **Cabildo de El Hierro — Seguridad y Emergencias** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 - **Ayuntamiento de Valverde — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://2024.aytovalverde.org/feed/)
 - **Ayuntamiento de La Frontera** (El Hierro, El Hierro): 7 encontradas, 0 nuevas — enlaces del listado
@@ -48,5 +48,5 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Gobierno de Canarias — Noticias Lanzarote** (Arrecife, Lanzarote): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Turismo Lanzarote — Corporativa** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://corporativa.turismolanzarote.com/feed/)
 
-**Total novedades nuevas en esta ejecución: 0**
-Histórico total en base de datos: 323 URLs.
+**Total novedades nuevas en esta ejecución: 3**
+Histórico total en base de datos: 326 URLs.
