@@ -1,4 +1,4 @@
-# Informe de ejecución — 2026-12-30T21:29:01+00:00
+# Informe de ejecución — 2026-12-31T00:30:52+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -27,7 +27,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Discover Puerto del Rosario — Agenda** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Arrecife** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 - **CACT Lanzarote — Eventos** (Arrecife, Lanzarote): 1 encontradas, 0 nuevas — enlaces del listado
-- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 1 nuevas — RSS (https://culturalanzarote.com/feed/)
+- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://culturalanzarote.com/feed/)
 - **Cabildo de El Hierro — Seguridad y Emergencias** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 - **Ayuntamiento de Valverde — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://2024.aytovalverde.org/feed/)
 - **Ayuntamiento de La Frontera** (El Hierro, El Hierro): 7 encontradas, 0 nuevas — enlaces del listado
@@ -48,5 +48,5 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Gobierno de Canarias — Noticias Lanzarote** (Arrecife, Lanzarote): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Turismo Lanzarote — Corporativa** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://corporativa.turismolanzarote.com/feed/)
 
-**Total novedades nuevas en esta ejecución: 1**
+**Total novedades nuevas en esta ejecución: 0**
 Histórico total en base de datos: 321 URLs.
