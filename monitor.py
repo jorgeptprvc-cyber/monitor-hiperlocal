@@ -371,7 +371,7 @@ def generar_panel(con, ahora):
     islas = sorted({f[1] for f in filas})
     categorias = sorted({f[2] for f in filas})
     colores = {
-        "Política": "#2563eb", "Sucesos": "#dc2626",
+        "Política": "#3b82f6", "Sucesos": "#e11d48",
         "Deportes": "#16a34a", "Ocio": "#9333ea",
     }
     def opciones(valores):
@@ -400,18 +400,19 @@ def generar_panel(con, ahora):
 <html lang="es"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PrimizIA — monitor de fuentes hiperlocales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,700;8..60,900&family=Archivo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{{--fondo:#f6f4ef;--tarjeta:#fff;--texto:#1e293b;--suave:#64748b;
---borde:#e2e8f0;--acento:#0f766e}}
-@media (prefers-color-scheme:dark){{:root{{--fondo:#0f172a;--tarjeta:#1e293b;
---texto:#f1f5f9;--suave:#94a3b8;--borde:#334155;--acento:#2dd4bf}}}}
+:root{{--fondo:#0b1e3a;--tarjeta:#12294d;--texto:#f5f7fa;--suave:#a9bedd;
+--borde:#1d3a66;--acento:#ffd60a}}
 *{{box-sizing:border-box}}
-body{{font-family:system-ui,-apple-system,sans-serif;background:var(--fondo);
+body{{font-family:Archivo,system-ui,sans-serif;background:var(--fondo);
 color:var(--texto);margin:0;line-height:1.45}}
-header{{background:linear-gradient(135deg,#0f766e,#155e75);color:#fff;
+header{{background:#081630;color:#f5f7fa;border-bottom:3px solid #ffd60a;
 padding:1.6rem 1rem 1.2rem}}
 header .interior,main{{max-width:1020px;margin:0 auto}}
-header h1{{margin:0 0 .3rem;font-size:1.55rem}}
+header h1{{margin:0 0 .3rem;font-family:'Source Serif 4',serif;font-weight:900;font-size:2.4rem;line-height:1;display:flex;align-items:center;gap:.6rem}}
+header h1 .ia{{color:#ffd60a}}
 header p{{margin:0;opacity:.92}}
 .filtros{{position:sticky;top:0;z-index:5;background:var(--fondo);
 padding:.8rem 1rem;border-bottom:1px solid var(--borde)}}
@@ -426,13 +427,13 @@ main{{padding:1rem}}
 .rejilla{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
 gap:.9rem}}
 .tarjeta{{background:var(--tarjeta);border:1px solid var(--borde);
-border-radius:14px;padding:1rem;box-shadow:0 1px 3px rgba(15,23,42,.06)}}
+border-radius:14px;padding:1rem;box-shadow:0 2px 8px rgba(0,0,0,.35)}}
 .fila{{display:flex;justify-content:space-between;align-items:center;gap:.6rem;
 flex-wrap:wrap}}
 .chip{{color:#fff;font-size:.72rem;font-weight:700;padding:.22rem .55rem;
 border-radius:999px;text-transform:uppercase;letter-spacing:.03em}}
 .lugar{{font-size:.85rem;font-weight:600;color:var(--acento)}}
-h2{{font-size:1.02rem;line-height:1.35;margin:.65rem 0 .45rem}}
+h2{{font-family:'Source Serif 4',serif;font-weight:700;font-size:1.12rem;line-height:1.35;margin:.65rem 0 .45rem}}
 h2 a{{color:var(--texto);text-decoration:none}} h2 a:hover{{color:var(--acento);
 text-decoration:underline}}
 .fuente{{margin:0;font-size:.9rem;color:var(--suave)}}
@@ -448,7 +449,7 @@ border-radius:9px;background:var(--tarjeta);color:var(--acento);
 font-size:.98rem;font-weight:600;cursor:pointer}}
 </style></head><body>
 <header><div class="interior">
-<h1>PrimizIA</h1>
+<h1><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M22 3L8 23h9l-3 14 16-21h-10z" fill="#ffd60a"/></svg><span>Primiz<span class="ia">IA</span></span></h1>
 <p>{len(filas)} novedades</p>
 <p>Actualizado {formatear_fecha(ahora)}</p>
 </div></header>
