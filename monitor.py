@@ -232,6 +232,16 @@ def parece_noticia(url, texto, url_fuente, patron=None):
     if ruta.endswith(EXT_EXCLUIDAS):
         return False
     t = texto.strip()
+    # Con patrón de URL definido, la tarjeta puede traer titular +
+    # extracto + fecha (p. ej. Futsal Pinto): la longitud no descarta.
+    if patron and re.search(patron, url):
+        # También enlaces-imagen sin texto (p. ej. RFEVB): el titular
+        # se reconstruye del slug en procesar_fuente. Pero no páginas
+        # de etiquetas ni slugs cortos de menú.
+        if any(x in ruta for x in ("/etiquetas/", "/tags/", "/tag/")):
+            return False
+        slug = ruta.rstrip("/").rsplit("/", 1)[-1]
+        return len(t) >= 10 or len(slug) >= 15
     if len(t) < 22 or len(t) > 240 or len(t.split()) < 4:
         return False
     if t.lower() in EXCLUIR_TEXTO or t.lower().startswith(
@@ -430,8 +440,57 @@ def procesar_fuente(fuente):
         if clave in vistos:
             continue
         vistos.add(clave)
-        items.append((url, texto_enlace, "", ""))
+        titulo, fecha_tarjeta = texto_enlace, ""
+        if len(titulo) < 10:
+            # Enlace-imagen sin texto: titular desde el slug de la URL.
+            slug = urllib.parse.urlsplit(url).path.rstrip("/").rsplit(
+                "/", 1)[-1]
+            titulo = slug.replace("-", " ").strip()
+            titulo = titulo[:1].upper() + titulo[1:]
+        if fuente.get("fecha_en_tarjeta"):
+            # La fecha de publicación va en la propia tarjeta del
+            # listado (DD/MM/AAAA) y no en el artículo: se toma de ahí,
+            # sin inventarla, y se limpia del titular.
+            fechas = re.findall(r"(\d{1,2})[/.](\d{1,2})[/.](20\d{2})",
+                                titulo)
+            if fechas:
+                d, m, a = fechas[-1]
+                if 1 <= int(d) <= 31 and 1 <= int(m) <= 12:
+                    fecha_tarjeta = "%04d-%02d-%02d" % (int(a), int(m),
+                                                        int(d))
+            titulo = re.sub(r"\s*\d{1,2}[/.]\d{1,2}[/.]20\d{2}\s*"
+                            r"(leer m[aá]s)?\s*$", "", titulo,
+                            flags=re.I).strip()
+            # Tarjetas que repiten el titular antes del extracto:
+            # quedarse con la primera aparición.
+            inicio = titulo[:40]
+            repetido = titulo.find(inicio, 20) if len(inicio) == 40 else -1
+            if repetido > 0:
+                titulo = titulo[:repetido].strip(" -|·")
+            if len(titulo) > 180:
+                titulo = titulo[:180].rsplit(" ", 1)[0].strip() + "…"
+        items.append((url, titulo, fecha_tarjeta, ""))
     items = [i for i in items if pasa_filtro(i, filtro)]
+    # 3) filtro_cuerpo: la localidad/equipo solo aparece en el cuerpo
+    # del artículo, no en el titular del listado (p. ej. crónicas de
+    # jornada de la RFEVB, donde Pinto va dentro del texto). Se abre
+    # cada candidata (máx. 20) y de paso se extrae su fecha real.
+    filtro_cuerpo = fuente.get("filtro_cuerpo")
+    if filtro_cuerpo:
+        confirmados = []
+        for url, titulo, fecha_pub, descripcion in items[:20]:
+            try:
+                cuerpo, _, _ = descargar(url)
+            except Exception:
+                continue
+            texto_cuerpo = normalizar_texto(
+                re.sub(r"<[^>]+>", " ", cuerpo))
+            if any(normalizar_texto(t) in texto_cuerpo
+                   for t in filtro_cuerpo):
+                if not fecha_pub:
+                    fecha_pub = extraer_fecha_articulo(url)
+                confirmados.append((url, titulo, fecha_pub, descripcion))
+        items = confirmados
     metodo = "enlaces del listado"
     if avisos:
         metodo += " (tras fallar " + "; ".join(avisos) + ")"
@@ -569,7 +628,7 @@ def extraer_fecha_articulo(url):
         return "%04d-%02d-%02d" % (int(m.group(3)),
                                    MESES[m.group(2).lower()],
                                    int(m.group(1)))
-    m = re.search(r"\b(\d{1,2})[/-](\d{1,2})[/-](20\d{2})\b", limpio)
+    m = re.search(r"\b(\d{1,2})[/.-](\d{1,2})[/.-](20\d{2})\b", limpio)
     if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(1)) <= 31:
         return "%04d-%02d-%02d" % (int(m.group(3)), int(m.group(2)),
                                    int(m.group(1)))

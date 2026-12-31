@@ -896,6 +896,16 @@
   "usar_rss": false
  },
  {
+  "nombre": "Ayuntamiento de Boadilla del Monte — Deportes",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.ayuntamientoboadilladelmonte.org/boadilla-actualidad?tema=3&items_per_page=10",
+  "categoria_fija": true,
+  "patron_url": "/boadilla-actualidad/noticias/.{15,}",
+  "usar_rss": false
+ },
+ {
   "nombre": "Ayuntamiento de Boadilla del Monte — Noticias",
   "localidad": "Boadilla del Monte",
   "isla": "Madrid",
@@ -1365,7 +1375,6 @@
   "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
   "filtro_titulo": [
    "pinto",
-   "fuenlabrada",
    "ciempozuelos",
    "san martín de la vega"
   ],
@@ -2327,5 +2336,29 @@
   "url": "http://santamariadelaalameda.es/",
   "feed_url": "http://santamariadelaalameda.com/feed/",
   "localidad_detalle": "Santa María de la Alameda"
+ },
+ {
+  "nombre": "Futsal Pinto — Noticias",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://www.futsalpinto.es/noticias.php",
+  "categoria_fija": true,
+  "patron_url": "noticia\\.php\\?id=\\d+",
+  "fecha_en_tarjeta": true,
+  "usar_rss": false
+ },
+ {
+  "nombre": "RFEVB — Superliga 2 (Pinto)",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Deportes",
+  "url": "https://esvoley.es/voleibol/competiciones-masculinas/superliga-masculina-2/noticias",
+  "categoria_fija": true,
+  "patron_url": "/comunicacion/noticias/.{15,}",
+  "filtro_cuerpo": [
+   "egido pinto"
+  ],
+  "usar_rss": false
  }
 ]
