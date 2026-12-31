@@ -402,11 +402,17 @@ def generar_panel(con, ahora):
         return "".join(f'<option value="{html.escape(v)}">{html.escape(v)}</option>'
                        for v in valores)
     tarjetas = []
-    for localidad, isla, categoria, titulo, url, fuente, vista, estado, _pub in filas:
+    for localidad, isla, categoria, titulo, url, fuente, vista, estado, pub in filas:
         color = colores.get(categoria, "#475569")
-        fecha = formatear_fecha(vista)
+        # El filtro «Desde» manda sobre la fecha de publicación: en «Hoy»
+        # solo entra lo publicado hoy. Sin fecha de publicación, la
+        # tarjeta solo se ve con «Todo».
+        momento_pub = momento(pub)
+        fecha_filtro = momento_pub.strftime("%Y-%m-%d") if momento_pub else ""
+        fecha = formatear_fecha(pub) if momento_pub else formatear_fecha(vista)
+        etiqueta_fecha = "Publicada" if momento_pub else "Vista por primera vez"
         tarjetas.append(
-            f'<article class="tarjeta" data-fecha="{html.escape(str(vista)[:10])}" '
+            f'<article class="tarjeta" data-fecha="{fecha_filtro}" '
             f'data-localidad="{html.escape(localidad)}" '
             f'data-isla="{html.escape(isla)}" '
             f'data-territorio="{html.escape(territorio(isla))}" '
@@ -419,7 +425,7 @@ def generar_panel(con, ahora):
             f'<h2><a href="{html.escape(url)}" target="_blank" rel="noopener">'
             f'{html.escape(titulo)}</a></h2>'
             f'<p class="fuente">{html.escape(fuente)}</p>'
-            f'<p class="fecha">Vista por primera vez: {html.escape(fecha)}</p>'
+            f'<p class="fecha">{etiqueta_fecha}: {html.escape(fecha)}</p>'
             f'<button type="button" class="estado-btn">Marcar visto</button>'
             f'</article>')
     PANEL.write_text(f"""<!DOCTYPE html>
@@ -522,6 +528,9 @@ const fFecha=document.getElementById('f-fecha');
     o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días');
     fFecha.appendChild(o);
   }}
+  const todo=document.createElement('option');
+  todo.value=''; todo.textContent='Todo';
+  fFecha.appendChild(todo);
   fFecha.value=fFecha.options[0].value;  // por defecto, hoy
 }})();
 const ter=document.getElementById('f-territorio'),
@@ -544,7 +553,7 @@ function filtrar(){{
   let visibles=0;
   tarjetas.forEach(t=>{{
     const visto=vistos.has(t.dataset.url);
-    const ok=(!fFecha.value||t.dataset.fecha>=fFecha.value)
+    const ok=(!fFecha.value||(t.dataset.fecha&&t.dataset.fecha>=fFecha.value))
       &&(!ter.value||t.dataset.territorio===ter.value)
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
