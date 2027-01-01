@@ -18,6 +18,7 @@ marcan como nuevas las URLs que no constaban.
 """
 
 import hashlib
+import http.cookiejar
 import os
 import html
 import json
@@ -167,7 +168,10 @@ def descargar(url):
     # bytes sin cerrar y colgarían la ejecución horaria entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     limite = time.monotonic() + 30
-    with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+    abrir = (sesion_policia().open
+             if urllib.parse.urlsplit(url).netloc.endswith("policia.es")
+             else urllib.request.urlopen)
+    with abrir(req, timeout=TIMEOUT) as r:
         trozos, total = [], 0
         while total < 2_000_000:
             if time.monotonic() > limite:
@@ -355,6 +359,108 @@ def leer_api_wp(url_api):
                 items.append((enlace, re.sub(r"\s+", " ", titulo).strip(),
                               fecha,
                               re.sub(r"\s+", " ", descripcion).strip()))
+    return items
+
+
+
+_SESION_POLICIA = None
+_CACHE_POLICIA = None
+
+
+def sesion_policia():
+    """policia.es exige aceptar cookies (POST /cookies_set.php con
+    token CSRF de la propia página) antes de servir contenido; sin
+    eso redirige todo a cookies.php. Se hace una vez por ejecución
+    con el mismo flujo que el botón «Aceptar» de la web."""
+    global _SESION_POLICIA
+    if _SESION_POLICIA is not None:
+        return _SESION_POLICIA
+    cj = http.cookiejar.CookieJar()
+    opener = urllib.request.build_opener(
+        urllib.request.HTTPCookieProcessor(cj))
+    # Su WAF corta la conexión con UA genéricos; con UA de navegador
+    # el flujo de cookies responde normal.
+    opener.addheaders = [("User-Agent", "Mozilla/5.0 (Windows NT 10.0; "
+                          "Win64; x64) AppleWebKit/537.36 Chrome/120 "
+                          "Safari/537.36"),
+                         ("Accept-Language", "es-ES")]
+    # Su WAF corta algunas conexiones sin responder; reintentar.
+    pagina = ""
+    for intento in range(4):
+        try:
+            with opener.open("https://www.policia.es/_es/cookies.php",
+                             timeout=TIMEOUT) as r:
+                pagina = r.read().decode("utf-8", "ignore")
+            break
+        except Exception:
+            if intento == 3:
+                raise
+            time.sleep(2)
+    m = re.search(r'name="csrf-token" content="([^"]+)"', pagina)
+    if m:
+        datos = urllib.parse.urlencode(
+            {"csrf_token": m.group(1), "consent": "accepted"}).encode()
+        req = urllib.request.Request(
+            "https://www.policia.es/cookies_set.php", data=datos,
+            headers={"X-CSRF-Token": m.group(1)})
+        opener.open(req, timeout=TIMEOUT).read()
+    _SESION_POLICIA = opener
+    return opener
+
+
+def leer_policia():
+    """Notas de prensa de Policía Nacional: la sala de prensa carga
+    por AJAX (POST /js/ajax_cargar_noticias.php, 3 notas por página
+    con titular, entradilla y fecha dd/mm/aa). Se pagina hasta salir
+    de la ventana de 7 días (máx. 15 páginas = 45 notas)."""
+    global _CACHE_POLICIA
+    if _CACHE_POLICIA is not None:
+        return _CACHE_POLICIA
+    opener = sesion_policia()
+    items, desde, hasta = [], "", ""
+    limite = date.today() - timedelta(days=7)
+    for _ in range(15):
+        datos = urllib.parse.urlencode({
+            "cargar_mas": "si", "desde": desde, "hasta": hasta,
+            "anyo": 0, "mes": 0, "lang": "es"}).encode()
+        req = urllib.request.Request(
+            "https://www.policia.es/js/ajax_cargar_noticias.php",
+            data=datos)
+        respuesta = {}
+        for intento in range(4):
+            try:
+                with opener.open(req, timeout=TIMEOUT) as r:
+                    respuesta = json.loads(
+                        r.read().decode("utf-8", "ignore"))
+                break
+            except Exception:
+                if intento == 3:
+                    raise
+                time.sleep(2)
+        contenido = respuesta.get("contenido") or ""
+        tarjetas = re.findall(
+            r'href="\./comunicacion_prensa_detalle\.php\?ID=(\d+)"'
+            r'>([^<]+)</a>(.*?)</li>', contenido, re.S)
+        if not tarjetas:
+            break
+        for id_nota, titulo, resto in tarjetas:
+            mf = re.search(r"(\d{2})/(\d{2})/(\d{2})", resto)
+            if not mf:
+                continue
+            fecha = date(2000 + int(mf.group(3)), int(mf.group(2)),
+                         int(mf.group(1)))
+            descripcion = html.unescape(re.sub(
+                r"<[^>]+>", " ", resto))
+            descripcion = re.sub(r"\s+", " ", descripcion).strip()
+            items.append((
+                "https://www.policia.es/_es/"
+                f"comunicacion_prensa_detalle.php?ID={id_nota}",
+                html.unescape(titulo).strip(),
+                fecha.isoformat(), descripcion))
+        desde, hasta = respuesta.get("desde", ""), respuesta.get("hasta", "")
+        if items and items[-1][2] < limite.isoformat():
+            break
+    _CACHE_POLICIA = items
     return items
 
 
@@ -627,6 +733,16 @@ def procesar_fuente(fuente):
     que un día cortan y al siguiente responden por otra puerta."""
     filtro = fuente.get("filtro_titulo")
     avisos = []
+    # 0a-ter) Sala de prensa AJAX de Policía Nacional
+    if fuente.get("policia"):
+        try:
+            items = leer_policia()
+            if items:
+                return (aplicar_filtros(items, fuente),
+                        "Sala de prensa Policía Nacional (AJAX)", "")
+            avisos.append("Policía sin items")
+        except Exception as e:
+            avisos.append(f"Policía {type(e).__name__}: {e}")
     # 0a-bis) API AEM fijada (Renfe)
     if fuente.get("aem_url"):
         try:
@@ -678,6 +794,23 @@ def procesar_fuente(fuente):
                             f"RSS ({feed})", "")
             except Exception:
                 continue
+    # 1b) Paginación del listado (Guardia Civil: 10 notas/página; con
+    # page=1 una ráfaga empuja notas fuera entre pasadas horarias).
+    # La descarga va cacheada: duplicar por localidad no multiplica.
+    for pagina in range(2, int(fuente.get("paginas", 1)) + 1):
+        url_pagina = re.sub(r"page=\d+", f"page={pagina}", fuente["url"])
+        if url_pagina == fuente["url"]:
+            break
+        try:
+            texto_p, _, _ = descargar(url_pagina)
+        except Exception:
+            break
+        parser_p = ExtractorEnlaces()
+        try:
+            parser_p.feed(texto_p)
+        except Exception:
+            continue
+        parser.enlaces.extend(parser_p.enlaces)
     # 2) Enlaces del listado de noticias
     vistos, items = set(), []
     patron = fuente.get("patron_url")
@@ -889,6 +1022,19 @@ def extraer_fecha_articulo(url):
             valor = m.group(1).strip()
             if re.match(r"\d{4}-\d{2}-\d{2}", valor):
                 return valor[:10]
+    m = re.search(r'fecha-publicacion[^>]*>\s*(\d{1,2})/(\d{1,2})/(\d{2,4})',
+                  texto)
+    if m:
+        anio = int(m.group(3))
+        anio = anio if anio > 100 else 2000 + anio
+        try:
+            fecha = date(anio, int(m.group(2)), int(m.group(1)))
+        except ValueError:
+            fecha = None
+        if fecha:
+            if fecha > date.today():
+                fecha = fecha.replace(year=fecha.year - 1)
+            return fecha.isoformat()
     limpio = re.sub(r"<[^>]+>", " ", texto)
     limpio = re.sub(r"\s+", " ", limpio)
     # Candidatas escritas y numéricas: se elige la más reciente no

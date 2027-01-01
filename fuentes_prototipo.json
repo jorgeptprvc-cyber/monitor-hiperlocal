@@ -1148,231 +1148,6 @@
   "patron_url": "contenido=\\d+"
  },
  {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Castellón",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "castellón",
-   "castelló",
-   "plana alta",
-   "almassora",
-   "borriol",
-   "vilafamés",
-   "vilafames"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Benicàssim",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "benicàssim",
-   "benicasim",
-   "plana alta",
-   "borriol"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Burriana",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "burriana",
-   "plana baixa",
-   "nules",
-   "moncofa"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Vila-real",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "vila-real",
-   "villarreal",
-   "plana baixa",
-   "betxí",
-   "betxi",
-   "artana"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Oropesa del Mar",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "oropesa",
-   "plana alta",
-   "cabanes",
-   "torreblanca"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Vinaròs",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "vinaròs",
-   "vinaros",
-   "baix maestrat",
-   "benicarló",
-   "benicarlo",
-   "sant jordi",
-   "ulldecona"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Peñíscola",
-  "isla": "Castellón",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "peñíscola",
-   "peníscola",
-   "baix maestrat",
-   "santa magdalena"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Torrejón de Ardoz",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "torrejón",
-   "san fernando de henares",
-   "corredor del henares"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "El Escorial",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "escorial",
-   "san lorenzo",
-   "valdemorillo",
-   "zarzalejo",
-   "santa maría de la alameda"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Pinto",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "pinto",
-   "ciempozuelos",
-   "san martín de la vega"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Valdemoro",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "valdemoro",
-   "torrejón de velasco"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Aranjuez",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "aranjuez",
-   "chinchón",
-   "chinchon"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Galapagar",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "galapagar",
-   "torrelodones",
-   "moralzarzal",
-   "colmenarejo",
-   "hoyo de manzanares"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Carabanchel",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "carabanchel"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Boadilla del Monte",
-  "isla": "Madrid",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "filtro_titulo": [
-   "boadilla",
-   "villaviciosa de odón"
-  ],
-  "categoria_fija": true,
-  "patron_url": "/es/destacados/noticias/"
- },
- {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
   "localidad": "Castellón",
   "isla": "Castellón",
@@ -2067,35 +1842,6 @@
    "puerto del rosario",
    "fuerteventura"
   ]
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Telde",
-  "isla": "Gran Canaria",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "categoria_fija": true,
-  "filtro_titulo": [
-   "telde",
-   "ingenio",
-   "santa lucía",
-   "santa lucia"
-  ],
-  "patron_url": "/es/destacados/noticias/"
- },
- {
-  "nombre": "Guardia Civil — Notas de prensa",
-  "localidad": "Puerto del Rosario",
-  "isla": "Fuerteventura",
-  "categoria": "Sucesos",
-  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
-  "categoria_fija": true,
-  "filtro_titulo": [
-   "puerto del rosario",
-   "fuerteventura",
-   "antigua"
-  ],
-  "patron_url": "/es/destacados/noticias/"
  },
  {
   "nombre": "Ayuntamiento de Cabanes — Noticias",
@@ -4440,5 +4186,1326 @@
   "url": "https://datchballvaldemoro.com/",
   "feed_url": "https://datchballvaldemoro.com/feed/",
   "categoria_fija": true
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "tenerife",
+   "santa cruz de tenerife",
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ],
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "tenerife",
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ],
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "gran canaria",
+   "las palmas de gran canaria",
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ],
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "fuerteventura",
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ],
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "lanzarote",
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ],
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "la palma",
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ],
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "el hierro",
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ],
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "la gomera",
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ],
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "castellon",
+   "castello",
+   "plana alta",
+   "provincia de castellon",
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc"
+  ],
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "benicassim",
+   "benicasim",
+   "plana alta",
+   "castellon",
+   "castello",
+   "borriol",
+   "desert de les palmes"
+  ],
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ],
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "vila real",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ],
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "castellon",
+   "castello",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ],
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "vinaros",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ],
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "peniscola",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ],
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos"
+  ],
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama"
+  ],
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco"
+  ],
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega"
+  ],
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola"
+  ],
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba"
+  ],
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche"
+  ],
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ]
+ },
+ {
+  "nombre": "Policía Nacional — Comunicación",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://www.policia.es/_es/comunicacion_salaprensa.php",
+  "policia": true,
+  "usar_rss": false,
+  "filtro_titulo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna"
+  ],
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "La Laguna",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "tenerife",
+   "santa cruz de tenerife",
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ],
+  "filtro_cuerpo": [
+   "la laguna",
+   "san cristobal de la laguna",
+   "taco",
+   "tegueste",
+   "tacoronte",
+   "el rosario"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Arona",
+  "isla": "Tenerife",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "tenerife",
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ],
+  "filtro_cuerpo": [
+   "arona",
+   "los cristianos",
+   "playa de las americas",
+   "costa adeje",
+   "adeje",
+   "san miguel de abona",
+   "granadilla",
+   "guia de isora"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Telde",
+  "isla": "Gran Canaria",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "gran canaria",
+   "las palmas de gran canaria",
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ],
+  "filtro_cuerpo": [
+   "telde",
+   "jinamar",
+   "ingenio",
+   "valsequillo",
+   "santa lucia de tirajana"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Puerto del Rosario",
+  "isla": "Fuerteventura",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "fuerteventura",
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ],
+  "filtro_cuerpo": [
+   "puerto del rosario",
+   "puerto lajas",
+   "tetir",
+   "antigua",
+   "pajara",
+   "la oliva",
+   "corralejo",
+   "tuineje"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Arrecife",
+  "isla": "Lanzarote",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "lanzarote",
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ],
+  "filtro_cuerpo": [
+   "arrecife",
+   "playa honda",
+   "san bartolome",
+   "teguise",
+   "costa teguise",
+   "yaiza",
+   "playa blanca",
+   "tinajo",
+   "haria"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "La Palma",
+  "isla": "La Palma",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "la palma",
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ],
+  "filtro_cuerpo": [
+   "santa cruz de la palma",
+   "los llanos de aridane",
+   "el paso",
+   "tazacorte",
+   "brena alta",
+   "brena baja",
+   "garafia",
+   "puntagorda",
+   "tijarafe",
+   "villa de mazo",
+   "fuencaliente",
+   "barlovento",
+   "puntallana"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "El Hierro",
+  "isla": "El Hierro",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "el hierro",
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ],
+  "filtro_cuerpo": [
+   "valverde",
+   "la frontera",
+   "el pinar",
+   "la restinga",
+   "sabinosa"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "La Gomera",
+  "isla": "La Gomera",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "la gomera",
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ],
+  "filtro_cuerpo": [
+   "san sebastian de la gomera",
+   "valle gran rey",
+   "hermigua",
+   "agulo",
+   "alajero",
+   "vallehermoso",
+   "valle hermoso",
+   "playa de santiago"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Castellón",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "castellon",
+   "castello",
+   "plana alta",
+   "provincia de castellon",
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc"
+  ],
+  "filtro_cuerpo": [
+   "almassora",
+   "borriol",
+   "vilafames",
+   "benlloc",
+   "plana alta"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Benicàssim",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "benicassim",
+   "benicasim",
+   "plana alta",
+   "castellon",
+   "castello",
+   "borriol",
+   "desert de les palmes"
+  ],
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim",
+   "borriol",
+   "plana alta",
+   "desert de les palmes"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Burriana",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ],
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana",
+   "plana baixa",
+   "nules",
+   "moncofa",
+   "almenara",
+   "les alqueries",
+   "almassora"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Vila-real",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa",
+   "castellon",
+   "castello",
+   "vila real",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ],
+  "filtro_cuerpo": [
+   "vila-real",
+   "vila real",
+   "villarreal",
+   "plana baixa",
+   "betxi",
+   "artana",
+   "onda",
+   "alqueries"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Oropesa del Mar",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "castellon",
+   "castello",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ],
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa",
+   "plana alta",
+   "cabanes",
+   "torreblanca",
+   "benicassim"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Vinaròs",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "vinaros",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ],
+  "filtro_cuerpo": [
+   "vinaros",
+   "baix maestrat",
+   "benicarlo",
+   "sant jordi",
+   "calig",
+   "ulldecona"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Peñíscola",
+  "isla": "Castellón",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "peniscola",
+   "baix maestrat",
+   "castellon",
+   "castello",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ],
+  "filtro_cuerpo": [
+   "peniscola",
+   "baix maestrat",
+   "benicarlo",
+   "alcala de xivert",
+   "santa magdalena de pulpis"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Torrejón de Ardoz",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "paracuellos"
+  ],
+  "filtro_cuerpo": [
+   "torrejon de ardoz",
+   "corredor del henares",
+   "san fernando de henares",
+   "coslada",
+   "ajalvir",
+   "daganzo",
+   "daganzo",
+   "paracuellos",
+   "a-2"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "El Escorial",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama"
+  ],
+  "filtro_cuerpo": [
+   "el escorial",
+   "san lorenzo de el escorial",
+   "valdemorillo",
+   "zarzalejo",
+   "santa maria de la alameda",
+   "sierra de guadarrama",
+   "a-6",
+   "ap-6"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Pinto",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco"
+  ],
+  "filtro_cuerpo": [
+   "pinto",
+   "ciempozuelos",
+   "san martin de la vega",
+   "torrejon de velasco",
+   "a-4"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Valdemoro",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega"
+  ],
+  "filtro_cuerpo": [
+   "valdemoro",
+   "ciempozuelos",
+   "torrejon de velasco",
+   "san martin de la vega",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Aranjuez",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola"
+  ],
+  "filtro_cuerpo": [
+   "aranjuez",
+   "chinchon",
+   "colmenar de oreja",
+   "villaconejos",
+   "ontigola",
+   "a-4",
+   "r-4"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Galapagar",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba"
+  ],
+  "filtro_cuerpo": [
+   "galapagar",
+   "torrelodones",
+   "moralzarzal",
+   "colmenarejo",
+   "hoyo de manzanares",
+   "collado villalba",
+   "a-6"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Carabanchel",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche"
+  ],
+  "filtro_cuerpo": [
+   "carabanchel",
+   "gomez ulla",
+   "hospital central de la defensa",
+   "aluche",
+   "a-42"
+  ]
+ },
+ {
+  "nombre": "Guardia Civil — Notas de prensa",
+  "localidad": "Boadilla del Monte",
+  "isla": "Madrid",
+  "categoria": "Sucesos",
+  "categoria_fija": true,
+  "url": "https://web.guardiacivil.es/es/destacados/noticias/index.html?reloaded&page=1",
+  "paginas": 3,
+  "usar_rss": false,
+  "patron_url": "/es/destacados/noticias/[A-Z]",
+  "filtro_titulo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna"
+  ],
+  "filtro_cuerpo": [
+   "boadilla",
+   "villaviciosa de odon",
+   "brunete",
+   "quijorna",
+   "m-501"
+  ]
  }
 ]
