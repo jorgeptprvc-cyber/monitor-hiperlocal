@@ -952,6 +952,14 @@ def generar_panel(con, ahora):
     def novedad(fila):
         return momento(fila[8]) or momento(fila[6]) or datetime.min
     filas.sort(key=novedad, reverse=True)
+    # Jorge (2027-01-01): lo de más de 7 días ha caducado a nivel de
+    # actualidad y no aparece en el panel; sin fecha de publicación
+    # tampoco. El histórico completo se conserva en novedades.json
+    # para deduplicar, pero no se muestra.
+    _hoy = datetime.now().date()
+    filas = [f for f in filas
+             if momento(f[8]) and _hoy - timedelta(days=7)
+             <= momento(f[8]).date() <= _hoy]
     def territorio(isla):
         return isla if isla in ("Castellón", "Madrid") else "Canarias"
     localidades = sorted({f[0] for f in filas})
@@ -1105,9 +1113,6 @@ const fFecha=document.getElementById('f-fecha');
     o.textContent=(i===0?'Hoy':i===1?'Ayer':'Hace '+i+' días');
     fFecha.appendChild(o);
   }}
-  const todo=document.createElement('option');
-  todo.value=''; todo.textContent='Todo';
-  fFecha.appendChild(todo);
   fFecha.value=fFecha.options[0].value;  // por defecto, hoy
 }})();
 const ter=document.getElementById('f-territorio'),
