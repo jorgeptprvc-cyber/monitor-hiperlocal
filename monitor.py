@@ -877,8 +877,10 @@ def main():
             # Sin fecha real de publicación no se guarda: no se puede
             # acreditar que tenga menos de 7 días, y fechar por
             # descubrimiento resucitaría material viejo purgado.
-            if not fecha_pub or str(fecha_pub)[:10] < _limite:
+            _fecha = fecha_como_date(fecha_pub)
+            if not _fecha or _fecha.isoformat() < _limite:
                 continue
+            fecha_pub = _fecha.isoformat()
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
                 (clave_url, titulo, fuente["nombre"], fuente["localidad"],
