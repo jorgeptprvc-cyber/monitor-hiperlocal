@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T05:46:03+00:00
+# Informe de ejecución — 2027-01-01T06:49:16+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -179,7 +179,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de San Martín de la Vega — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-smv.es/feed/)
 - **Ayuntamiento de Torrejón de Velasco — Noticias** (Valdemoro, Madrid): 8 encontradas, 0 nuevas — RSS (/home/noticias?format=feed&type=rss)
 - **Ayuntamiento de Chinchón — Noticias** (Aranjuez, Madrid): 12 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Villaviciosa de Odón — Noticias** (Boadilla del Monte, Madrid): 12 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Villaviciosa de Odón — Noticias** (Boadilla del Monte, Madrid): 12 encontradas, 1 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Torrelodones — Deportes** (Galapagar, Madrid): 3 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
@@ -341,8 +341,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 0**
-Histórico total en base de datos: 1858 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1**
+Histórico total en base de datos: 1859 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
