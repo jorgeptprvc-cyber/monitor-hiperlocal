@@ -25,7 +25,9 @@ import json
 import re
 import sqlite3
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 import unicodedata
 import urllib.error
 import urllib.parse
@@ -46,6 +48,12 @@ INFORME = BASE / "informe-ultima-ejecucion.md"
 
 UA = "Mozilla/5.0 (compatible; PrototipoTFG-Monitorizacion/0.1; uso academico)"
 TIMEOUT = 20
+# Pasada horaria (2027-01-01): en serie tardaba ~40 min y una fuente
+# colgada tumbaba la pasada entera. Fuentes en paralelo con hilos
+# moderados y plazo duro por fuente; la inserción y el informe siguen
+# en el orden de la configuración (determinista).
+HILOS = 14
+LIMITE_FUENTE = 90  # segundos por fuente, como máximo
 
 EXCLUIR_TEXTO = {
     "inicio", "contacto", "aviso legal", "política de privacidad",
@@ -162,48 +170,144 @@ GENEROS = ["Sucesos", "Deportes", "Política", "Ocio", "Actualidad"]
 
 
 _CACHE_DESCARGAS = {}
+_CACHE_LOCK = threading.Lock()
+_EN_CURSO = {}          # url -> Event de la descarga en curso
+_SEMAFOROS_DOMINIO = {}
+_LOCAL = threading.local()   # plazo (monotonic) de la fuente actual
+
+
+class _PlazoAgotado(TimeoutError):
+    """La fuente agotó su LIMITE_FUENTE; no se cachea el fallo porque
+    otra localidad con plazo fresco podría descargarla bien."""
+
+
+def _restante():
+    plazo = getattr(_LOCAL, "plazo", None)
+    return None if plazo is None else plazo - time.monotonic()
+
+
+def _comprobar_plazo():
+    restante = _restante()
+    if restante is not None and restante <= 0:
+        raise _PlazoAgotado("timeout de fuente "
+                            f"({LIMITE_FUENTE} s) agotado")
+    return restante
+
+
+def _semaforo_dominio(netloc):
+    with _CACHE_LOCK:
+        sem = _SEMAFOROS_DOMINIO.get(netloc)
+        if sem is None:
+            # Máx. 2 peticiones simultáneas por servidor: paralelizar
+            # no debe ametrallar el mismo ayuntamiento.
+            sem = _SEMAFOROS_DOMINIO[netloc] = threading.Semaphore(2)
+        return sem
 
 
 def descargar(url):
     # Caché por ejecución: las fuentes nacionales se duplican por
     # localidad (Guardia Civil, Policía, Interior…) y sin esto la
     # misma nota se descargaría una vez por duplicado. Con caché se
-    # baja una vez y se reparte entre localidades.
-    if url in _CACHE_DESCARGAS:
-        return _CACHE_DESCARGAS[url]
+    # baja una vez y se reparte entre localidades. Thread-safe: la
+    # primera hebra descarga y las demás esperan su resultado (también
+    # el fallo: reintentar la misma URL caída 23 veces era gran parte
+    # de los 40 minutos; los reintentos ya van dentro).
+    while True:
+        with _CACHE_LOCK:
+            if url in _CACHE_DESCARGAS:
+                resultado = _CACHE_DESCARGAS[url]
+                if isinstance(resultado, Exception):
+                    raise resultado
+                return resultado
+            evento = _EN_CURSO.get(url)
+            if evento is None:
+                evento = _EN_CURSO[url] = threading.Event()
+                break
+        # Otra hebra la está bajando: esperar sin gastar plazo propio
+        # más allá del límite de la fuente.
+        restante = _comprobar_plazo()
+        if not evento.wait(timeout=restante):
+            raise _PlazoAgotado("timeout de fuente "
+                                f"({LIMITE_FUENTE} s) esperando caché")
+    try:
+        resultado = _descargar_sin_cache(url)
+    except _PlazoAgotado:
+        with _CACHE_LOCK:
+            _EN_CURSO.pop(url, None)
+            evento.set()
+        raise
+    except Exception as e:
+        with _CACHE_LOCK:
+            _CACHE_DESCARGAS[url] = e
+            _EN_CURSO.pop(url, None)
+            evento.set()
+        raise
+    with _CACHE_LOCK:
+        _CACHE_DESCARGAS[url] = resultado
+        _EN_CURSO.pop(url, None)
+        evento.set()
+    return resultado
+
+
+def _descargar_sin_cache(url):
     # Deadline total además del timeout de socket: hay webs que gotean
     # bytes sin cerrar y colgarían la ejecución horaria entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    abrir = (sesion_policia().open
-             if urllib.parse.urlsplit(url).netloc.endswith("policia.es")
+    netloc = urllib.parse.urlsplit(url).netloc
+    es_policia = netloc.endswith("policia.es")
+    abrir = (sesion_policia().open if es_policia
              else urllib.request.urlopen)
     # Reintentos ante cortes transitorios y WAF por ráfagas (403/429/
     # 5xx intermitentes de Benicàssim/Oropesa/Vila-real): sin esto una
     # pasada horaria pierde fuentes al azar. No es bypass: mismo UA y
     # misma URL; el bloqueo persistente sigue fallando. 503 con
     # Retry-After largo (Moralzarzal) no se reintenta en caliente.
-    for intento in range(3):
-        try:
-            return _descargar_una_vez(req, abrir, url)
-        except urllib.error.HTTPError as e:
-            espera = e.headers.get("Retry-After") if e.headers else None
-            if e.code not in (403, 429, 500, 502, 503) or intento == 2 \
-                    or (espera and espera.isdigit() and int(espera) > 60):
+    # La sesión de Policía no es segura entre hebras: se serializa.
+    cerrojo = _LOCK_POLICIA if es_policia else _semaforo_dominio(netloc)
+    with cerrojo:
+        for intento in range(3):
+            try:
+                return _descargar_una_vez(req, abrir, url)
+            except _PlazoAgotado:
                 raise
-            time.sleep(3 * (intento + 1))
-        except (TimeoutError, ConnectionError, OSError,
-                urllib.error.URLError):
-            if intento == 2:
-                raise
-            time.sleep(3 * (intento + 1))
+            except urllib.error.HTTPError as e:
+                espera = e.headers.get("Retry-After") if e.headers else None
+                if e.code not in (403, 429, 500, 502, 503) or intento == 2 \
+                        or (espera and espera.isdigit()
+                            and int(espera) > 60):
+                    raise
+                _dormir(3 * (intento + 1))
+            except (TimeoutError, ConnectionError, OSError,
+                    urllib.error.URLError):
+                if intento == 2:
+                    raise
+                _dormir(3 * (intento + 1))
+
+
+def _dormir(segundos):
+    restante = _comprobar_plazo()
+    if restante is not None:
+        if restante <= segundos:
+            raise _PlazoAgotado("timeout de fuente "
+                                f"({LIMITE_FUENTE} s) en reintentos")
+        segundos = min(segundos, restante)
+    time.sleep(segundos)
 
 
 def _descargar_una_vez(req, abrir, url):
+    restante = _comprobar_plazo()
     limite = time.monotonic() + 30
-    with abrir(req, timeout=TIMEOUT) as r:
+    if restante is not None:
+        limite = min(limite, time.monotonic() + restante)
+    timeout_socket = TIMEOUT if restante is None else max(
+        1, min(TIMEOUT, restante))
+    with abrir(req, timeout=timeout_socket) as r:
         trozos, total = [], 0
         while total < 2_000_000:
             if time.monotonic() > limite:
+                if _restante() is not None and _restante() <= 0:
+                    raise _PlazoAgotado("timeout de fuente "
+                                        f"({LIMITE_FUENTE} s): {url}")
                 raise TimeoutError(f"descarga demasiado lenta: {url}")
             trozo = r.read(65536)
             if not trozo:
@@ -220,9 +324,7 @@ def _descargar_una_vez(req, abrir, url):
                 or re.search(rb'charset=["\']?([\w-]+)', datos[:2000])
             charset = m.group(1).decode("ascii", "ignore") if m else "utf-8"
         url_final = r.geturl()
-    resultado = (datos.decode(charset, errors="replace"), tipo, url_final)
-    _CACHE_DESCARGAS[url] = resultado
-    return resultado
+    return (datos.decode(charset, errors="replace"), tipo, url_final)
 
 
 class ExtractorEnlaces(HTMLParser):
@@ -401,6 +503,7 @@ def leer_api_wp(url_api):
 
 _SESION_POLICIA = None
 _CACHE_POLICIA = None
+_LOCK_POLICIA = threading.RLock()
 
 
 def sesion_policia():
@@ -411,6 +514,14 @@ def sesion_policia():
     global _SESION_POLICIA
     if _SESION_POLICIA is not None:
         return _SESION_POLICIA
+    with _LOCK_POLICIA:
+        if _SESION_POLICIA is not None:
+            return _SESION_POLICIA
+        return _crear_sesion_policia()
+
+
+def _crear_sesion_policia():
+    global _SESION_POLICIA
     cj = http.cookiejar.CookieJar()
     opener = urllib.request.build_opener(
         urllib.request.HTTPCookieProcessor(cj))
@@ -425,13 +536,13 @@ def sesion_policia():
     for intento in range(4):
         try:
             with opener.open("https://www.policia.es/_es/cookies.php",
-                             timeout=TIMEOUT) as r:
+                             timeout=_timeout_policia()) as r:
                 pagina = r.read().decode("utf-8", "ignore")
             break
         except Exception:
             if intento == 3:
                 raise
-            time.sleep(2)
+            _dormir(2)
     m = re.search(r'name="csrf-token" content="([^"]+)"', pagina)
     if m:
         datos = urllib.parse.urlencode(
@@ -439,9 +550,14 @@ def sesion_policia():
         req = urllib.request.Request(
             "https://www.policia.es/cookies_set.php", data=datos,
             headers={"X-CSRF-Token": m.group(1)})
-        opener.open(req, timeout=TIMEOUT).read()
+        opener.open(req, timeout=_timeout_policia()).read()
     _SESION_POLICIA = opener
     return opener
+
+
+def _timeout_policia():
+    restante = _comprobar_plazo()
+    return TIMEOUT if restante is None else max(1, min(TIMEOUT, restante))
 
 
 def leer_policia():
@@ -452,6 +568,16 @@ def leer_policia():
     global _CACHE_POLICIA
     if _CACHE_POLICIA is not None:
         return _CACHE_POLICIA
+    # Una sola hebra pagina la sala de prensa; las demás localidades
+    # esperan y reutilizan la caché (sesión no segura entre hebras).
+    with _LOCK_POLICIA:
+        if _CACHE_POLICIA is not None:
+            return _CACHE_POLICIA
+        return _leer_policia_sin_cache()
+
+
+def _leer_policia_sin_cache():
+    global _CACHE_POLICIA
     opener = sesion_policia()
     items, desde, hasta = [], "", ""
     limite = date.today() - timedelta(days=7)
@@ -465,14 +591,14 @@ def leer_policia():
         respuesta = {}
         for intento in range(4):
             try:
-                with opener.open(req, timeout=TIMEOUT) as r:
+                with opener.open(req, timeout=_timeout_policia()) as r:
                     respuesta = json.loads(
                         r.read().decode("utf-8", "ignore"))
                 break
             except Exception:
                 if intento == 3:
                     raise
-                time.sleep(2)
+                _dormir(2)
         contenido = respuesta.get("contenido") or ""
         tarjetas = re.findall(
             r'href="\./comunicacion_prensa_detalle\.php\?ID=(\d+)"'
@@ -825,8 +951,11 @@ def aplicar_filtros(items, fuente):
             pendientes.append(item)
     claves = [normalizar_texto(t) for t in filtro_cuerpo]
     for url, titulo, fecha_pub, descripcion in pendientes[:40]:
+        _comprobar_plazo()
         try:
             cuerpo, _, _ = descargar(url)
+        except _PlazoAgotado:
+            raise
         except Exception:
             continue
         # Fuera menús/pie: el megamenú de las delegaciones nombra
@@ -1031,6 +1160,30 @@ def procesar_fuente(fuente):
     if avisos:
         metodo += " (tras fallar " + "; ".join(avisos) + ")"
     return items[:40], metodo, ""
+
+
+def procesar_fuente_con_plazo(fuente):
+    """procesar_fuente con plazo duro: si se agota, ERROR timeout en
+    el informe y la pasada sigue con el resto de fuentes."""
+    _LOCAL.plazo = time.monotonic() + LIMITE_FUENTE
+    try:
+        return procesar_fuente(fuente)
+    except _PlazoAgotado as e:
+        return [], "error", f"timeout {e}"
+    except Exception as e:  # red de seguridad: una fuente no tumba todo
+        return [], "error", f"{type(e).__name__}: {e}"
+    finally:
+        _LOCAL.plazo = None
+
+
+def _extraer_fecha_con_plazo(url):
+    _LOCAL.plazo = time.monotonic() + 30
+    try:
+        return extraer_fecha_articulo(url)
+    except Exception:
+        return ""
+    finally:
+        _LOCAL.plazo = None
 
 
 def preparar_bd(con):
@@ -1275,8 +1428,22 @@ def main():
               ""]
     total_nuevas = 0
     alertas = []
-    for fuente in fuentes:
-        items, metodo, error = procesar_fuente(fuente)
+    # Fuentes en paralelo; inserción e informe después, en el orden
+    # de la configuración, para que el resultado sea determinista.
+    with ThreadPoolExecutor(max_workers=HILOS) as pool:
+        resultados = list(pool.map(procesar_fuente_con_plazo, fuentes))
+        # Fechas de artículos nuevos sin fecha, también en paralelo
+        # (antes era un cuello de botella en serie tras las fuentes).
+        sin_fecha = {url for fuente, (items, _m, _e)
+                     in zip(fuentes, resultados)
+                     for url, _t, fecha_pub, _d in items
+                     if not fecha_pub and (normalizar_url(url),
+                                           fuente["localidad"])
+                     not in conocidas}
+        fechas_extraidas = dict(zip(
+            sin_fecha,
+            pool.map(_extraer_fecha_con_plazo, sin_fecha)))
+    for fuente, (items, metodo, error) in zip(fuentes, resultados):
         nuevas = 0
         for url, titulo, fecha_pub, _descripcion in items:
             clave_url = normalizar_url(url)
@@ -1286,7 +1453,7 @@ def main():
             conocidas.add(clave)
             nuevas += 1
             if not fecha_pub:
-                fecha_pub = extraer_fecha_articulo(url)
+                fecha_pub = fechas_extraidas.get(url, "")
             # Sin fecha real de publicación no se guarda: no se puede
             # acreditar que tenga menos de 7 días, y fechar por
             # descubrimiento resucitaría material viejo purgado.
@@ -1424,27 +1591,12 @@ def generar_panel(con, ahora):
         _vistos[k] = len(_unicas)
         _unicas.append(f)
     filas = _unicas
-    # Panel de redacción: parte de hoy y última hora, localidades
-    # mudas hoy y agrupación por localidad (nueva primero dentro).
+    # Agrupación por localidad (nueva primero dentro). Sin
+    # cabecera-parte ni contador (Jorge, 2027-01-01); la línea de
+    # localidades mudas va al final del listado, no en la cabecera.
     _ahora_dt = momento(ahora) or datetime.now()
-    _de_hoy = [f for f in filas if momento(f[8]).date() == _hoy]
-    _ultima_hora = [f for f in filas if momento(f[6])
-                    and _ahora_dt - timedelta(hours=1)
-                    <= momento(f[6]).replace(tzinfo=None) <= _ahora_dt]
-    def _por_genero(lista):
-        return " · ".join(
-            f"{g} {sum(1 for f in lista if f[2] == g)}"
-            for g in GENEROS if any(f[2] == g for f in lista)) or "ninguna"
-    _con_hoy = {f[0] for f in _de_hoy}
-    _mudas = [loc for locs in
-              (["La Laguna", "Arona", "Telde", "Puerto del Rosario",
-                "Arrecife", "La Palma", "El Hierro", "La Gomera"],
-               ["Castellón", "Benicàssim", "Burriana", "Vila-real",
-                "Oropesa del Mar", "Vinaròs", "Peñíscola"],
-               ["Torrejón de Ardoz", "El Escorial", "Pinto", "Valdemoro",
-                "Aranjuez", "Galapagar", "Carabanchel",
-                "Boadilla del Monte"]) for loc in locs
-              if loc not in _con_hoy]
+    _con_hoy = {f[0] for f in filas if momento(f[8]).date() == _hoy}
+    _mudas = [loc for loc in LOCALIDADES_TODAS if loc not in _con_hoy]
     filas.sort(key=lambda f: (f[0], -(momento(f[8]).timestamp())))
     def territorio(isla):
         return isla if isla in ("Castellón", "Madrid") else "Canarias"
@@ -1539,7 +1691,6 @@ letter-spacing:.04em;color:var(--suave);display:block;margin-bottom:.25rem}}
 select,input{{width:100%;padding:.6rem;border:1px solid var(--borde);
 border-radius:9px;background:var(--tarjeta);color:var(--texto);font-size:.98rem}}
 main{{padding:1rem}}
-#contador{{color:var(--suave);margin:.2rem 0 1rem}}
 .rejilla{{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));
 gap:.9rem}}
 .tarjeta{{background:var(--tarjeta);border:1px solid var(--borde);
@@ -1560,13 +1711,11 @@ text-decoration:underline}}
 border-radius:999px;background:var(--tarjeta);color:var(--acento);
 font-size:.85rem;font-weight:600;cursor:pointer}}
 .estado-btn:hover{{border-color:var(--acento)}}
-.parte{{margin-top:.7rem;font-size:.95rem}}
-.parte b{{color:#ffd60a}}
-.mudas{{margin-top:.35rem;font-size:.82rem;color:var(--suave)}}
 .separador{{cursor:pointer;user-select:none;grid-column:1/-1;margin:.9rem 0 0;font-family:'Source Serif 4',serif;
 font-size:1.25rem;color:#ffd60a;border-bottom:1px solid var(--borde);
 padding-bottom:.3rem}}
 .separador span{{font-family:Archivo,sans-serif;font-size:.8rem;color:var(--suave)}}
+.mudas{{margin-top:1rem;font-size:.82rem;color:var(--suave)}}
 .nueva{{font-size:.72rem;font-weight:800;color:#0b1e3a;background:#ffd60a;
 padding:.18rem .5rem;border-radius:999px}}
 #marcar-visibles{{width:100%;padding:.6rem;border:1px solid var(--borde);
@@ -1576,9 +1725,6 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <header><div class="interior">
 <h1><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M22 3L8 23h9l-3 14 16-21h-10z" fill="#ffd60a"/></svg><span>Primiz<span class="ia">IA</span></span></h1>
 <p>{len(filas)} novedades · Actualizado {formatear_fecha(ahora)}</p>
-<p class="parte"><b>Hoy:</b> {len(_de_hoy)} ({_por_genero(_de_hoy)}) ·
-<b>Última hora:</b> {len(_ultima_hora)} ({_por_genero(_ultima_hora)})</p>
-<p class="mudas">Sin novedades hoy: {html.escape(', '.join(_mudas)) if _mudas else 'ninguna, todas han publicado'}</p>
 </div></header>
 <section class="filtros"><div class="interior">
 <div><label for="f-territorio">Territorio</label>
@@ -1600,9 +1746,9 @@ font-size:.98rem;font-weight:600;cursor:pointer}}
 <button type="button" id="marcar-visibles">Marcar visibles como vistos</button></div>
 </div></section>
 <main>
-<p id="contador"></p>
 <div class="rejilla">{''.join(tarjetas)}</div>
 <p id="vacio">No hay novedades con esos filtros.</p>
+<p class="mudas">Sin novedades hoy: {html.escape(', '.join(_mudas)) if _mudas else 'ninguna, todas han publicado'}</p>
 </main>
 <script>
 // Estado visto/no visto: se guarda en este navegador (localStorage),
@@ -1629,7 +1775,6 @@ const ter=document.getElementById('f-territorio'),
 loc=document.getElementById('f-localidad'),
 cat=document.getElementById('f-categoria'),
 estado=document.getElementById('f-estado'),
-contador=document.getElementById('contador'),
 vacio=document.getElementById('vacio'),
 tarjetas=[...document.querySelectorAll('.tarjeta')];
 function guardarVistos(){{
@@ -1662,7 +1807,6 @@ function filtrar(){{
     const desplegada=ok&&abiertas.has(t.dataset.localidad);
     t.style.display=desplegada?'':'none'; if(desplegada)visibles++;
   }});
-  const noVistos=tarjetas.filter(t=>!vistos.has(t.dataset.url)).length;
   const visiblesTarjetas=tarjetas.filter(t=>t.style.display!=='none');
   document.getElementById('marcar-visibles').textContent=
     visiblesTarjetas.length
@@ -1682,9 +1826,9 @@ function filtrar(){{
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value))?'':'none';
   }});
-  contador.textContent=visibles+' de '+tarjetas.length+' novedades · '
-    +noVistos+' sin ver';
-  vacio.style.display=visibles?'none':'block';
+  const hayContenido=[...document.querySelectorAll('.separador')]
+    .some(s=>s.style.display!=='none');
+  vacio.style.display=hayContenido?'none':'block';
 }}
 const LOCALIDADES={json.dumps(localidades_por_territorio, ensure_ascii=False)};
 function rehacerLocalidades(){{
