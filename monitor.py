@@ -880,6 +880,11 @@ def main():
             _fecha = fecha_como_date(fecha_pub)
             if not _fecha or _fecha.isoformat() < _limite:
                 continue
+            # Fecha futura = fecha del evento, no de publicación
+            # (cabalgata, carnaval): se publicó cuando la vemos por
+            # primera vez, así que entra con fecha de hoy (Jorge).
+            if _fecha > date.today():
+                _fecha = date.today()
             fecha_pub = _fecha.isoformat()
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
