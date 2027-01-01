@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T20:26:09+00:00
+# Informe de ejecución — 2027-01-01T22:24:29+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -141,12 +141,12 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 22 nuevas — RSS (https://ingenio.es/feed/)
 - **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — RSS (https://www.santaluciagc.com/feed/)
 - **Ayuntamiento de Antigua — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://ayto-antigua.es/feed/)
-- **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 10 encontradas, 10 nuevas — RSS (https://teguise.es/feed/)
 - **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 20 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://vilafames.org/feed/)
-- **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 7 nuevas — RSS (https://nules.es/es/feed/)
+- **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 9 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 5 nuevas — RSS (https://nueva.betxi.es/feed/)
 - **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.artana.es/feed/)
@@ -163,7 +163,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 6 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
+- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 29 encontradas, 26 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1328**
-Histórico total en base de datos: 1677 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1331**
+Histórico total en base de datos: 1680 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
