@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T19:33:57+00:00
+# Informe de ejecución — 2027-01-01T20:26:09+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -20,7 +20,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 3 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
+- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://cbcanarias.net/feed/)
 - **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 3 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 6 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
@@ -141,7 +141,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 22 nuevas — RSS (https://ingenio.es/feed/)
 - **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — RSS (https://www.santaluciagc.com/feed/)
 - **Ayuntamiento de Antigua — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://ayto-antigua.es/feed/)
-- **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 10 encontradas, 10 nuevas — RSS (https://teguise.es/feed/)
+- **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 20 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
@@ -168,7 +168,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Gobierno de Canarias — Incidente 112 (Telde)** (Telde, Gran Canaria): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 4 encontradas, 1 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 4 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Ayuntamiento de Cabanes — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
 - **Ayuntamiento de Torreblanca — Noticias** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
 - **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 19 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1340**
-Histórico total en base de datos: 1687 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1328**
+Histórico total en base de datos: 1677 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
