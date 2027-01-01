@@ -18,6 +18,7 @@ marcan como nuevas las URLs que no constaban.
 """
 
 import hashlib
+import os
 import html
 import json
 import re
@@ -221,11 +222,29 @@ def dominio_base(netloc):
 def normalizar_url(url):
     p = urllib.parse.urlsplit(url)
     query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query)
-             if not k.startswith("utm_") and k not in ("fbclid", "gclid")]
+             if not k.startswith("utm_")
+             and k not in ("fbclid", "gclid", "mid")]
     ruta = p.path.rstrip("/") or "/"
+    if ruta.startswith("/index.php/"):
+        ruta = ruta[len("/index.php"):]
+    host = p.netloc.lower()
+    if host.startswith("www."):
+        host = host[4:]
     return urllib.parse.urlunsplit(
-        (p.scheme.lower(), p.netloc.lower(), ruta,
-         urllib.parse.urlencode(query), ""))
+        ("https", host, ruta, urllib.parse.urlencode(query), ""))
+
+
+PRIORIDAD_GENERO = {"Sucesos": 4, "Deportes": 3, "Ocio": 2,
+                    "Política": 1, "Actualidad": 0}
+
+
+def clave_titulo(titulo):
+    """Titular normalizado para detectar el mismo hecho entrando por
+    dos fuentes con URLs distintas (general y filtrada, www/sin www,
+    index.php, mid=...)."""
+    t = unicodedata.normalize("NFKD", (titulo or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return re.sub(r"[^a-z0-9]+", " ", t).strip()
 
 
 def parece_noticia(url, texto, url_fuente, patron=None):
@@ -405,6 +424,65 @@ def subcategoria_sucesos(titulo):
     if RE_SUCESOS_GENERICO.search(t):
         return "afecciones"
     return ""
+
+# Alertas de la propia PrimizIA (Jorge, 2027-01-01): solo Sucesos
+# FUERTES, hecho consumado o emergencia seria. Nada de planes,
+# balances, campañas ni tráfico menor.
+LEXICON_ALERTA = [
+    r"incendio", r"incendi", r"detenido", r"detenida", r"detingut",
+    r"detinguda", r"accidente grave", r"accident greu", r"fallecid\w*",
+    r"mort\w*", r"herido", r"herida", r"ferit", r"ferida",
+    r"rescate", r"rescat", r"evacuad\w*", r"evacuacion", r"evacuacio",
+    r"desalojo", r"desallotj\w*", r"robo", r"robatori", r"atraco",
+    r"atracament", r"agresion", r"agressio", r"homicidio", r"homicidi",
+    r"asesinat\w*", r"desaparecid\w*", r"desaparegut", r"desapareguda",
+    r"alerta roja", r"alerta naranja", r"alerta maxima",
+    r"inundaci\w*", r"derrumbe", r"esfondrament", r"explosion",
+    r"explosio", r"atropell\w*", r"naufragio", r"encallad\w*",
+]
+RE_ALERTA = _compilar(LEXICON_ALERTA)
+RE_ALERTA_EXCLUIR = _compilar([
+    r"plan", r"balance", r"balanc", r"campana", r"campanya",
+    r"prevencion", r"prevencio", r"simulacro", r"simulacre",
+    r"dispositivo especial", r"operativo especial", r"jornada",
+    r"conferencia", r"charla", r"curso", r"formacion", r"formacio",
+    r"aniversario", r"homenaje", r"homenatge", r"minuto de silencio",
+])
+
+
+def es_suceso_fuerte(titulo):
+    t = normalizar_texto(titulo)
+    return bool(RE_ALERTA.search(t)) and not RE_ALERTA_EXCLUIR.search(t)
+
+
+def alertar_suceso_fuerte(localidad, titulo, url, fuente, fecha):
+    """Crea un issue en el repo (la notificación llega a Jorge por
+    GitHub). Sin GITHUB_TOKEN/GITHUB_REPOSITORY no hace nada.
+    Devuelve (creado: bool, detalle: str)."""
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    repo = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    if not token or not repo:
+        return False, "sin GITHUB_TOKEN/GITHUB_REPOSITORY"
+    datos = json.dumps({
+        "title": f"⚡ PrimizIA · Sucesos en {localidad}: {titulo}"[:250],
+        "body": (f"**{titulo}**\n\n"
+                 f"- Localidad: {localidad}\n"
+                 f"- Fuente: {fuente}\n"
+                 f"- Fecha de publicación: {fecha}\n"
+                 f"- Enlace: {url}\n\n"
+                 "Detectado por PrimizIA en su revisión horaria."),
+    }).encode("utf-8")
+    peticion = urllib.request.Request(
+        f"https://api.github.com/repos/{repo}/issues", data=datos,
+        headers={"Authorization": f"Bearer {token}",
+                 "Accept": "application/vnd.github+json",
+                 "Content-Type": "application/json",
+                 "User-Agent": UA}, method="POST")
+    try:
+        with urllib.request.urlopen(peticion, timeout=20) as r:
+            return True, f"issue creado ({r.status})"
+    except Exception as e:  # la alerta nunca debe tumbar la pasada
+        return False, f"error creando issue: {e}"
 
 
 # Política en sentido estricto (Jorge, 2026-12-31): gobierno, partidos,
@@ -735,7 +813,12 @@ def fecha_como_date(valor):
     try:
         return parsedate_to_datetime(texto).date()
     except (TypeError, ValueError):
-        return None
+        pass
+    m = re.search(r"(\d{1,2})\s+(?:de\s+)?(" + "|".join(MESES) +
+                  r")\s*,?\s*(?:de\s+)?(20\d{2})", texto.lower())
+    if m:
+        return date(int(m.group(3)), MESES[m.group(2)], int(m.group(1)))
+    return None
 
 
 def auditoria_semanal(con, hoy=None):
@@ -779,6 +862,16 @@ def extraer_fecha_articulo(url):
     """Busca la fecha de publicación dentro de la página del artículo:
     metadatos (article:published_time, datePublished), <time datetime>
     o fecha escrita en español/valenciano. Devuelve ISO o ''."""
+    # Fecha en el nombre de fichero (Aena: 261222-tfs-...pdf):
+    # AAMMDD o AAAAMMDD al principio del último segmento.
+    nombre = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
+    m = re.match(r"(20\d{2})(\d{2})(\d{2})[-_]", nombre) or \
+        re.match(r"(\d{2})(\d{2})(\d{2})[-_]", nombre)
+    if m:
+        a, mes, d = m.groups()
+        anio = int(a) if len(a) == 4 else 2000 + int(a)
+        if 1 <= int(mes) <= 12 and 1 <= int(d) <= 31:
+            return "%04d-%02d-%02d" % (anio, int(mes), int(d))
     try:
         texto, _, _ = descargar(url)
     except Exception:
@@ -815,8 +908,18 @@ def extraer_fecha_articulo(url):
                 int(m.group(3)), int(m.group(2)), int(m.group(1))))
     hoy = date.today().isoformat()
     validas = [c for c in candidatas if c <= hoy]
+    # La fecha de hoy en la cabecera (arona.org, adeje.es) no es la de
+    # publicación: si hay otra candidata, hoy se descarta.
+    if len(set(validas)) > 1 and hoy in validas:
+        validas = [c for c in validas if c != hoy]
     if validas:
-        return max(validas)
+        from collections import Counter
+        conteo = Counter(validas)
+        moda = max(conteo.values())
+        return max(c for c, n in conteo.items() if n == moda)
+    futuras = [c for c in candidatas if c > hoy]
+    if futuras:
+        return min(futuras)
     # Fecha en la propia URL: /2026/12/31/ o /2026-12-31-
     m = re.search(r"/(20\d{2})/(\d{1,2})/(\d{1,2})/", url)
     if m:
@@ -852,6 +955,15 @@ def main():
     con.commit()
     conocidas = {(r[0], r[1]) for r in
                  con.execute("SELECT url, localidad FROM novedades")}
+    # Una tarjeta por hecho y localidad: mismo titular = mismo hecho
+    # aunque la URL difiera (general vs filtrada).
+    titulos = {}
+    for _u, _t, _f, _l, _c in con.execute(
+            "SELECT url, titulo, fuente, localidad, categoria "
+            "FROM novedades"):
+        titulos.setdefault((clave_titulo(_t), _l), (_u, _f, _c))
+    fijas = {(x["nombre"], x["localidad"])
+             for x in fuentes if x.get("categoria_fija")}
     fuentes_conocidas = {(r[0], r[1]) for r in con.execute(
         "SELECT DISTINCT fuente, localidad FROM novedades")}
     primera_vez = not conocidas
@@ -862,6 +974,7 @@ def main():
                "Ejecución de seguimiento: solo cuentan las URLs no vistas."),
               ""]
     total_nuevas = 0
+    alertas = []
     for fuente in fuentes:
         items, metodo, error = procesar_fuente(fuente)
         nuevas = 0
@@ -886,13 +999,37 @@ def main():
             if _fecha > date.today():
                 _fecha = date.today()
             fecha_pub = _fecha.isoformat()
+            categoria = (fuente["categoria"]
+                         if fuente.get("categoria_fija")
+                         else categorizar(titulo, fuente["categoria"]))
+            clave_t = (clave_titulo(titulo), fuente["localidad"])
+            previo = titulos.get(clave_t)
+            if previo:
+                # Mismo hecho: gana el género más específico; entre
+                # temáticos, el de la fuente filtrada (categoria_fija).
+                p_nueva = (PRIORIDAD_GENERO.get(categoria, 0)
+                           + (0.5 if fuente.get("categoria_fija") else 0))
+                p_previa = (PRIORIDAD_GENERO.get(previo[2], 0)
+                            + (0.5 if (previo[1], fuente["localidad"])
+                               in fijas else 0))
+                if p_nueva > p_previa:
+                    con.execute(
+                        "UPDATE novedades SET categoria=?, fuente=? "
+                        "WHERE url=? AND localidad=?",
+                        (categoria, fuente["nombre"], previo[0],
+                         fuente["localidad"]))
+                    titulos[clave_t] = (previo[0], fuente["nombre"],
+                                        categoria)
+                continue
+            titulos[clave_t] = (clave_url, fuente["nombre"], categoria)
+            if categoria == "Sucesos" and len(alertas) < 5 \
+                    and es_suceso_fuerte(titulo):
+                alertas.append((fuente["localidad"], titulo, clave_url,
+                                fuente["nombre"], fecha_pub))
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
                 (clave_url, titulo, fuente["nombre"], fuente["localidad"],
-                 fuente["isla"],
-                 fuente["categoria"] if fuente.get("categoria_fija")
-                 else categorizar(titulo, fuente["categoria"]),
-                 fecha_pub, ahora, "nuevo"))
+                 fuente["isla"], categoria, fecha_pub, ahora, "nuevo"))
         total_nuevas += nuevas
         con.execute("INSERT INTO ejecuciones VALUES (?,?,?,?,?,?)",
                     (ahora, fuente["nombre"], metodo, len(items), nuevas,
@@ -908,6 +1045,12 @@ def main():
                    f"{total_nuevas}**",
                f"Histórico total en base de datos: {len(conocidas)} "
                f"novedades (url+localidad)."]
+    if alertas:
+        lineas += ["", "## Alertas de Sucesos fuertes", ""]
+        for _loc, _tit, _url, _fue, _fec in alertas:
+            _ok, _det = alertar_suceso_fuerte(_loc, _tit, _url, _fue,
+                                              _fec)
+            lineas.append(f"- {_loc}: {_tit} — {_det}")
     lineas_auditoria, _huecos = auditoria_semanal(con)
     lineas += lineas_auditoria
     INFORME.write_text("\n".join(lineas) + "\n", encoding="utf-8")
@@ -968,6 +1111,18 @@ def generar_panel(con, ahora):
     filas = [f for f in filas
              if momento(f[8]) and _hoy - timedelta(days=7)
              <= momento(f[8]).date() <= _hoy]
+    _vistos, _unicas = {}, []
+    for f in filas:
+        k = (clave_titulo(f[3]), f[0])
+        if k in _vistos:
+            i = _vistos[k]
+            if (PRIORIDAD_GENERO.get(f[2], 0)
+                    > PRIORIDAD_GENERO.get(_unicas[i][2], 0)):
+                _unicas[i] = f
+            continue
+        _vistos[k] = len(_unicas)
+        _unicas.append(f)
+    filas = _unicas
     def territorio(isla):
         return isla if isla in ("Castellón", "Madrid") else "Canarias"
     localidades = sorted({f[0] for f in filas})
