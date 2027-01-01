@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T03:44:02+00:00
+# Informe de ejecución — 2027-01-01T04:47:28+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -54,7 +54,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Telde Cultura** (Telde, Gran Canaria): 6 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de Fuerteventura — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.cabildofuer.es/cabildo/feed/)
 - **Protección Civil de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 2 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 11 nuevas — enlaces del listado
+- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Breña Alta — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://brenaalta.es/feed/)
 - **Maratón del Meridiano — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://www.maratondelmeridiano.com/feed/)
 - **Ayuntamiento de San Sebastián de La Gomera — Noticias** (La Gomera, La Gomera): 10 encontradas, 0 nuevas — RSS (https://sansebastiangomera.org/feed/)
@@ -185,7 +185,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 0 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 29 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 0 nuevas — RSS (https://lanzarotedeportes.com/feed/)
@@ -199,7 +199,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
 - **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 0 nuevas — RSS (https://ulldecona.cat/feed/)
-- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.moralzarzal.es/feed/)
+- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 503: Service Unavailable; listado HTTPError: HTTP Error 503: Service Unavailable
 - **Ayuntamiento de San Lorenzo de El Escorial — Deportes** (El Escorial, Madrid): 1 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Cultura** (El Escorial, Madrid): 4 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
@@ -341,7 +341,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 11**
+**Total novedades nuevas en esta ejecución: 0**
 Histórico total en base de datos: 1858 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
