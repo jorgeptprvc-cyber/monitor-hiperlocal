@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T15:38:24+00:00
+# Informe de ejecución — 2027-01-01T16:35:41+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -287,9 +287,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Datchball Valdemoro — Noticias** (Valdemoro, Madrid): 10 encontradas, 9 nuevas — RSS (https://datchballvaldemoro.com/feed/)
 - **Policía Nacional — Comunicación** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — Sala de prensa Policía Nacional (AJAX)
@@ -339,8 +339,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 
-**Total novedades nuevas en esta ejecución: 1341**
-Histórico total en base de datos: 1686 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1343**
+Histórico total en base de datos: 1688 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
