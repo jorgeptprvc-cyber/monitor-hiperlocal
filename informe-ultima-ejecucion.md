@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T12:35:54+00:00
+# Informe de ejecución — 2027-01-01T13:47:25+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -10,18 +10,18 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Policía Local de Telde — Noticias del área** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — enlaces del listado
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 8 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
-- **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 7 encontradas, 6 nuevas — enlaces del listado
+- **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
 - **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 9 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
-- **CD Atlético Paso** (La Palma, La Palma): 4 encontradas, 4 nuevas — enlaces del listado
+- **CD Atlético Paso** (La Palma, La Palma): 4 encontradas, 3 nuevas — enlaces del listado
 - **Cabildo de El Hierro — Noticias** (El Hierro, El Hierro): 20 encontradas, 20 nuevas — enlaces del listado
 - **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 3 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
-- **Auditorio Infanta Leonor** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 10 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 6 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
 - **Discover Puerto del Rosario — Agenda** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://discoverpuerto.es/feed/)
@@ -46,7 +46,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de La Gomera — Cultura** (La Gomera, La Gomera): 8 encontradas, 8 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias Lanzarote** (Arrecife, Lanzarote): 4 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Turismo Lanzarote — Corporativa** (Arrecife, Lanzarote): 10 encontradas, 10 nuevas — RSS (https://corporativa.turismolanzarote.com/feed/)
-- **Puertos de Tenerife — Puerto de Los Cristianos** (Arona, Tenerife): 0 encontradas, 0 nuevas — RSS (https://www.puertosdetenerife.org/feed/)
+- **Puertos de Tenerife — Puerto de Los Cristianos** (Arona, Tenerife): 11 encontradas, 11 nuevas — API WordPress (https://www.puertosdetenerife.org/wp-json/wp/v2/posts?search=Cristianos&per_page=20&_fields=date,link,title,excerpt)
 - **Carnaval Internacional de Los Cristianos** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado
 - **CD Marino — Noticias** (Arona, Tenerife): 10 encontradas, 10 nuevas — RSS (https://clubdeportivomarino.es/feed/)
 - **Concejalía de Deportes de Telde** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — RSS (https://deportes.telde.es/?feed=rss2)
@@ -60,23 +60,23 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Vallehermoso — Noticias** (La Gomera, La Gomera): 13 encontradas, 12 nuevas — enlaces del listado
 - **CD Castellón — Actualidad** (Castellón, Castellón): 20 encontradas, 17 nuevas — RSS (/feed/)
 - **Castellón Turismo — Calendario** (Castellón, Castellón): 17 encontradas, 9 nuevas — enlaces del listado
-- **Ajuntament de Benicàssim — Noticias** (Benicàssim, Castellón): 12 encontradas, 10 nuevas — enlaces del listado
+- **Ajuntament de Benicàssim — Noticias** (Benicàssim, Castellón): 12 encontradas, 6 nuevas — enlaces del listado
 - **Ajuntament de Burriana — Deportes** (Burriana, Castellón): 2 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 1 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 6 nuevas — enlaces del listado
-- **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 8 encontradas, 8 nuevas — enlaces del listado
+- **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
 - **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 8 nuevas — RSS (https://peniscolafs.com/feed/)
-- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.ayto-torrejon.es/rss.xml)
-- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 8 nuevas — RSS (https://www.ayto-torrejon.es/rss.xml)
+- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 4 encontradas, 4 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body)
+- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 20 encontradas, 16 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body)
 - **Ayuntamiento de Valdemoro — Seguridad** (Valdemoro, Madrid): 22 encontradas, 22 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 21 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Valdemoro — Noticias** (Valdemoro, Madrid): 40 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Aranjuez — Seguridad y tráfico** (Aranjuez, Madrid): 2 encontradas, 1 nuevas — RSS (https://www.aranjuez.es/feed/)
 - **Ayuntamiento de Aranjuez — Actualidad** (Aranjuez, Madrid): 10 encontradas, 6 nuevas — RSS (https://www.aranjuez.es/feed/)
-- **Ayuntamiento de Galapagar — Seguridad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 410: Gone)
-- **Ayuntamiento de Galapagar — Agenda** (Galapagar, Madrid): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 410: Gone)
-- **Ayuntamiento de Galapagar — Noticias** (Galapagar, Madrid): 8 encontradas, 6 nuevas — enlaces del listado
+- **Ayuntamiento de Galapagar — Seguridad** (Galapagar, Madrid): 16 encontradas, 16 nuevas — API WordPress (https://galapagar.es/wp-json/wp/v2/posts?categories=991&per_page=20)
+- **Ayuntamiento de Galapagar — Agenda** (Galapagar, Madrid): 18 encontradas, 18 nuevas — API WordPress (https://galapagar.es/wp-json/wp/v2/posts?per_page=30)
+- **Ayuntamiento de Galapagar — Noticias** (Galapagar, Madrid): 30 encontradas, 11 nuevas — API WordPress (https://galapagar.es/wp-json/wp/v2/posts?per_page=30)
 - **Ayuntamiento de Boadilla del Monte — Seguridad** (Boadilla del Monte, Madrid): 10 encontradas, 10 nuevas — enlaces del listado
 - **Ayuntamiento de Boadilla del Monte — Deportes** (Boadilla del Monte, Madrid): 10 encontradas, 10 nuevas — enlaces del listado
 - **Ayuntamiento de Boadilla del Monte — Noticias** (Boadilla del Monte, Madrid): 10 encontradas, 10 nuevas — RSS (https://ayuntamientoboadilladelmonte.org/rss.xml)
@@ -93,10 +93,10 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Vila-real, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Oropesa del Mar, Castellón): 2 encontradas, 2 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Peñíscola, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
 - **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
@@ -105,20 +105,20 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 6 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 10 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
-- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
-- **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 14 encontradas, 14 nuevas — enlaces del listado
-- **GVA — Emergencias e Interior** (Castellón, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **GVA — Emergencias e Interior** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **GVA — Emergencias e Interior** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **GVA — Emergencias e Interior** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
-- **GVA — Emergencias e Interior** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 40 encontradas, 40 nuevas — RSS (https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es)
+- **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 20 encontradas, 20 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
+- **GVA — Emergencias e Interior** (Castellón, Castellón): 10 encontradas, 10 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
+- **GVA — Emergencias e Interior** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Burriana, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
+- **GVA — Emergencias e Interior** (Burriana, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Vila-real, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
+- **GVA — Emergencias e Interior** (Vila-real, Castellón): 2 encontradas, 2 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
+- **GVA — Emergencias e Interior** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Consorcio Provincial de Bomberos de Castellón** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
+- **Consorcio Provincial de Bomberos de Castellón** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **AEMET — Avisos meteorológicos** (Castellón, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7712_RSS.xml)
@@ -135,7 +135,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **AEMET — Avisos meteorológicos** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (El Escorial, Madrid): 3 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 3 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
-- **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 15 nuevas — enlaces del listado
+- **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 13 nuevas — enlaces del listado
 - **Ayuntamiento de Tacoronte — Noticias** (La Laguna, Tenerife): 10 encontradas, 3 nuevas — RSS (https://www.tacoronte.es/feed/)
 - **Ayuntamiento de Adeje — Noticias** (Arona, Tenerife): 3 encontradas, 2 nuevas — enlaces del listado
 - **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 22 nuevas — RSS (https://ingenio.es/feed/)
@@ -160,9 +160,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Torrelodones — Deportes** (Galapagar, Madrid): 3 encontradas, 3 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 6 nuevas — RSS (http://torrelodones.es/feed/)
-- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
+- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 2 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 6 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 29 encontradas, 26 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
@@ -230,44 +230,44 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Agencia Tributaria — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (El Escorial, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Pinto, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Delegación del Gobierno en Madrid — Actualidad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Oropesa del Mar, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vinaròs, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Peñíscola, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Madrid — Actualidad** (Torrejón de Ardoz, Madrid): 1 encontradas, 1 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (El Escorial, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Pinto, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
+- **Delegación del Gobierno en Madrid — Actualidad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
 - **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ministerio de Defensa — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
@@ -281,10 +281,10 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Aena — Notas de prensa** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Renfe — Sala de prensa** (Castellón, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Burriana, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Castellón, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Vila-real, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Burriana, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
@@ -339,11 +339,11 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 
-**Total novedades nuevas en esta ejecución: 1217**
-Histórico total en base de datos: 1525 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1373**
+Histórico total en base de datos: 1688 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
-Combinaciones con contenido: 77/115. Huecos: 38.
+Combinaciones con contenido: 80/115. Huecos: 35.
 
-Sin contenido esta semana: La Laguna·Política, Arona·Ocio, Puerto del Rosario·Deportes, Arrecife·Política, El Hierro·Deportes, El Hierro·Política, El Hierro·Ocio, Castellón·Política, Vila-real·Política, Vila-real·Actualidad, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Oropesa del Mar·Ocio, Oropesa del Mar·Actualidad, Vinaròs·Política, Vinaròs·Actualidad, Peñíscola·Política, Peñíscola·Ocio, Torrejón de Ardoz·Sucesos, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, El Escorial·Actualidad, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Pinto·Actualidad, Valdemoro·Sucesos, Valdemoro·Política, Valdemoro·Actualidad, Aranjuez·Política, Aranjuez·Actualidad, Galapagar·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Actualidad, Boadilla del Monte·Deportes.
+Sin contenido esta semana: La Laguna·Política, Puerto del Rosario·Deportes, Arrecife·Política, El Hierro·Deportes, El Hierro·Política, El Hierro·Ocio, Castellón·Política, Vila-real·Política, Vila-real·Actualidad, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Oropesa del Mar·Ocio, Vinaròs·Política, Vinaròs·Actualidad, Peñíscola·Política, Peñíscola·Ocio, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, El Escorial·Actualidad, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Pinto·Actualidad, Valdemoro·Sucesos, Valdemoro·Política, Valdemoro·Actualidad, Aranjuez·Política, Aranjuez·Actualidad, Galapagar·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Actualidad, Boadilla del Monte·Deportes.
