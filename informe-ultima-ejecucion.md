@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T18:25:07+00:00
+# Informe de ejecución — 2027-01-01T19:33:57+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,8 +11,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 8 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 9 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 8 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
 - **CD Atlético Paso** (La Palma, La Palma): 4 encontradas, 3 nuevas — enlaces del listado
@@ -21,12 +21,12 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
-- **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 10 nuevas — enlaces del listado
+- **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 3 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 6 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
 - **Discover Puerto del Rosario — Agenda** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://discoverpuerto.es/feed/)
 - **Ayuntamiento de Arrecife** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 5 nuevas — RSS (https://culturalanzarote.com/feed/)
+- **Cultura Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 4 nuevas — RSS (https://culturalanzarote.com/feed/)
 - **Cabildo de El Hierro — Seguridad y Emergencias** (El Hierro, El Hierro): 4 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Valverde — Noticias** (El Hierro, El Hierro): 10 encontradas, 10 nuevas — RSS (https://2024.aytovalverde.org/feed/)
 - **Ayuntamiento de La Frontera** (El Hierro, El Hierro): 7 encontradas, 4 nuevas — enlaces del listado
@@ -67,8 +67,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
 - **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 8 nuevas — RSS (https://peniscolafs.com/feed/)
-- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 4 encontradas, 4 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body)
-- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 20 encontradas, 16 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body)
+- **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 4 encontradas, 3 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body)
+- **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 20 encontradas, 7 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body)
 - **Ayuntamiento de Valdemoro — Seguridad** (Valdemoro, Madrid): 22 encontradas, 22 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 21 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Valdemoro — Noticias** (Valdemoro, Madrid): 40 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
@@ -93,10 +93,10 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Vila-real, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Oropesa del Mar, Castellón): 2 encontradas, 2 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Peñíscola, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Vila-real, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Oropesa del Mar, Castellón): 2 encontradas, 0 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Vinaròs, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Peñíscola, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
 - **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
@@ -107,15 +107,15 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
 - **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 40 encontradas, 40 nuevas — RSS (https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es)
 - **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 20 encontradas, 20 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
-- **GVA — Emergencias e Interior** (Castellón, Castellón): 10 encontradas, 10 nuevas — enlaces del listado
+- **GVA — Emergencias e Interior** (Castellón, Castellón): 10 encontradas, 6 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
-- **GVA — Emergencias e Interior** (Benicàssim, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **GVA — Emergencias e Interior** (Benicàssim, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Burriana, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Burriana, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Vila-real, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
-- **GVA — Emergencias e Interior** (Vila-real, Castellón): 2 encontradas, 2 nuevas — enlaces del listado
+- **GVA — Emergencias e Interior** (Vila-real, Castellón): 2 encontradas, 1 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
-- **GVA — Emergencias e Interior** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
+- **GVA — Emergencias e Interior** (Oropesa del Mar, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
@@ -160,7 +160,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Torrelodones — Deportes** (Galapagar, Madrid): 3 encontradas, 3 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 6 nuevas — RSS (http://torrelodones.es/feed/)
-- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 2 nuevas — RSS (https://www.hermigua.com/feed/)
+- **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 6 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
@@ -168,13 +168,13 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Gobierno de Canarias — Incidente 112 (Telde)** (Telde, Gran Canaria): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 3 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
+- **Gobierno de Canarias — Incidente 112 (Puerto del Rosario)** (Puerto del Rosario, Fuerteventura): 4 encontradas, 1 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Ayuntamiento de Cabanes — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
 - **Ayuntamiento de Torreblanca — Noticias** (Oropesa del Mar, Castellón): 1 encontradas, 1 nuevas — enlaces del listado
 - **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 19 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
 - **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 2 nuevas — enlaces del listado
 - **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 10 nuevas — RSS (https://ulldecona.cat/feed/)
-- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 3 nuevas — RSS (https://www.moralzarzal.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Deportes** (El Escorial, Madrid): 1 encontradas, 1 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Cultura** (El Escorial, Madrid): 4 encontradas, 4 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Noticias** (El Escorial, Madrid): 10 encontradas, 5 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
@@ -340,12 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1368**
-Histórico total en base de datos: 1683 novedades (url+localidad).
-
-## Alertas de Sucesos fuertes
-
-- Arrecife: INCENDIO DE CONTENEDOR — sin GITHUB_TOKEN/GITHUB_REPOSITORY
+**Total novedades nuevas en esta ejecución: 1340**
+Histórico total en base de datos: 1687 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
