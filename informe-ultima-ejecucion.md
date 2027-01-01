@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T04:47:28+00:00
+# Informe de ejecución — 2027-01-01T05:46:03+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -173,7 +173,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 0 nuevas — RSS (https://nueva.betxi.es/feed/)
 - **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.artana.es/feed/)
-- **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
+- **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.ayto-sanfernando.com/feed/)
 - **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-ciempozuelos.org/index.php/feed/)
 - **Ayuntamiento de San Martín de la Vega — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-smv.es/feed/)
@@ -199,7 +199,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Benicarló — Tauler d'anuncis** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — RSS (https://benicarlo.sedipualba.es/tablondeanuncios/tablon_rss.aspx)
 - **Ayuntamiento de Sant Jordi — Eventos** (Vinaròs, Castellón): 3 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament d'Ulldecona — Notícies** (Vinaròs, Castellón): 10 encontradas, 0 nuevas — RSS (https://ulldecona.cat/feed/)
-- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 503: Service Unavailable; listado HTTPError: HTTP Error 503: Service Unavailable
+- **Ayuntamiento de Moralzarzal — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.moralzarzal.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Deportes** (El Escorial, Madrid): 1 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Cultura** (El Escorial, Madrid): 4 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
 - **Ayuntamiento de San Lorenzo de El Escorial — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.aytosanlorenzo.es/feed/)
