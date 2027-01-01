@@ -155,6 +155,13 @@ function filtrar(){
     &&visiblesTarjetas.every(t=>vistos.has(t.dataset.url))
     ?'Marcar visibles como no vistos':'Marcar visibles como vistos';
   document.querySelectorAll('.separador').forEach(s=>{
+    const n=tarjetas.filter(t=>t.dataset.localidad===s.dataset.localidad
+      &&(!fFecha.value||(t.dataset.fecha&&t.dataset.fecha>=fFecha.value))
+      &&(!ter.value||t.dataset.territorio===ter.value)
+      &&(!loc.value||t.dataset.localidad===loc.value)
+      &&(!cat.value||t.dataset.categoria===cat.value)
+      &&(!estado.value||(estado.value==='visto')===vistos.has(t.dataset.url))).length;
+    s.querySelector('span:last-child').textContent=n;
     s.style.display=tarjetas.some(t=>t.dataset.localidad===s.dataset.localidad
       &&(!fFecha.value||(t.dataset.fecha&&t.dataset.fecha>=fFecha.value))
       &&(!ter.value||t.dataset.territorio===ter.value)
