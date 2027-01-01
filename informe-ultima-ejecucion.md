@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T01:54:42+00:00
+# Informe de ejecución — 2027-01-01T02:41:38+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,7 +11,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 7 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 0 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://www.aridane.org/city/feed/)
@@ -38,7 +38,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Patronato de Deportes de Arona** (Arona, Tenerife): 5 encontradas, 0 nuevas — enlaces del listado
 - **UD Lanzarote — Noticias** (Arrecife, Lanzarote): 3 encontradas, 0 nuevas — RSS (https://udlanzarote.com/feed)
 - **Teatro Circo de Marte — Agenda** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://www.santacruzdelapalma.es/circodemarte/comments/feed/)
-- **Canarias Events — La Palma** (La Palma, La Palma): 40 encontradas, 2 nuevas — RSS (https://canarias.events/es/la-palma/feed.xml)
+- **Canarias Events — La Palma** (La Palma, La Palma): 40 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-palma/feed.xml)
 - **Cabildo de La Palma — Deportes** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://www.cabildodelapalma.es/es/taxonomy/term/30/feed)
 - **Cabildo de El Hierro — Deportes** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://deportes.elhierro.es/feed/)
 - **Cabildo de El Hierro — Cultura** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://www.elhierro.es/es/taxonomy/term/7/feed)
@@ -66,7 +66,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 8 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 0 nuevas — RSS (https://peniscolafs.com/feed/)
 - **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 3 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 40 encontradas, 0 nuevas — enlaces del listado
@@ -90,7 +90,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Benicàssim Turismo — Eventos** (Benicàssim, Castellón): 10 encontradas, 0 nuevas — RSS (https://turismo.benicassim.es/evento/feed/)
 - **SME Burriana — Deportes municipal** (Burriana, Castellón): 2 encontradas, 0 nuevas — RSS (/?format=feed&type=rss)
 - **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
-- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 0 nuevas — enlaces del listado
+- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -109,7 +109,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Club de Atletismo Las Ardillas — Noticias** (El Escorial, Madrid): 10 encontradas, 0 nuevas — RSS (https://atletismoardillas.es/feed/)
 - **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 0 nuevas — enlaces del listado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
-- **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 0 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 0 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.D. Nuevo Boadilla** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 0 nuevas — RSS (https://basketburriana.com/feed/)
@@ -185,7 +185,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 0 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 0 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado HTTPError: HTTP Error 404: Not Found; listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado URLError: <urlopen error timed out>
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 29 encontradas, 0 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 0 nuevas — RSS (https://lanzarotedeportes.com/feed/)
@@ -341,7 +341,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 2**
+**Total novedades nuevas en esta ejecución: 0**
 Histórico total en base de datos: 1847 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
