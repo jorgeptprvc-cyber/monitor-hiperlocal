@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-01T02:41:38+00:00
+# Informe de ejecución — 2027-01-01T03:44:02+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -54,7 +54,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Telde Cultura** (Telde, Gran Canaria): 6 encontradas, 0 nuevas — enlaces del listado
 - **Cabildo de Fuerteventura — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 0 nuevas — RSS (https://www.cabildofuer.es/cabildo/feed/)
 - **Protección Civil de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 2 encontradas, 0 nuevas — enlaces del listado
-- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 0 nuevas — enlaces del listado
+- **Cabildo de La Palma — Noticias** (La Palma, La Palma): 12 encontradas, 11 nuevas — enlaces del listado
 - **Ayuntamiento de Breña Alta — Noticias** (La Palma, La Palma): 10 encontradas, 0 nuevas — RSS (https://brenaalta.es/feed/)
 - **Maratón del Meridiano — Noticias** (El Hierro, El Hierro): 10 encontradas, 0 nuevas — RSS (https://www.maratondelmeridiano.com/feed/)
 - **Ayuntamiento de San Sebastián de La Gomera — Noticias** (La Gomera, La Gomera): 10 encontradas, 0 nuevas — RSS (https://sansebastiangomera.org/feed/)
@@ -66,7 +66,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 8 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
+- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 0 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 0 nuevas — RSS (https://peniscolafs.com/feed/)
 - **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 3 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 40 encontradas, 0 nuevas — enlaces del listado
@@ -90,7 +90,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Benicàssim Turismo — Eventos** (Benicàssim, Castellón): 10 encontradas, 0 nuevas — RSS (https://turismo.benicassim.es/evento/feed/)
 - **SME Burriana — Deportes municipal** (Burriana, Castellón): 2 encontradas, 0 nuevas — RSS (/?format=feed&type=rss)
 - **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
-- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
+- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 0 nuevas — enlaces del listado
 - **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -173,7 +173,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 0 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 0 nuevas — RSS (https://nueva.betxi.es/feed/)
 - **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 0 nuevas — RSS (https://www.artana.es/feed/)
-- **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 0 nuevas — enlaces del listado
+- **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.ayto-sanfernando.com/feed/)
 - **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-ciempozuelos.org/index.php/feed/)
 - **Ayuntamiento de San Martín de la Vega — Noticias** (Pinto, Madrid): 10 encontradas, 0 nuevas — RSS (https://ayto-smv.es/feed/)
@@ -341,8 +341,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 
-**Total novedades nuevas en esta ejecución: 0**
-Histórico total en base de datos: 1847 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 11**
+Histórico total en base de datos: 1858 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-26 a 2027-01-01)
 
