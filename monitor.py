@@ -82,7 +82,8 @@ LEXICON_SUCESOS_FUERTE = [
     r"encallad\w*", r"naufragio", r"peinpal", r"cecopin", r"delito",
     r"delitos", r"delicte", r"delictes", r"robos", r"incendios",
     r"incendis", r"accidentes", r"accidents",
-    r"seguridad ciudadana", r"seguretat ciutadana",
+    r"seguridad ciudadana", r"seguretat ciutadana", r"vandalic\w*",
+    r"dispositivo preventivo", r"acte vandalic",
 ]
 LEXICON_DEPORTES = [
     r"deporte", r"deportes", r"deportiv\w*", r"esport", r"esports",
@@ -105,6 +106,8 @@ LEXICON_DEPORTES = [
     r"cronica j\w*", r"mountain bike", r"btt", r"petanca",
     r"swimvestre", r"pista de hielo", r"partidos", r"carreras",
     r"curses", r"torneos", r"campeonatos", r"ligas", r"lligues",
+    r"campeon del mundo", r"campio del mon", r"moto2", r"motogp",
+    r"dakar", r"motociclismo",
 ]
 LEXICON_SUCESOS_GENERICO = [
     r"seguridad", r"seguretat", r"criminalidad", r"criminalitat",
@@ -129,6 +132,10 @@ LEXICON_OCIO = [
     r"actividades culturales", r"programa de actividades",
     r"excursion", r"juegos", r"jocs", r"belen", r"betlem",
     r"diversion", r"diversio", r"conciertos", r"concerts",
+    r"nochevieja", r"fin de ano", r"campamento real", r"novela",
+    r"poesia", r"microrrelato", r"cuentos", r"contes", r"laser tag",
+    r"puertas abiertas", r"portes obertes", r"encuentro de divinos",
+    r"cienciafest", r"venta.{0,15}entradas", r"guachicampanadas",
 ]
 def _compilar(lexicon):
     return re.compile(r"\b(?:" + "|".join(lexicon) + r")\b")
@@ -699,7 +706,9 @@ LEXICON_POLITICA = [
     r"sessio plenaria", r"aprobacion definitiva", r"aprovacio definitiva",
     r"consejo de gobierno", r"consell de govern", r"parlamento",
     r"parlament", r"congreso de los diputados", r"senado",
-    r"delegado del gobierno", r"delegada del gobierno",
+    r"delegado del gobierno", r"delegada del gobierno", r"psoe",
+    r"enmienda", r"enmiendas", r"ley del suelo", r"tasa de basura",
+    r"remanente", r"ejecucion presupuestaria", r"ataque militar",
     r"subdelegado del gobierno", r"subdelegada del gobierno",
 ]
 RE_POLITICA = _compilar(LEXICON_POLITICA)
@@ -711,6 +720,30 @@ def categorizar(titulo, categoria_fuente):
     género temático (club→Deportes, agenda→Ocio); una fuente
     «Política» genérica (ayuntamiento) ya no tiñe todo de Política."""
     t = normalizar_texto(titulo)
+    # Reglas previas de la auditoría 2027-01-01: el contexto manda
+    # sobre la palabra suelta (ayudas de emergencia no es un suceso,
+    # subvenciones deportivas no es deporte, presupuestos es
+    # Política aunque los apruebe el patronato de Deportes).
+    if re.search(r"(aprueba|aprobacion|pleno|patronato).{0,40}presupuest|"
+                 r"presupuesto general|ejecucion presupuestaria|"
+                 r"subraya los avances|herencia de \w+ es una", t):
+        return "Política"
+    if re.search(r"catastro|reserva presupuestaria", t):
+        return "Actualidad"
+    if re.search(r"ayudas de emergencia|prestaciones para familias|"
+                 r"donacion de sangre|visita navidena|hospitalizad|"
+                 r"decoracion navidena|renueva sus juguetes|"
+                 r"viviendas publicas|discapacidad|lista de espera|"
+                 r"servicios y direcciones|prevenir inundaciones|"
+                 r"reordenacion del trafico|subvenciones deportivas|"
+                 r"instalaciones renovadas|licitacion.*cesped|"
+                 r"tejido empresarial|regala sonrisas|mejor regalo|"
+                 r"cierre de la biblioteca|seguridad, promocion", t):
+        return "Actualidad"
+    if re.search(r"regreso del equipo|entrenamiento a puertas abiertas", t):
+        return "Deportes"
+    if re.search(r"espectaculo de patinaje|patinaje artistico", t):
+        return "Ocio"
     if RE_SUCESOS_FUERTE.search(t):
         return "Sucesos"
     if RE_DEPORTES.search(t):
@@ -1266,9 +1299,10 @@ def main():
             if _fecha > date.today():
                 _fecha = date.today()
             fecha_pub = _fecha.isoformat()
-            categoria = (fuente["categoria"]
-                         if fuente.get("categoria_fija")
-                         else categorizar(titulo, fuente["categoria"]))
+            # categoria_fija ya no ciega (auditoría 2027-01-01: el
+            # feed Incidente 112 metía vivienda y hospitales como
+            # Sucesos): clasifica el titular y la fuente solo rescata.
+            categoria = categorizar(titulo, fuente["categoria"])
             clave_t = (clave_titulo(titulo), fuente["localidad"])
             previo = titulos.get(clave_t)
             if previo:
@@ -1390,6 +1424,28 @@ def generar_panel(con, ahora):
         _vistos[k] = len(_unicas)
         _unicas.append(f)
     filas = _unicas
+    # Panel de redacción: parte de hoy y última hora, localidades
+    # mudas hoy y agrupación por localidad (nueva primero dentro).
+    _ahora_dt = momento(ahora) or datetime.now()
+    _de_hoy = [f for f in filas if momento(f[8]).date() == _hoy]
+    _ultima_hora = [f for f in filas if momento(f[6])
+                    and _ahora_dt - timedelta(hours=1)
+                    <= momento(f[6]).replace(tzinfo=None) <= _ahora_dt]
+    def _por_genero(lista):
+        return " · ".join(
+            f"{g} {sum(1 for f in lista if f[2] == g)}"
+            for g in GENEROS if any(f[2] == g for f in lista)) or "ninguna"
+    _con_hoy = {f[0] for f in _de_hoy}
+    _mudas = [loc for locs in
+              (["La Laguna", "Arona", "Telde", "Puerto del Rosario",
+                "Arrecife", "La Palma", "El Hierro", "La Gomera"],
+               ["Castellón", "Benicàssim", "Burriana", "Vila-real",
+                "Oropesa del Mar", "Vinaròs", "Peñíscola"],
+               ["Torrejón de Ardoz", "El Escorial", "Pinto", "Valdemoro",
+                "Aranjuez", "Galapagar", "Carabanchel",
+                "Boadilla del Monte"]) for loc in locs
+              if loc not in _con_hoy]
+    filas.sort(key=lambda f: (f[0], -(momento(f[8]).timestamp())))
     def territorio(isla):
         return isla if isla in ("Castellón", "Madrid") else "Canarias"
     localidades = sorted({f[0] for f in filas})
@@ -1417,7 +1473,14 @@ def generar_panel(con, ahora):
         return "".join(f'<option value="{html.escape(v)}">{html.escape(v)}</option>'
                        for v in valores)
     tarjetas = []
+    _loc_anterior = None
     for localidad, isla, categoria, titulo, url, fuente, vista, estado, pub in filas:
+        if localidad != _loc_anterior:
+            _loc_anterior = localidad
+            _n_loc = sum(1 for f in filas if f[0] == localidad)
+            tarjetas.append(
+                f'<h3 class="separador" data-localidad="{html.escape(localidad)}">'
+                f'{html.escape(localidad)} <span>{_n_loc}</span></h3>')
         color = colores.get(categoria, "#475569")
         # El filtro «Desde» manda sobre la fecha de publicación: en «Hoy»
         # solo entra lo publicado hoy. Sin fecha de publicación, la
@@ -1426,6 +1489,10 @@ def generar_panel(con, ahora):
         fecha_filtro = momento_pub.strftime("%Y-%m-%d") if momento_pub else ""
         fecha = formatear_fecha(pub) if momento_pub else formatear_fecha(vista)
         etiqueta_fecha = "Publicada" if momento_pub else "Vista por primera vez"
+        _badge = ('<span class="nueva">⚡ nueva última hora</span>'
+                  if momento(vista) and _ahora_dt - timedelta(hours=1)
+                  <= momento(vista).replace(tzinfo=None) <= _ahora_dt
+                  else '')
         tarjetas.append(
             f'<article class="tarjeta" data-fecha="{fecha_filtro}" '
             f'data-localidad="{html.escape(localidad)}" '
@@ -1436,6 +1503,7 @@ def generar_panel(con, ahora):
             f'data-buscar="{html.escape((localidad+" "+isla+" "+categoria+" "+titulo+" "+fuente).lower())}">'
             f'<div class="fila"><span class="chip" style="background:{color}">'
             f'{html.escape(categoria)}</span>'
+            f'{_badge}'
             f'<span class="lugar">{html.escape(localidad)} · {html.escape(isla)}</span></div>'
             f'<h2><a href="{html.escape(url)}" target="_blank" rel="noopener">'
             f'{html.escape(titulo)}</a></h2>'
@@ -1491,14 +1559,25 @@ text-decoration:underline}}
 border-radius:999px;background:var(--tarjeta);color:var(--acento);
 font-size:.85rem;font-weight:600;cursor:pointer}}
 .estado-btn:hover{{border-color:var(--acento)}}
+.parte{{margin-top:.7rem;font-size:.95rem}}
+.parte b{{color:#ffd60a}}
+.mudas{{margin-top:.35rem;font-size:.82rem;color:var(--suave)}}
+.separador{{grid-column:1/-1;margin:.9rem 0 0;font-family:'Source Serif 4',serif;
+font-size:1.25rem;color:#ffd60a;border-bottom:1px solid var(--borde);
+padding-bottom:.3rem}}
+.separador span{{font-family:Archivo,sans-serif;font-size:.8rem;color:var(--suave)}}
+.nueva{{font-size:.72rem;font-weight:800;color:#0b1e3a;background:#ffd60a;
+padding:.18rem .5rem;border-radius:999px}}
 #marcar-visibles{{width:100%;padding:.6rem;border:1px solid var(--borde);
 border-radius:9px;background:var(--tarjeta);color:#2dd4bf;
 font-size:.98rem;font-weight:600;cursor:pointer}}
 </style></head><body>
 <header><div class="interior">
 <h1><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><path d="M22 3L8 23h9l-3 14 16-21h-10z" fill="#ffd60a"/></svg><span>Primiz<span class="ia">IA</span></span></h1>
-<p>{len(filas)} novedades</p>
-<p>Actualizado {formatear_fecha(ahora)}</p>
+<p>{len(filas)} novedades · Actualizado {formatear_fecha(ahora)}</p>
+<p class="parte"><b>Hoy:</b> {len(_de_hoy)} ({_por_genero(_de_hoy)}) ·
+<b>Última hora:</b> {len(_ultima_hora)} ({_por_genero(_ultima_hora)})</p>
+<p class="mudas">Sin novedades hoy: {html.escape(', '.join(_mudas)) if _mudas else 'ninguna, todas han publicado'}</p>
 </div></header>
 <section class="filtros"><div class="interior">
 <div><label for="f-territorio">Territorio</label>
@@ -1578,6 +1657,10 @@ function filtrar(){{
     visiblesTarjetas.length
     &&visiblesTarjetas.every(t=>vistos.has(t.dataset.url))
     ?'Marcar visibles como no vistos':'Marcar visibles como vistos';
+  document.querySelectorAll('.separador').forEach(s=>{{
+    s.style.display=tarjetas.some(t=>t.dataset.localidad===s.dataset.localidad
+      &&t.style.display!=='none')?'':'none';
+  }});
   contador.textContent=visibles+' de '+tarjetas.length+' novedades · '
     +noVistos+' sin ver';
   vacio.style.display=visibles?'none':'block';
