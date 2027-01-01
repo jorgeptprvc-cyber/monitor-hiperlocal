@@ -37,7 +37,9 @@
   "localidad": "Telde",
   "nombre": "Ayuntamiento de Telde — Hemeroteca de noticias",
   "url": "https://www.telde.es/ayuntamiento/prensa-y-comunicacion/hemeroteca-de-noticias/",
-  "feed_url": "https://www.telde.es/feed/"
+  "feed_url": "https://www.telde.es/feed/",
+  "patron_url": "^https://www\\.telde\\.es/[^/]{30,}/?$",
+  "usar_rss": false
  },
  {
   "categoria": "Sucesos",
@@ -72,9 +74,8 @@
   "localidad": "Puerto del Rosario",
   "nombre": "Policía Local de Puerto del Rosario",
   "url": "https://www.puertodelrosario.org/category/policia-local/",
-  "usar_rss": false,
-  "patron_url": "^https://www\\.puertodelrosario\\.org/[^/]{30,}/?$",
-  "categoria_fija": true
+  "categoria_fija": true,
+  "feed_url": "https://www.puertodelrosario.org/category/policia-local/feed/"
  },
  {
   "categoria": "Política",
@@ -176,7 +177,8 @@
   "isla": "Tenerife",
   "categoria": "Ocio",
   "url": "https://www.arona.org/auditorio",
-  "categoria_fija": true
+  "categoria_fija": true,
+  "patron_url": "/auditorio/Programacion/ctl/Ver"
  },
  {
   "nombre": "Festejos y Ferias de Telde",
@@ -402,10 +404,10 @@
   "isla": "Tenerife",
   "categoria": "Política",
   "url": "https://www.puertosdetenerife.org/",
-  "feed_url": "https://www.puertosdetenerife.org/feed/",
   "filtro_titulo": [
    "cristianos"
-  ]
+  ],
+  "api_url": "https://www.puertosdetenerife.org/wp-json/wp/v2/posts?search=Cristianos&per_page=20&_fields=date,link,title,excerpt"
  },
  {
   "nombre": "Carnaval Internacional de Los Cristianos",
@@ -455,7 +457,7 @@
   "localidad": "La Palma",
   "isla": "La Palma",
   "categoria": "Política",
-  "url": "https://www.cabildodelapalma.es/es/noticias"
+  "url": "https://cabildodelapalma.es/es/noticias"
  },
  {
   "nombre": "Ayuntamiento de Breña Alta — Noticias",
@@ -577,7 +579,9 @@
   "localidad": "Oropesa del Mar",
   "isla": "Castellón",
   "categoria": "Política",
-  "url": "https://www.oropesadelmar.es/es/noticias-0"
+  "url": "https://www.oropesadelmar.es/es/noticias-0",
+  "patron_url": "/es/noticias/.{15,}",
+  "fecha_en_tarjeta": true
  },
  {
   "nombre": "Ayuntamiento de Vinaròs — Noticias",
@@ -600,7 +604,6 @@
   "categoria": "Sucesos",
   "url": "https://www.ayto-torrejon.es/",
   "categoria_fija": true,
-  "patron_url": "/noticia/",
   "filtro_titulo": [
    "seguridad",
    "seguretat",
@@ -627,8 +630,7 @@
    "accidente",
    "incendio"
   ],
-  "usar_rss": false,
-  "feed_url": "https://www.ayto-torrejon.es/rss.xml"
+  "drupal_url": "https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body"
  },
  {
   "nombre": "Ayuntamiento de Torrejón de Ardoz — Noticias",
@@ -636,9 +638,7 @@
   "isla": "Madrid",
   "categoria": "Política",
   "url": "https://www.ayto-torrejon.es/",
-  "patron_url": "/noticia/",
-  "usar_rss": false,
-  "feed_url": "https://www.ayto-torrejon.es/rss.xml"
+  "drupal_url": "https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body"
  },
  {
   "nombre": "Ayuntamiento de Valdemoro — Seguridad",
@@ -777,8 +777,6 @@
   "categoria": "Sucesos",
   "url": "https://galapagar.es/",
   "categoria_fija": true,
-  "feed_url": "https://galapagar.es/feed/",
-  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
   "filtro_titulo": [
    "seguridad",
    "seguretat",
@@ -805,7 +803,7 @@
    "accidente",
    "incendio"
   ],
-  "usar_rss": false
+  "api_url": "https://galapagar.es/wp-json/wp/v2/posts?categories=991&per_page=20"
  },
  {
   "nombre": "Ayuntamiento de Galapagar — Agenda",
@@ -814,8 +812,6 @@
   "categoria": "Ocio",
   "url": "https://galapagar.es/",
   "categoria_fija": true,
-  "feed_url": "https://galapagar.es/feed/",
-  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
   "filtro_titulo": [
    "cultura",
    "cultural",
@@ -845,7 +841,7 @@
    "fira",
    "agenda"
   ],
-  "usar_rss": false
+  "api_url": "https://galapagar.es/wp-json/wp/v2/posts?per_page=30"
  },
  {
   "nombre": "Ayuntamiento de Galapagar — Noticias",
@@ -853,8 +849,7 @@
   "isla": "Madrid",
   "categoria": "Política",
   "url": "https://galapagar.es/",
-  "patron_url": "galapagar\\.es/[a-z0-9-]{15,}/?$",
-  "usar_rss": false
+  "api_url": "https://galapagar.es/wp-json/wp/v2/posts?per_page=30"
  },
  {
   "nombre": "Ayuntamiento de Boadilla del Monte — Seguridad",
@@ -1009,6 +1004,10 @@
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
    "benic"
+  ],
+  "filtro_cuerpo": [
+   "benicassim",
+   "benicasim"
   ]
  },
  {
@@ -1020,6 +1019,10 @@
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
    "burriana"
+  ],
+  "filtro_cuerpo": [
+   "burriana",
+   "borriana"
   ]
  },
  {
@@ -1030,6 +1033,10 @@
   "url": "https://www.dipcas.es/es/posts/public/index?list=1",
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
+   "vila-real",
+   "villarreal"
+  ],
+  "filtro_cuerpo": [
    "vila-real",
    "villarreal"
   ]
@@ -1043,6 +1050,10 @@
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
    "oropesa"
+  ],
+  "filtro_cuerpo": [
+   "oropesa",
+   "orpesa"
   ]
  },
  {
@@ -1054,6 +1065,9 @@
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
    "vinar"
+  ],
+  "filtro_cuerpo": [
+   "vinaros"
   ]
  },
  {
@@ -1065,6 +1079,9 @@
   "patron_url": "/es/actualidad/.{15,}",
   "filtro_titulo": [
    "peníscola",
+   "peniscola"
+  ],
+  "filtro_cuerpo": [
    "peniscola"
   ]
  },
@@ -1145,7 +1162,8 @@
   "isla": "Castellón",
   "categoria": "Política",
   "url": "https://www.vila-real.es/portal/p_20_contenedor1.jsp?seccion=s_lnot_d10_v3.jsp&codbusqueda=489&codResi=1&codMenuPN=600&codMenuSN=756&codMenu=863",
-  "patron_url": "contenido=\\d+"
+  "patron_url": "contenido=\\d+",
+  "feed_url": "https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es"
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1158,7 +1176,13 @@
    "castelló",
    "plana alta"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "castellón",
+   "castelló",
+   "plana alta"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1172,7 +1196,12 @@
    "plana alta"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "castellón",
+   "castelló",
+   "plana alta"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1185,7 +1214,13 @@
    "benicasim",
    "plana alta"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "benicàssim",
+   "benicasim",
+   "plana alta"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1199,7 +1234,12 @@
    "plana alta"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "benicàssim",
+   "benicasim",
+   "plana alta"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1211,7 +1251,12 @@
    "burriana",
    "plana baixa"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "burriana",
+   "plana baixa"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1224,7 +1269,11 @@
    "plana baixa"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "burriana",
+   "plana baixa"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1237,7 +1286,13 @@
    "villarreal",
    "plana baixa"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1251,7 +1306,12 @@
    "plana baixa"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "vila-real",
+   "villarreal",
+   "plana baixa"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1263,7 +1323,12 @@
    "oropesa",
    "plana alta"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "oropesa",
+   "plana alta"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1276,7 +1341,11 @@
    "plana alta"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "oropesa",
+   "plana alta"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1289,7 +1358,13 @@
    "vinaros",
    "baix maestrat"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "vinaròs",
+   "vinaros",
+   "baix maestrat"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1303,7 +1378,12 @@
    "baix maestrat"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "vinaròs",
+   "vinaros",
+   "baix maestrat"
+  ]
  },
  {
   "nombre": "Consorcio Provincial de Bomberos de Castellón",
@@ -1316,7 +1396,13 @@
    "peníscola",
    "baix maestrat"
   ],
-  "categoria_fija": true
+  "categoria_fija": true,
+  "api_url": "https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt",
+  "filtro_cuerpo": [
+   "peñíscola",
+   "peníscola",
+   "baix maestrat"
+  ]
  },
  {
   "nombre": "GVA — Emergencias e Interior",
@@ -1330,7 +1416,12 @@
    "baix maestrat"
   ],
   "categoria_fija": true,
-  "patron_url": "/detalle\\?id=\\d+"
+  "patron_url": "/detalle\\?id=\\d+",
+  "filtro_cuerpo": [
+   "peñíscola",
+   "peníscola",
+   "baix maestrat"
+  ]
  },
  {
   "nombre": "AEMET — Avisos meteorológicos",
@@ -1575,8 +1666,9 @@
   "localidad": "La Palma",
   "isla": "La Palma",
   "categoria": "Política",
-  "url": "https://villademazo.com/",
-  "localidad_detalle": "Villa de Mazo"
+  "url": "https://www.villademazo.com/",
+  "localidad_detalle": "Villa de Mazo",
+  "feed_url": "https://villademazo.com/feed/"
  },
  {
   "nombre": "Ayuntamiento de Almassora — Noticias",
@@ -1616,7 +1708,8 @@
   "isla": "Castellón",
   "categoria": "Política",
   "url": "https://moncofa.com/es/actualidad/",
-  "localidad_detalle": "Moncofa"
+  "localidad_detalle": "Moncofa",
+  "feed_url": "https://moncofa.com/es/feed/"
  },
  {
   "nombre": "Ayuntamiento de Betxí — Noticias",
@@ -1780,7 +1873,6 @@
   "isla": "La Gomera",
   "categoria": "Política",
   "url": "https://www.agulo.org/",
-  "feed_url": "https://www.agulo.org/feed/",
   "localidad_detalle": "Agulo"
  },
  {
@@ -1859,7 +1951,8 @@
   "categoria": "Política",
   "url": "https://www.torreblanca.es/es/noticias",
   "patron_url": "/noticias/.{15,}",
-  "localidad_detalle": "Torreblanca"
+  "localidad_detalle": "Torreblanca",
+  "fecha_en_tarjeta": true
  },
  {
   "nombre": "Ajuntament de Benicarló — Tauler d'anuncis",
@@ -3122,8 +3215,7 @@
    "el rosario"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3136,8 +3228,7 @@
    "la laguna"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3155,8 +3246,7 @@
    "guia de isora"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3168,8 +3258,7 @@
    "arona"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3184,8 +3273,7 @@
    "santa lucia de tirajana"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3198,8 +3286,7 @@
    "telde"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3217,8 +3304,7 @@
    "tuineje"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3230,8 +3316,7 @@
    "puerto del rosario"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3250,8 +3335,7 @@
    "haria"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3263,8 +3347,7 @@
    "arrecife"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3287,8 +3370,7 @@
    "puntallana"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3300,8 +3382,7 @@
    "santa cruz de la palma"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3316,8 +3397,7 @@
    "sabinosa"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3329,8 +3409,7 @@
    "valverde"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3348,8 +3427,7 @@
    "playa de santiago"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Canarias — Actualidad",
@@ -3361,8 +3439,7 @@
    "san sebastian de la gomera"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad",
-  "patron_url": "/delegaciones/canarias/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/canarias/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3377,8 +3454,7 @@
    "plana alta"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3392,8 +3468,7 @@
    "provincia de castellon"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3408,8 +3483,7 @@
    "desert de les palmes"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3424,8 +3498,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3443,8 +3516,7 @@
    "almassora"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3459,8 +3531,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3478,8 +3549,7 @@
    "alqueries"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3494,8 +3564,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3511,8 +3580,7 @@
    "benicassim"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3527,8 +3595,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3544,8 +3611,7 @@
    "ulldecona"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3559,8 +3625,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3575,8 +3640,7 @@
    "santa magdalena de pulpis"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en la Comunitat Valenciana — Actualidad",
@@ -3590,8 +3654,7 @@
    "castello"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad",
-  "patron_url": "/delegaciones/comunidad_valenciana/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/comunidad_valenciana/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3610,8 +3673,7 @@
    "a-2"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3629,8 +3691,7 @@
    "ap-6"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3645,8 +3706,7 @@
    "a-4"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3662,8 +3722,7 @@
    "r-4"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3680,8 +3739,7 @@
    "r-4"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3698,8 +3756,7 @@
    "a-6"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3714,8 +3771,7 @@
    "a-42"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Delegación del Gobierno en Madrid — Actualidad",
@@ -3730,8 +3786,7 @@
    "m-501"
   ],
   "url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad",
-  "patron_url": "/delegaciones/madrid/actualidad/20\\d\\d/",
-  "usar_rss": false
+  "feed_mensual_url": "https://mptmd.gob.es/portal/delegaciones_gobierno/delegaciones/madrid/actualidad/{ano}/{mes_nombre}.feed.xml"
  },
  {
   "nombre": "Ministerio de Defensa — Notas de prensa",

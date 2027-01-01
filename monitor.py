@@ -167,10 +167,32 @@ def descargar(url):
     # Deadline total además del timeout de socket: hay webs que gotean
     # bytes sin cerrar y colgarían la ejecución horaria entera.
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    limite = time.monotonic() + 30
     abrir = (sesion_policia().open
              if urllib.parse.urlsplit(url).netloc.endswith("policia.es")
              else urllib.request.urlopen)
+    # Reintentos ante cortes transitorios y WAF por ráfagas (403/429/
+    # 5xx intermitentes de Benicàssim/Oropesa/Vila-real): sin esto una
+    # pasada horaria pierde fuentes al azar. No es bypass: mismo UA y
+    # misma URL; el bloqueo persistente sigue fallando. 503 con
+    # Retry-After largo (Moralzarzal) no se reintenta en caliente.
+    for intento in range(3):
+        try:
+            return _descargar_una_vez(req, abrir, url)
+        except urllib.error.HTTPError as e:
+            espera = e.headers.get("Retry-After") if e.headers else None
+            if e.code not in (403, 429, 500, 502, 503) or intento == 2 \
+                    or (espera and espera.isdigit() and int(espera) > 60):
+                raise
+            time.sleep(3 * (intento + 1))
+        except (TimeoutError, ConnectionError, OSError,
+                urllib.error.URLError):
+            if intento == 2:
+                raise
+            time.sleep(3 * (intento + 1))
+
+
+def _descargar_una_vez(req, abrir, url):
+    limite = time.monotonic() + 30
     with abrir(req, timeout=TIMEOUT) as r:
         trozos, total = [], 0
         while total < 2_000_000:
@@ -183,7 +205,13 @@ def descargar(url):
             total += len(trozo)
         datos = b"".join(trozos)
         tipo = r.headers.get_content_type()
-        charset = r.headers.get_content_charset() or "utf-8"
+        charset = r.headers.get_content_charset()
+        if not charset:
+            # Sin charset en cabecera: olerlo de la declaración XML o
+            # del meta (RSS de Vila-real iso-8859-1 sin declarar).
+            m = re.search(rb'encoding=["\']([\w-]+)["\']', datos[:200]) \
+                or re.search(rb'charset=["\']?([\w-]+)', datos[:2000])
+            charset = m.group(1).decode("ascii", "ignore") if m else "utf-8"
         url_final = r.geturl()
     resultado = (datos.decode(charset, errors="replace"), tipo, url_final)
     _CACHE_DESCARGAS[url] = resultado
@@ -306,7 +334,8 @@ def leer_rss(url_feed):
     conserva porque hay filtros que solo casan en ella (p. ej. el
     Incidente 112, donde la localidad va en el cuerpo, no en el titular)."""
     texto, _, _ = descargar(url_feed)
-    raiz = ET.fromstring(texto.encode("utf-8", errors="ignore"))
+    raiz = ET.fromstring(texto.lstrip("\ufeff \t\r\n")
+                         .encode("utf-8", errors="ignore"))
     items = []
     for item in raiz.iter("item"):
         titulo = (item.findtext("title") or "").strip()
@@ -485,13 +514,69 @@ def leer_api_aem(url_api):
                 titulo = partes[-1].replace("-", " ").capitalize()
             url = "https://grupo.renfe.com" + ruta.replace(
                 "/content/grupo-renfe", "", 1)
-            items.append((url, titulo, "", ""))
-    # Más recientes primero por año/mes de la ruta
-    def clave(item):
-        p = item[0].rstrip("/").split("/")
-        return (p[-3], p[-2].zfill(2))
-    items.sort(key=clave, reverse=True)
+            # El hit trae created/lastModified (≈ publicación): sin
+            # esto la nota entraba sin fecha y se descartaba.
+            fecha = str(hit.get("created")
+                        or hit.get("lastModified") or "")[:10]
+            items.append((url, titulo, fecha, ""))
+    items.sort(key=lambda i: i[2], reverse=True)
     return items[:60]
+
+
+def leer_api_drupal(url_api):
+    """JSON:API público de Drupal (ayto-torrejon.es): data[].attributes
+    con title/created/path.alias/body. La fecha es la de creación del
+    nodo, que en Torrejón coincide con la de publicación."""
+    texto, _, _ = descargar(url_api)
+    datos = json.loads(texto)
+    base = urllib.parse.urlsplit(url_api)
+    origen = f"{base.scheme}://{base.netloc}"
+    items = []
+    for nodo in datos.get("data", []):
+        a = nodo.get("attributes") or {}
+        titulo = html.unescape(str(a.get("title") or "")).strip()
+        alias = (a.get("path") or {}).get("alias") or ""
+        if not titulo or not alias:
+            continue
+        cuerpo = a.get("body") or {}
+        descripcion = html.unescape(re.sub(
+            r"<[^>]+>", " ",
+            cuerpo.get("summary") or cuerpo.get("value") or ""))
+        items.append((origen + alias, titulo,
+                      (a.get("created") or "")[:10],
+                      re.sub(r"\s+", " ", descripcion).strip()))
+    return items
+
+
+MESES_NOMBRE = ["enero", "febrero", "marzo", "abril", "mayo", "junio",
+                "julio", "agosto", "septiembre", "octubre", "noviembre",
+                "diciembre"]
+
+
+def leer_feed_mensual(plantilla):
+    """Atom mensual de AEM (Delegaciones del Gobierno): la URL lleva
+    {ano}/{mes_nombre}. Mes en curso y anterior (la ventana de 7 días
+    cruza de mes); un mes sin notas aún devuelve 500 y se tolera. El
+    listado HTML solo expone 10 notas y sin fecha: se perdían notas
+    locales y la fecha extraída era falsa (megamenú)."""
+    hoy = date.today()
+    items, vistos = [], set()
+    for delta in (0, 1):
+        mes, ano = hoy.month - delta, hoy.year
+        if mes < 1:
+            mes, ano = mes + 12, ano - 1
+        url = plantilla.format(ano=ano, mes_nombre=MESES_NOMBRE[mes - 1])
+        try:
+            lote = leer_rss(url)
+        except Exception:
+            continue
+        for item in lote:
+            if item[0] not in vistos:
+                vistos.add(item[0])
+                items.append(item)
+    items.sort(key=lambda i: fecha_como_date(i[2]) or date.min,
+               reverse=True)
+    return items
 
 
 def pasa_filtro(item, filtro):
@@ -753,6 +838,26 @@ def procesar_fuente(fuente):
             avisos.append("API AEM sin items")
         except Exception as e:
             avisos.append(f"API AEM {type(e).__name__}: {e}")
+    # 0a-quater) JSON:API Drupal fijado (Torrejón)
+    if fuente.get("drupal_url"):
+        try:
+            items = leer_api_drupal(fuente["drupal_url"])
+            if items:
+                return (aplicar_filtros(items, fuente),
+                        f"API Drupal ({fuente['drupal_url']})", "")
+            avisos.append("API Drupal sin items")
+        except Exception as e:
+            avisos.append(f"API Drupal {type(e).__name__}: {e}")
+    # 0a-quinquies) Atom mensual AEM (Delegaciones del Gobierno)
+    if fuente.get("feed_mensual_url"):
+        try:
+            items = leer_feed_mensual(fuente["feed_mensual_url"])
+            if items:
+                return (aplicar_filtros(items, fuente),
+                        "Atom mensual (Delegación)", "")
+            avisos.append("Atom mensual sin items")
+        except Exception as e:
+            avisos.append(f"Atom mensual {type(e).__name__}: {e}")
     # 0a) API WordPress fijada en la configuración
     if fuente.get("api_url"):
         try:
@@ -822,6 +927,12 @@ def procesar_fuente(fuente):
             continue
         clave = normalizar_url(url)
         if clave in vistos:
+            # Misma URL como enlace-imagen y con titular real
+            # (Diputación): quedarse con el titular de verdad.
+            if len(texto_enlace.strip()) >= 10:
+                for j, (u2, t2, f2, d2) in enumerate(items):
+                    if normalizar_url(u2) == clave and len(t2) < 40:
+                        items[j] = (u2, texto_enlace.strip(), f2, d2)
             continue
         vistos.add(clave)
         titulo, fecha_tarjeta = texto_enlace, ""
@@ -876,6 +987,11 @@ def procesar_fuente(fuente):
                 titulo = titulo[:repetido].strip(" -|·")
             if len(titulo) > 180:
                 titulo = titulo[:180].rsplit(" ", 1)[0].strip() + "…"
+        titulo = re.sub(r"^(Ir a la noticia|Acceder a la noticia|"
+                        r"Acceder a)\s*:?\s+", "", titulo,
+                        flags=re.I).strip()
+        titulo = re.sub(r"\s*Ver m[aá]s\s*$", "", titulo,
+                        flags=re.I).strip()
         items.append((url, titulo, fecha_tarjeta, ""))
     items = aplicar_filtros(items, fuente)
     metodo = "enlaces del listado"
@@ -998,6 +1114,11 @@ def extraer_fecha_articulo(url):
     # Fecha en el nombre de fichero (Aena: 261222-tfs-...pdf):
     # AAMMDD o AAAAMMDD al principio del último segmento.
     nombre = urllib.parse.urlsplit(url).path.rsplit("/", 1)[-1]
+    m = re.fullmatch(r"(20\d{2})-(\d{2})-(\d{2})(?:\.html)?", nombre)
+    if m and 1 <= int(m.group(2)) <= 12 and 1 <= int(m.group(3)) <= 31:
+        # Delegaciones del Gobierno: .../actualidad/2026/12/2026-12-29
+        # Sin esto se devolvía una fecha falsa del megamenú.
+        return "%s-%s-%s" % m.groups()
     m = re.match(r"(20\d{2})(\d{2})(\d{2})[-_]", nombre) or \
         re.match(r"(\d{2})(\d{2})(\d{2})[-_]", nombre)
     if m:
