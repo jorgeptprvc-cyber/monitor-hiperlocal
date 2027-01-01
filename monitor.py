@@ -844,6 +844,12 @@ def main():
     con = sqlite3.connect(DB)
     preparar_bd(con)
     importar_historico(con)
+    # Jorge (2027-01-01): no se guarda nada de más de 7 días.
+    _limite = (date.today() - timedelta(days=7)).isoformat()
+    con.execute("DELETE FROM novedades WHERE fecha_publicacion IS NULL "
+                "OR fecha_publicacion = '' "
+                "OR substr(fecha_publicacion, 1, 10) < ?", (_limite,))
+    con.commit()
     conocidas = {(r[0], r[1]) for r in
                  con.execute("SELECT url, localidad FROM novedades")}
     fuentes_conocidas = {(r[0], r[1]) for r in con.execute(
@@ -868,16 +874,11 @@ def main():
             nuevas += 1
             if not fecha_pub:
                 fecha_pub = extraer_fecha_articulo(url)
-            if not fecha_pub and not primera_vez and \
-                    (fuente["nombre"], fuente["localidad"]) \
-                    in fuentes_conocidas:
-                # Fuente ya consultada antes: si la URL no constaba en
-                # la revisión anterior, se publicó entre esa revisión y
-                # esta. La fecha de descubrimiento la ubica sin inventar.
-                # En fuentes nuevas NO: su histórico inicial entra sin
-                # fecha (línea base), para no inundar «Hoy» con material
-                # viejo como si fuera de hoy.
-                fecha_pub = ahora[:10]
+            # Sin fecha real de publicación no se guarda: no se puede
+            # acreditar que tenga menos de 7 días, y fechar por
+            # descubrimiento resucitaría material viejo purgado.
+            if not fecha_pub or str(fecha_pub)[:10] < _limite:
+                continue
             con.execute(
                 "INSERT OR IGNORE INTO novedades VALUES (?,?,?,?,?,?,?,?,?)",
                 (clave_url, titulo, fuente["nombre"], fuente["localidad"],
