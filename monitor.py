@@ -1480,7 +1480,8 @@ def generar_panel(con, ahora):
             _n_loc = sum(1 for f in filas if f[0] == localidad)
             tarjetas.append(
                 f'<h3 class="separador" data-localidad="{html.escape(localidad)}">'
-                f'{html.escape(localidad)} <span>{_n_loc}</span></h3>')
+                f'<span class="flecha">▸</span> {html.escape(localidad)} '
+                f'<span>{_n_loc}</span></h3>')
         color = colores.get(categoria, "#475569")
         # El filtro «Desde» manda sobre la fecha de publicación: en «Hoy»
         # solo entra lo publicado hoy. Sin fecha de publicación, la
@@ -1562,7 +1563,7 @@ font-size:.85rem;font-weight:600;cursor:pointer}}
 .parte{{margin-top:.7rem;font-size:.95rem}}
 .parte b{{color:#ffd60a}}
 .mudas{{margin-top:.35rem;font-size:.82rem;color:var(--suave)}}
-.separador{{grid-column:1/-1;margin:.9rem 0 0;font-family:'Source Serif 4',serif;
+.separador{{cursor:pointer;user-select:none;grid-column:1/-1;margin:.9rem 0 0;font-family:'Source Serif 4',serif;
 font-size:1.25rem;color:#ffd60a;border-bottom:1px solid var(--borde);
 padding-bottom:.3rem}}
 .separador span{{font-family:Archivo,sans-serif;font-size:.8rem;color:var(--suave)}}
@@ -1640,6 +1641,15 @@ function pintar(t){{
   t.querySelector('.estado-btn').textContent=
     visto?'Visto · marcar no visto':'Marcar visto';
 }}
+const abiertas=new Set();
+document.querySelectorAll('.separador').forEach(s=>{{
+  s.addEventListener('click',()=>{{
+    const l=s.dataset.localidad;
+    if(abiertas.has(l)) abiertas.delete(l); else abiertas.add(l);
+    s.querySelector('.flecha').textContent=abiertas.has(l)?'▾':'▸';
+    filtrar();
+  }});
+}});
 function filtrar(){{
   let visibles=0;
   tarjetas.forEach(t=>{{
@@ -1649,7 +1659,8 @@ function filtrar(){{
       &&(!loc.value||t.dataset.localidad===loc.value)
       &&(!cat.value||t.dataset.categoria===cat.value)
       &&(!estado.value||(estado.value==='visto')===visto);
-    t.style.display=ok?'':'none'; if(ok)visibles++;
+    const desplegada=ok&&abiertas.has(t.dataset.localidad);
+    t.style.display=desplegada?'':'none'; if(desplegada)visibles++;
   }});
   const noVistos=tarjetas.filter(t=>!vistos.has(t.dataset.url)).length;
   const visiblesTarjetas=tarjetas.filter(t=>t.style.display!=='none');
@@ -1659,7 +1670,10 @@ function filtrar(){{
     ?'Marcar visibles como no vistos':'Marcar visibles como vistos';
   document.querySelectorAll('.separador').forEach(s=>{{
     s.style.display=tarjetas.some(t=>t.dataset.localidad===s.dataset.localidad
-      &&t.style.display!=='none')?'':'none';
+      &&(!fFecha.value||(t.dataset.fecha&&t.dataset.fecha>=fFecha.value))
+      &&(!ter.value||t.dataset.territorio===ter.value)
+      &&(!loc.value||t.dataset.localidad===loc.value)
+      &&(!cat.value||t.dataset.categoria===cat.value))?'':'none';
   }});
   contador.textContent=visibles+' de '+tarjetas.length+' novedades · '
     +noVistos+' sin ver';
