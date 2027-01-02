@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T10:23:19+00:00
+# Informe de ejecución — 2027-01-02T11:20:06+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,7 +11,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 8 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 6 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
@@ -20,7 +20,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 2 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://cbcanarias.net/feed/)
+- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
 - **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 3 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 7 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
@@ -63,7 +63,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Benicàssim — Noticias** (Benicàssim, Castellón): 12 encontradas, 6 nuevas — enlaces del listado
 - **Ajuntament de Burriana — Deportes** (Burriana, Castellón): 3 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 1 nuevas — RSS (https://burriana.es/feed/)
-- **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 6 nuevas — enlaces del listado
+- **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 5 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
 - **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 8 nuevas — RSS (https://peniscolafs.com/feed/)
@@ -133,8 +133,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **AEMET — Avisos meteorológicos** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Aranjuez, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
-- **AEMET — Avisos meteorológicos** (El Escorial, Madrid): 5 encontradas, 4 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
-- **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 5 encontradas, 4 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
+- **AEMET — Avisos meteorológicos** (El Escorial, Madrid): 7 encontradas, 6 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
+- **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 7 encontradas, 6 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 12 nuevas — enlaces del listado
 - **Ayuntamiento de Tacoronte — Noticias** (La Laguna, Tenerife): 10 encontradas, 3 nuevas — RSS (https://www.tacoronte.es/feed/)
 - **Ayuntamiento de Adeje — Noticias** (Arona, Tenerife): 3 encontradas, 2 nuevas — enlaces del listado
@@ -145,7 +145,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 20 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
-- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://vilafames.org/feed/)
+- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado IncompleteRead: IncompleteRead(31536 bytes read)
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 9 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 5 nuevas — RSS (https://nueva.betxi.es/feed/)
@@ -163,7 +163,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 6 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
 - **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
+- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 28 encontradas, 25 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
@@ -287,9 +287,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Datchball Valdemoro — Noticias** (Valdemoro, Madrid): 10 encontradas, 9 nuevas — RSS (https://datchballvaldemoro.com/feed/)
 - **Policía Nacional — Comunicación** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — Sala de prensa Policía Nacional (AJAX)
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1334**
-Histórico total en base de datos: 1683 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1330**
+Histórico total en base de datos: 1680 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
