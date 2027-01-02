@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T03:33:22+00:00
+# Informe de ejecución — 2027-01-02T04:34:33+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,7 +11,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 8 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 7 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
@@ -100,7 +100,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
 - **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
-- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 12 encontradas, 5 nuevas — enlaces del listado
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 6 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 10 nuevas — RSS (https://basketaranjuez.com/feed/)
@@ -230,7 +230,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Agencia Tributaria — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
@@ -242,7 +242,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
+- **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
@@ -287,9 +287,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Datchball Valdemoro — Noticias** (Valdemoro, Madrid): 10 encontradas, 9 nuevas — RSS (https://datchballvaldemoro.com/feed/)
 - **Policía Nacional — Comunicación** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — Sala de prensa Policía Nacional (AJAX)
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1340**
-Histórico total en base de datos: 1686 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1341**
+Histórico total en base de datos: 1687 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
