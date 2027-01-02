@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T07:41:01+00:00
+# Informe de ejecución — 2027-01-02T08:30:24+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -12,7 +12,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
 - **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
-- **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 7 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
+- **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 6 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
 - **CD Atlético Paso** (La Palma, La Palma): 4 encontradas, 3 nuevas — enlaces del listado
@@ -61,7 +61,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **CD Castellón — Actualidad** (Castellón, Castellón): 20 encontradas, 17 nuevas — RSS (/feed/)
 - **Castellón Turismo — Calendario** (Castellón, Castellón): 17 encontradas, 9 nuevas — enlaces del listado
 - **Ajuntament de Benicàssim — Noticias** (Benicàssim, Castellón): 12 encontradas, 6 nuevas — enlaces del listado
-- **Ajuntament de Burriana — Deportes** (Burriana, Castellón): 3 encontradas, 1 nuevas — RSS (https://burriana.es/feed/)
+- **Ajuntament de Burriana — Deportes** (Burriana, Castellón): 3 encontradas, 0 nuevas — RSS (https://burriana.es/feed/)
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 1 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 6 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
@@ -162,7 +162,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Torrelodones — Noticias** (Galapagar, Madrid): 10 encontradas, 6 nuevas — RSS (http://torrelodones.es/feed/)
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 7 encontradas, 6 nuevas — enlaces del listado (tras fallar feed fijado HTTPError: HTTP Error 404: Not Found)
-- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
 - **Canarias Events — La Gomera** (La Gomera, La Gomera): 28 encontradas, 25 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
@@ -340,7 +340,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1339**
+**Total novedades nuevas en esta ejecución: 1337**
 Histórico total en base de datos: 1685 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
