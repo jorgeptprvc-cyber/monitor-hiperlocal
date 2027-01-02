@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T11:20:06+00:00
+# Informe de ejecución — 2027-01-02T12:26:04+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -11,7 +11,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 10 encontradas, 8 nuevas — RSS (https://balonmanoremudas.es/feed/)
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 6 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://cabildodelapalma.es/es/taxonomy/term/26/feed)
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 10 encontradas, 8 nuevas — RSS (https://www.aridane.org/city/feed/)
@@ -20,7 +20,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Cabildo de La Gomera — Noticias** (La Gomera, La Gomera): 7 encontradas, 2 nuevas — enlaces del listado
 - **Gobierno de Canarias — Noticias El Hierro** (El Hierro, El Hierro): 1 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
-- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 1 nuevas — RSS (https://cbcanarias.net/feed/)
+- **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://cbcanarias.net/feed/)
 - **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 3 nuevas — enlaces del listado
 - **Festejos y Ferias de Telde** (Telde, Gran Canaria): 10 encontradas, 7 nuevas — enlaces del listado
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
@@ -65,13 +65,13 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 1 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 5 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
-- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — enlaces del listado
+- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 8 nuevas — RSS (https://peniscolafs.com/feed/)
 - **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 4 encontradas, 3 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body)
 - **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 20 encontradas, 7 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body)
 - **Ayuntamiento de Valdemoro — Seguridad** (Valdemoro, Madrid): 22 encontradas, 22 nuevas — RSS (https://www.valdemoro.es/rss.xml)
-- **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 21 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
-- **Ayuntamiento de Valdemoro — Noticias** (Valdemoro, Madrid): 40 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
+- **Ayuntamiento de Valdemoro — Deportes** (Valdemoro, Madrid): 22 encontradas, 12 nuevas — RSS (https://www.valdemoro.es/rss.xml)
+- **Ayuntamiento de Valdemoro — Noticias** (Valdemoro, Madrid): 40 encontradas, 11 nuevas — RSS (https://www.valdemoro.es/rss.xml)
 - **Ayuntamiento de Aranjuez — Seguridad y tráfico** (Aranjuez, Madrid): 2 encontradas, 1 nuevas — RSS (https://www.aranjuez.es/feed/)
 - **Ayuntamiento de Aranjuez — Actualidad** (Aranjuez, Madrid): 10 encontradas, 6 nuevas — RSS (https://www.aranjuez.es/feed/)
 - **Ayuntamiento de Galapagar — Seguridad** (Galapagar, Madrid): 16 encontradas, 16 nuevas — API WordPress (https://galapagar.es/wp-json/wp/v2/posts?categories=991&per_page=20)
@@ -88,7 +88,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Benicàssim Turismo — Eventos** (Benicàssim, Castellón): 10 encontradas, 9 nuevas — RSS (https://turismo.benicassim.es/evento/feed/)
 - **SME Burriana — Deportes municipal** (Burriana, Castellón): 2 encontradas, 2 nuevas — RSS (/?format=feed&type=rss)
 - **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 36 nuevas — enlaces del listado
-- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 5 nuevas — enlaces del listado
+- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
 - **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 39 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -100,12 +100,12 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
 - **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
-- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
+- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 12 encontradas, 5 nuevas — enlaces del listado
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 6 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 10 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
-- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 40 encontradas, 40 nuevas — RSS (https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es)
+- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado ParseError: junk after document element: line 28, column 0; listado TimeoutError: The read operation timed out
 - **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 20 encontradas, 20 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Castellón, Castellón): 9 encontradas, 5 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
@@ -139,13 +139,13 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Tacoronte — Noticias** (La Laguna, Tenerife): 10 encontradas, 3 nuevas — RSS (https://www.tacoronte.es/feed/)
 - **Ayuntamiento de Adeje — Noticias** (Arona, Tenerife): 3 encontradas, 2 nuevas — enlaces del listado
 - **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 30 encontradas, 22 nuevas — RSS (https://ingenio.es/feed/)
-- **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — RSS (https://www.santaluciagc.com/feed/)
+- **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 10 encontradas, 9 nuevas — RSS (https://www.santaluciagc.com/feed/)
 - **Ayuntamiento de Antigua — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://ayto-antigua.es/feed/)
 - **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 10 encontradas, 10 nuevas — RSS (https://teguise.es/feed/)
 - **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 10 encontradas, 10 nuevas — RSS (https://villademazo.com/feed/)
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 20 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
-- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado IncompleteRead: IncompleteRead(31536 bytes read)
+- **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://vilafames.org/feed/)
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 10 encontradas, 9 nuevas — RSS (https://moncofa.com/es/feed/)
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 5 nuevas — RSS (https://nueva.betxi.es/feed/)
@@ -287,9 +287,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Datchball Valdemoro — Noticias** (Valdemoro, Madrid): 10 encontradas, 9 nuevas — RSS (https://datchballvaldemoro.com/feed/)
 - **Policía Nacional — Comunicación** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — Sala de prensa Policía Nacional (AJAX)
@@ -340,11 +340,11 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1330**
-Histórico total en base de datos: 1680 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1271**
+Histórico total en base de datos: 1623 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
-Combinaciones con contenido: 79/115. Huecos: 36.
+Combinaciones con contenido: 80/115. Huecos: 35.
 
-Sin contenido esta semana: La Laguna·Política, Puerto del Rosario·Deportes, Arrecife·Política, El Hierro·Deportes, El Hierro·Ocio, El Hierro·Actualidad, La Gomera·Sucesos, Castellón·Política, Burriana·Política, Vila-real·Política, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Vinaròs·Política, Peñíscola·Política, Peñíscola·Ocio, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, El Escorial·Actualidad, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Pinto·Actualidad, Valdemoro·Sucesos, Valdemoro·Política, Valdemoro·Ocio, Valdemoro·Actualidad, Aranjuez·Deportes, Aranjuez·Política, Galapagar·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Actualidad, Boadilla del Monte·Sucesos, Boadilla del Monte·Deportes.
+Sin contenido esta semana: La Laguna·Política, Puerto del Rosario·Deportes, Arrecife·Política, El Hierro·Deportes, El Hierro·Ocio, El Hierro·Actualidad, La Gomera·Sucesos, Castellón·Política, Burriana·Política, Vila-real·Política, Oropesa del Mar·Deportes, Oropesa del Mar·Política, Vinaròs·Política, Peñíscola·Política, Peñíscola·Ocio, El Escorial·Deportes, El Escorial·Política, El Escorial·Ocio, El Escorial·Actualidad, Pinto·Sucesos, Pinto·Política, Pinto·Ocio, Pinto·Actualidad, Valdemoro·Sucesos, Valdemoro·Política, Valdemoro·Actualidad, Aranjuez·Deportes, Aranjuez·Política, Galapagar·Política, Carabanchel·Sucesos, Carabanchel·Deportes, Carabanchel·Política, Carabanchel·Actualidad, Boadilla del Monte·Sucesos, Boadilla del Monte·Deportes.
