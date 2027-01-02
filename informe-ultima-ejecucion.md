@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T05:30:00+00:00
+# Informe de ejecución — 2027-01-02T06:28:54+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -8,10 +8,10 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Arona** (Arona, Tenerife): 6 encontradas, 1 nuevas — enlaces del listado
 - **Ayuntamiento de Telde — Hemeroteca de noticias** (Telde, Gran Canaria): 10 encontradas, 0 nuevas — RSS (https://www.telde.es/feed/)
 - **Policía Local de Telde — Noticias del área** (Telde, Gran Canaria): 10 encontradas, 10 nuevas — enlaces del listado
-- **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
+- **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 6 nuevas — RSS (https://www.puertodelrosario.org/feed/)
 - **Policía Local de Puerto del Rosario** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://www.puertodelrosario.org/category/policia-local/feed/)
-- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
+- **Cabildo de Lanzarote — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **Consorcio de Seguridad y Emergencias de Lanzarote** (Arrecife, Lanzarote): 10 encontradas, 7 nuevas — RSS (https://emergenciaslanzarote.com/feed/)
 - **Cabildo de La Palma — Seguridad y Emergencias** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Los Llanos de Aridane — Noticias** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
@@ -100,12 +100,12 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
 - **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
 - **Aserpinto — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://aserpinto.es/feed/)
-- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
+- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 12 encontradas, 5 nuevas — enlaces del listado
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 6 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 10 nuevas — RSS (https://basketaranjuez.com/feed/)
 - **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
-- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 40 encontradas, 40 nuevas — RSS (https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es)
+- **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: junk after document element: line 28, column 0)
 - **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 20 encontradas, 20 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Castellón, Castellón): 10 encontradas, 6 nuevas — enlaces del listado
 - **Consorcio Provincial de Bomberos de Castellón** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
@@ -147,7 +147,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://vilafames.org/feed/)
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 7 nuevas — RSS (https://nules.es/es/feed/)
-- **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
+- **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 5 nuevas — RSS (https://nueva.betxi.es/feed/)
 - **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.artana.es/feed/)
 - **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 10 nuevas — enlaces del listado
@@ -268,11 +268,11 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Delegación del Gobierno en Madrid — Actualidad** (Galapagar, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
 - **Delegación del Gobierno en Madrid — Actualidad** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
 - **Delegación del Gobierno en Madrid — Actualidad** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — Atom mensual (Delegación)
-- **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
-- **Ministerio de Defensa — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
-- **Ministerio de Defensa — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
-- **Ministerio de Defensa — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
-- **Ministerio de Defensa — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
+- **Ministerio de Defensa — Notas de prensa** (Torrejón de Ardoz, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado
 - **Aena — Notas de prensa** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1254**
-Histórico total en base de datos: 1600 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1216**
+Histórico total en base de datos: 1562 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
