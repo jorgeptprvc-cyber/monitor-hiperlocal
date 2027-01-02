@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T00:28:28+00:00
+# Informe de ejecución — 2027-01-02T01:45:53+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -6,7 +6,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Universidad de La Laguna — Noticias** (La Laguna, Tenerife): 10 encontradas, 2 nuevas — RSS (https://www.ull.es/portal/noticias/feed/)
 - **Metrotenerife — Noticias** (La Laguna, Tenerife): 10 encontradas, 10 nuevas — RSS (https://metrotenerife.com/feed/)
 - **Ayuntamiento de Arona** (Arona, Tenerife): 6 encontradas, 1 nuevas — enlaces del listado
-- **Ayuntamiento de Telde — Hemeroteca de noticias** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
+- **Ayuntamiento de Telde — Hemeroteca de noticias** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
 - **Policía Local de Telde — Noticias del área** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Rocasa Gran Canaria / CB Remudas** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Puerto del Rosario — Noticias** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: not well-formed (invalid token): line 1, column 119)
@@ -22,7 +22,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Gobierno de Canarias — Noticias La Gomera** (La Gomera, La Gomera): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
 - **CB Canarias (La Laguna Tenerife)** (La Laguna, Tenerife): 10 encontradas, 0 nuevas — RSS (https://cbcanarias.net/feed/)
 - **Auditorio Infanta Leonor** (Arona, Tenerife): 10 encontradas, 3 nuevas — enlaces del listado
-- **Festejos y Ferias de Telde** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado _PlazoAgotado: timeout de fuente (90 s) agotado
+- **Festejos y Ferias de Telde** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **CD Herbania** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://herbania.com/feed/)
 - **Discover Puerto del Rosario — Agenda** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://discoverpuerto.es/feed/)
 - **Ayuntamiento de Arrecife** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
@@ -90,7 +90,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 36 nuevas — enlaces del listado
 - **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 5 nuevas — enlaces del listado
 - **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 39 nuevas — enlaces del listado
-- **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 1 nuevas — enlaces del listado
+- **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Vila-real, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
@@ -98,13 +98,13 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Diputación de Castellón — Actualidad** (Vinaròs, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Peñíscola, Castellón): 1 encontradas, 0 nuevas — enlaces del listado
 - **C.D. Galapagar — Noticias** (Galapagar, Madrid): 10 encontradas, 10 nuevas — RSS (https://cdgalapagar.com/feed)
-- **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 10 encontradas, 0 nuevas — RSS (https://www.intermovistar.com/feed/)
+- **Inter Movistar — Noticias** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: mismatched tag: line 93, column 2)
 - **Aserpinto — Noticias** (Pinto, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: mismatched tag: line 93, column 2)
-- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 1 encontradas, 1 nuevas — enlaces del listado
+- **Ministerio de Defensa — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
 - **Portal del Lector CAM — Actividades** (Carabanchel, Madrid): 12 encontradas, 5 nuevas — enlaces del listado
 - **Club Náutico Oropesa del Mar** (Oropesa del Mar, Castellón): 6 encontradas, 6 nuevas — RSS (https://www.cnoropesa.com/feed/)
 - **Club Basket Aranjuez — Crónicas** (Aranjuez, Madrid): 10 encontradas, 10 nuevas — RSS (https://basketaranjuez.com/feed/)
-- **C.B. Burriana — Crónicas** (Burriana, Castellón): 15 encontradas, 15 nuevas — RSS (https://basketburriana.com/feed/)
+- **C.B. Burriana — Crónicas** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ajuntament de Vila-real — Sala de prensa** (Vila-real, Castellón): 40 encontradas, 40 nuevas — RSS (https://www.vila-real.es/portal/p_26_RSS_Noticias.jsp?codResi=1&codbusqueda=2&language=es)
 - **Consorcio Provincial de Bomberos de Castellón** (Castellón, Castellón): 20 encontradas, 20 nuevas — API WordPress (https://bombersdipcas.es/wp-json/wp/v2/posts?per_page=20&orderby=date&order=desc&_fields=date,link,title,excerpt)
 - **GVA — Emergencias e Interior** (Castellón, Castellón): 10 encontradas, 6 nuevas — enlaces del listado
@@ -135,26 +135,26 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **AEMET — Avisos meteorológicos** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (El Escorial, Madrid): 3 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
 - **AEMET — Avisos meteorológicos** (Galapagar, Madrid): 3 encontradas, 1 nuevas — RSS (https://www.aemet.es/documentos_d/eltiempo/prediccion/avisos/rss/CAP_AFAP7228_RSS.xml)
-- **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 13 nuevas — enlaces del listado
+- **Ayuntamiento de Santa Cruz de Tenerife — Noticias** (La Laguna, Tenerife): 16 encontradas, 12 nuevas — enlaces del listado
 - **Ayuntamiento de Tacoronte — Noticias** (La Laguna, Tenerife): 10 encontradas, 3 nuevas — RSS (https://www.tacoronte.es/feed/)
 - **Ayuntamiento de Adeje — Noticias** (Arona, Tenerife): 3 encontradas, 2 nuevas — enlaces del listado
 - **Ayuntamiento de Ingenio — Noticias** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Santa Lucía de Tirajana — Noticias** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de Antigua — Noticias** (Puerto del Rosario, Fuerteventura): 10 encontradas, 10 nuevas — RSS (https://ayto-antigua.es/feed/)
 - **Ayuntamiento de Teguise — Noticias** (Arrecife, Lanzarote): 10 encontradas, 10 nuevas — RSS (https://teguise.es/feed/)
-- **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
+- **Ayuntamiento de Villa de Mazo — Noticias** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Almassora — Noticias** (Castellón, Castellón): 22 encontradas, 20 nuevas — enlaces del listado
 - **Ayuntamiento de Borriol — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
 - **Ayuntamiento de Vilafamés — Noticias** (Castellón, Castellón): 10 encontradas, 10 nuevas — RSS (https://vilafames.org/feed/)
 - **Ayuntamiento de Nules — Noticias** (Burriana, Castellón): 10 encontradas, 7 nuevas — RSS (https://nules.es/es/feed/)
 - **Ayuntamiento de Moncofa — Noticias** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Betxí — Noticias** (Vila-real, Castellón): 5 encontradas, 5 nuevas — RSS (https://nueva.betxi.es/feed/)
-- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.artana.es/feed/)
+- **Ayuntamiento de Artana — Noticias** (Vila-real, Castellón): 0 encontradas, 0 nuevas — ERROR listado URLError: <urlopen error timed out>
 - **Ayuntamiento de Santa Magdalena de Pulpis — Noticias** (Peñíscola, Castellón): 12 encontradas, 10 nuevas — enlaces del listado
 - **Ayuntamiento de San Fernando de Henares — Noticias** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Ciempozuelos — Noticias** (Pinto, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de San Martín de la Vega — Noticias** (Pinto, Madrid): 10 encontradas, 10 nuevas — RSS (https://ayto-smv.es/feed/)
-- **Ayuntamiento de Torrejón de Velasco — Noticias** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: mismatched tag: line 93, column 2)
+- **Ayuntamiento de Torrejón de Velasco — Noticias** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) en reintentos
 - **Ayuntamiento de Chinchón — Noticias** (Aranjuez, Madrid): 12 encontradas, 12 nuevas — enlaces del listado
 - **Ayuntamiento de Villaviciosa de Odón — Noticias** (Boadilla del Monte, Madrid): 10 encontradas, 8 nuevas — RSS (https://www.aytovillaviciosadeodon.es/rss.xml)
 - **Ayuntamiento de Borriol — Noticias** (Benicàssim, Castellón): 10 encontradas, 10 nuevas — RSS (https://www.borriol.es/es/feed/)
@@ -163,8 +163,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ayuntamiento de Hermigua — Noticias** (La Gomera, La Gomera): 25 encontradas, 1 nuevas — RSS (https://www.hermigua.com/feed/)
 - **Ayuntamiento de Alajeró — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar feed fijado ParseError: mismatched tag: line 93, column 2)
 - **Ayuntamiento de Agulo — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado
-- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 10 encontradas, 10 nuevas — RSS (https://vallegranrey.es/feed/)
-- **Canarias Events — La Gomera** (La Gomera, La Gomera): 29 encontradas, 26 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
+- **Ayuntamiento de Valle Gran Rey — Noticias** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR feed fijado URLError: <urlopen error timed out>; listado _PlazoAgotado: timeout de fuente (90 s) agotado
+- **Canarias Events — La Gomera** (La Gomera, La Gomera): 28 encontradas, 25 nuevas — RSS (https://canarias.events/es/la-gomera/feed.xml)
 - **Lanzarote Deportes** (Arrecife, Lanzarote): 15 encontradas, 14 nuevas — RSS (https://lanzarotedeportes.com/feed/)
 - **Ayuntamiento de San Bartolomé — Noticias** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 - **Gobierno de Canarias — Incidente 112 (Telde)** (Telde, Gran Canaria): 2 encontradas, 0 nuevas — RSS (https://www3.gobiernodecanarias.org/noticias/feed/)
@@ -230,11 +230,11 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Agencia Tributaria — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s): https://mptmd.gob.es/portal/delegaciones_gobierno/administracion-general-estado-territorio
 - **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
@@ -287,9 +287,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Renfe — Sala de prensa** (Vinaròs, Castellón): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Torrejón de Ardoz, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (El Escorial, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Pinto, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Pinto, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Valdemoro, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
-- **Renfe — Sala de prensa** (Aranjuez, Madrid): 1 encontradas, 1 nuevas — API AEM (QueryBuilder)
+- **Renfe — Sala de prensa** (Aranjuez, Madrid): 2 encontradas, 2 nuevas — API AEM (QueryBuilder)
 - **Renfe — Sala de prensa** (Galapagar, Madrid): 0 encontradas, 0 nuevas — API AEM (QueryBuilder)
 - **Datchball Valdemoro — Noticias** (Valdemoro, Madrid): 10 encontradas, 9 nuevas — RSS (https://datchballvaldemoro.com/feed/)
 - **Policía Nacional — Comunicación** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — Sala de prensa Policía Nacional (AJAX)
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1040**
-Histórico total en base de datos: 1384 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1003**
+Histórico total en base de datos: 1349 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
