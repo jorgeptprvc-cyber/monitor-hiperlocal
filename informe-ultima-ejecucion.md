@@ -1,4 +1,4 @@
-# Informe de ejecución — 2027-01-02T02:34:47+00:00
+# Informe de ejecución — 2027-01-02T03:33:22+00:00
 
 Ejecución de seguimiento: solo cuentan las URLs no vistas.
 
@@ -65,7 +65,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Ajuntament de Burriana — Noticias** (Burriana, Castellón): 10 encontradas, 2 nuevas — RSS (https://burriana.es/feed/)
 - **Villarreal CF — Actualidad** (Vila-real, Castellón): 16 encontradas, 6 nuevas — enlaces del listado
 - **Ayuntamiento de Oropesa del Mar — Noticias** (Oropesa del Mar, Castellón): 9 encontradas, 9 nuevas — enlaces del listado
-- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
+- **Ayuntamiento de Vinaròs — Noticias** (Vinaròs, Castellón): 20 encontradas, 20 nuevas — enlaces del listado
 - **Servigroup Peñíscola FS — Actualidad** (Peñíscola, Castellón): 10 encontradas, 8 nuevas — RSS (https://peniscolafs.com/feed/)
 - **Ayuntamiento de Torrejón de Ardoz — Seguridad** (Torrejón de Ardoz, Madrid): 4 encontradas, 3 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=40&fields%5Bnode--noticia%5D=title,created,path,body)
 - **Ayuntamiento de Torrejón de Ardoz — Noticias** (Torrejón de Ardoz, Madrid): 20 encontradas, 7 nuevas — API Drupal (https://www.ayto-torrejon.es/jsonapi/node/noticia?sort=-created&page%5Blimit%5D=20&fields%5Bnode--noticia%5D=title,created,path,body)
@@ -88,7 +88,7 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Benicàssim Turismo — Eventos** (Benicàssim, Castellón): 10 encontradas, 9 nuevas — RSS (https://turismo.benicassim.es/evento/feed/)
 - **SME Burriana — Deportes municipal** (Burriana, Castellón): 2 encontradas, 2 nuevas — RSS (/?format=feed&type=rss)
 - **Turismo de Vinaròs — Agenda** (Vinaròs, Castellón): 40 encontradas, 36 nuevas — enlaces del listado
-- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 0 encontradas, 0 nuevas — ERROR listado TimeoutError: The read operation timed out
+- **SME Vinaròs — Deportes municipal** (Vinaròs, Castellón): 5 encontradas, 5 nuevas — enlaces del listado
 - **Ajuntament de Peníscola — Notícies** (Peñíscola, Castellón): 40 encontradas, 39 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Castellón, Castellón): 11 encontradas, 0 nuevas — enlaces del listado
 - **Diputación de Castellón — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado
@@ -230,9 +230,9 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Agencia Tributaria — Notas de prensa** (Carabanchel, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
 - **Protección Civil nacional — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Agencia Tributaria — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — RSS (https://sede.agenciatributaria.gob.es/Sede/sala-prensa/notas-prensa.xml)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
+- **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
 - **Delegación del Gobierno en Canarias — Actualidad** (La Laguna, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s): https://mptmd.gob.es/portal/ministerio/participacion_proyectos/audiencia_informacion/proyectos/2024/2024-06_03_4
+- **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (Arona, Tenerife): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (Telde, Gran Canaria): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
@@ -240,17 +240,17 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Delegación del Gobierno en Canarias — Actualidad** (Puerto del Rosario, Fuerteventura): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (Arrecife, Lanzarote): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (La Palma, La Palma): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (El Hierro, El Hierro): 1 encontradas, 1 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
 - **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) agotado
+- **Delegación del Gobierno en Canarias — Actualidad** (La Gomera, La Gomera): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Castellón, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Benicàssim, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
-- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — ERROR timeout timeout de fuente (90 s) esperando caché
+- **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Burriana, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 0 encontradas, 0 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
 - **Delegación del Gobierno en la Comunitat Valenciana — Actualidad** (Vila-real, Castellón): 2 encontradas, 2 nuevas — enlaces del listado (tras fallar Atom mensual sin items)
@@ -340,8 +340,8 @@ Ejecución de seguimiento: solo cuentan las URLs no vistas.
 - **Guardia Civil — Notas de prensa** (Boadilla del Monte, Madrid): 0 encontradas, 0 nuevas — enlaces del listado
 - **Ayuntamiento de Castellón de la Plana — Noticias** (Castellón, Castellón): 0 encontradas, 0 nuevas — ERROR listado HTTPError: HTTP Error 403: Forbidden
 
-**Total novedades nuevas en esta ejecución: 1315**
-Histórico total en base de datos: 1661 novedades (url+localidad).
+**Total novedades nuevas en esta ejecución: 1340**
+Histórico total en base de datos: 1686 novedades (url+localidad).
 
 ## Auditoría semanal (2026-12-27 a 2027-01-02)
 
